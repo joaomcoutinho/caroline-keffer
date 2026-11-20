@@ -72,7 +72,7 @@ export function PainelAgora() {
         ))}
       </dl>
 
-      <div className="agora-acoes">
+      <div className="agora-acoes" data-local="painel-agora">
         <BotaoWhatsapp
           rotulo={fechada ? painelAgora.botaoFechada : painelAgora.botao}
           tamanho="compacto"

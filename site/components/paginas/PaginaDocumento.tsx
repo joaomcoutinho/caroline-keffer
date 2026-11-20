@@ -20,7 +20,7 @@ export function PaginaDocumento({ doc }: { doc: Documento }) {
     <>
       <Cabecalho />
       <main>
-        <section className="fundo-patas relative bg-surface px-5 pt-32 pb-24 sm:px-8 sm:pt-40 md:pb-32">
+        <section data-local="documento" className="fundo-patas relative bg-surface px-5 pt-32 pb-24 sm:px-8 sm:pt-40 md:pb-32">
           <div className="mx-auto w-full max-w-[920px]">
             <p className="text-sm font-semibold tracking-[0.08em] text-brand uppercase">{doc.sobretitulo}</p>
             <h1 className="mt-3 font-display text-[2.05rem] leading-[1.08] font-bold tracking-tight sm:text-5xl">

@@ -104,6 +104,7 @@ export function MenuMobile() {
                 role="dialog"
                 aria-modal="true"
                 aria-label="Menu de navegação"
+                data-local="menu"
                 tabIndex={-1}
                 className="menu-folha vidro absolute inset-x-0 bottom-0 rounded-t-[1.75rem] px-5 pt-3 pb-[calc(1.25rem+env(safe-area-inset-bottom))] outline-none"
               >

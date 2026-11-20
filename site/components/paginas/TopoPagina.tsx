@@ -38,7 +38,7 @@ export function TopoPagina({ pagina }: { pagina: Pagina }) {
       Enquadramento por página em `topo.foto.posicao` (desktop) e
       `posicaoCelular` (celular), para o assunto ficar sempre à vista.
     */
-    <section className="topo-sangrado fundo-patas">
+    <section data-local="topo-pagina" className="topo-sangrado fundo-patas">
       <div className="topo-sangrado-foto">
         <Image
           src={caminhoPublico(foto.src)}

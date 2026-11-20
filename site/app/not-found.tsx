@@ -48,7 +48,7 @@ export default function NaoEncontrada() {
     <>
       <Cabecalho />
       <main>
-        <section className="fundo-patas relative bg-surface px-5 pt-36 pb-24 sm:px-8 sm:pt-44 md:pb-32">
+        <section data-local="pagina-404" className="fundo-patas relative bg-surface px-5 pt-36 pb-24 sm:px-8 sm:pt-44 md:pb-32">
           <div className="mx-auto w-full max-w-[760px] text-center">
             <p className="text-sm font-semibold tracking-[0.08em] text-brand uppercase">Erro 404</p>
             <h1 className="mt-3 font-display text-[2.05rem] leading-[1.08] font-bold tracking-tight text-balance sm:text-5xl">

@@ -58,6 +58,7 @@ export function BarraAgendamento() {
       }`}
       role="complementary"
       aria-label="Agendamento rápido"
+      data-local="barra-celular"
       aria-hidden={!mostrar}
       // Escondida, também sai da ordem do Tab (axe aria-hidden-focus, 1.21).
       inert={!mostrar}

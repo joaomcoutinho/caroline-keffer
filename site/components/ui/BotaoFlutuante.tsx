@@ -14,6 +14,7 @@ export function BotaoFlutuante() {
   return (
     <a
       href={contato.whatsapp}
+      data-local="flutuante"
       target="_blank"
       rel="noopener noreferrer"
       aria-label={CTA_PRIMARIO}

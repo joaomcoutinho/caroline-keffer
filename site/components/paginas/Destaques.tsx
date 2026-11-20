@@ -82,7 +82,7 @@ export function SinaisAlerta({ titulo, itens }: { titulo: string; itens: readonl
       <Revelar atraso={0.1} className="mt-8">
         <div className="grid items-stretch gap-5 lg:grid-cols-[1.1fr_0.9fr] lg:gap-6">
           <ListaSinais sinais={itens.map((t, i) => ({ titulo: t, icone: iconesAlerta[i] ?? "warning" }))} />
-          <div className="agora flex flex-col justify-center">
+          <div className="agora flex flex-col justify-center" data-local="sinais-alerta">
             <p className="font-display text-xl font-bold">Viu um desses em casa?</p>
             <p className="mt-2 leading-relaxed text-text-2">
               Não espere o próximo check-up. Conte o que está acontecendo e a gente encaixa a consulta.
@@ -211,7 +211,7 @@ export function BlocoPerfis({ bloco }: { bloco: Extract<Bloco, { tipo: "perfis" 
 export function BlocoChamada({ bloco }: { bloco: Extract<Bloco, { tipo: "chamada" }> }) {
   return (
     <Revelar>
-      <div className="chamada">
+      <div className="chamada" data-local="chamada">
         <span className="chamada-icone" aria-hidden>
           <Icone nome={bloco.icone} tamanho={28} />
         </span>

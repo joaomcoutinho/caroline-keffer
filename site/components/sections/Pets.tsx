@@ -48,7 +48,7 @@ export function Pets() {
             </p>
           </Revelar>
           <Revelar atraso={0.2}>
-            <div className="mt-9">
+            <div className="mt-9" data-local="pets">
               <BotaoWhatsapp rotulo={CTA_PRIMARIO} />
             </div>
           </Revelar>

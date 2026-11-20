@@ -23,7 +23,7 @@ export function Fechamento() {
     // Sobrepondo 1px, a emenda some em todas as páginas.
     <div className="bloco-escuro -mt-px">
       {/* Patinhas da marca no fundo do convite final (JM, 16/09/2026). */}
-      <section className="fechamento-patas fundo-patas relative overflow-hidden px-5 py-24 sm:px-8 md:py-32">
+      <section data-local="chamada-final" className="fechamento-patas fundo-patas relative overflow-hidden px-5 py-24 sm:px-8 md:py-32">
         <div className="mx-auto max-w-[52ch] text-center">
           <Revelar>
             <h2 className="font-display text-3xl leading-tight font-bold tracking-tight text-balance sm:text-5xl">
@@ -47,7 +47,7 @@ export function Fechamento() {
         </div>
       </section>
 
-      <footer className="border-t border-hairline px-5 py-12 sm:px-8">
+      <footer data-local="rodape" className="border-t border-hairline px-5 py-12 sm:px-8">
         <div className="mx-auto grid w-full max-w-[1200px] gap-10 sm:grid-cols-2 md:grid-cols-[1.2fr_1fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-3">
