@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Foto } from "@/components/ui/Foto";
 import { StarIcon } from "@phosphor-icons/react/dist/ssr";
 import { caminhoPublico } from "@/lib/caminho";
 import { BotaoWhatsapp } from "@/components/ui/BotaoWhatsapp";
@@ -42,7 +42,7 @@ export function TopoPagina({ pagina }: { pagina: Pagina }) {
     */
     <section data-local="topo-pagina" className="topo-sangrado fundo-patas">
       <div className="topo-sangrado-foto">
-        <Image
+        <Foto
           src={caminhoPublico(foto.src)}
           alt={foto.alt}
           fill
@@ -54,7 +54,7 @@ export function TopoPagina({ pagina }: { pagina: Pagina }) {
         />
         {/* Foto própria do celular, quando o rosto da principal ficaria atrás da navbar. */}
         {foto.srcCelular ? (
-          <Image
+          <Foto
             src={caminhoPublico(foto.srcCelular)}
             alt={foto.altCelular ?? foto.alt}
             fill

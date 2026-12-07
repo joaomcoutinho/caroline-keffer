@@ -385,6 +385,12 @@ export const odontologia: Pagina = {
           "Precisa. A parte que adoece fica embaixo da gengiva e só dá para limpar com o animal anestesiado, sem dor e com as vias aéreas protegidas, sem risco de aspirar o tártaro e a água da limpeza.",
       },
       {
+        /* 07/12: pergunta real do "As pessoas também perguntam" (ESTUDO-DE-DEMANDA §12). */
+        pergunta: "É arriscado fazer limpeza de tártaro em cachorro?",
+        resposta:
+          "Toda anestesia tem algum risco, e é por isso que ela só acontece depois dos exames e da avaliação do coração, que mostram se o pet está pronto. Deixar o tártaro também tem risco: a infecção embaixo da gengiva continua, dói e pode soltar dentes.",
+      },
+      {
         pergunta: "Meu pet é idoso. É seguro anestesiar?",
         resposta:
           "Idade não é doença. Com os exames em dia e o coração avaliado, muitos idosos fazem a limpeza com segurança, e deixar a infecção na boca também tem risco.",

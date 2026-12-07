@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Foto } from "@/components/ui/Foto";
 import Link from "next/link";
 import {
   ArrowRightIcon,
@@ -232,7 +232,7 @@ function BlocoTexto({ bloco }: { bloco: Extract<Bloco, { tipo: "texto" }> }) {
       </div>
       <Revelar atraso={0.1}>
         <div className="moldura-pata relative mx-auto aspect-4/5 w-full max-w-[360px]">
-          <Image
+          <Foto
             src={caminhoPublico(bloco.foto.src)}
             alt={bloco.foto.alt}
             fill

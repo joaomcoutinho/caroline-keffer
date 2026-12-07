@@ -291,3 +291,57 @@ clínicas" 17, "… rua araguatins…" 16, e com menos de 15 cada: "clin karolin
   ligado ao 1.81) e loja/pet shop/farmácia (o Instagram antigo cita "Pet Shop, Exames/Vacina e Medicamentos").
 - Nenhuma página indexada some por falta de página: as 33 estão no Google (6.01); com o volume atual, nenhuma é candidata
   a fundir.
+
+## 12 · Atualização com dados reais · 07/12/2026
+
+**Search Console, 08/10 a 05/12** (Domínio, só leitura): 1,51 mil aparições, 25 cliques, posição média 8,4,
+70 consultas visíveis. Quem clica ainda busca pelo nome ("caroline keffer" 4 cliques em 43, "clinica caroline keffer"
+1 em 18). As consultas sem marca com mais aparições são todas de plano: "petlove recife" 41 (posição 7,5), "pet love
+recife" 32 (8,1), "pet top rede credenciada recife" 21 (8,0), "plano de saude pet top recife" 11. Aparecem também, com
+1 a 5 aparições cada: "clinica veterinaria torre" (3,8), "veterinario torre" (5,8), "veterinário torres" (5,7),
+**ortopedia** ("ortopedista pet" 10, "ortopedista veterinário" 8,3, "veterinario ortopedico" 9,5, "ortopedista para
+cachorro perto de mim" 5, "ortopedia felina", "cora ortopedia"), acupuntura ("acupuntura para caes perto de mim" 11),
+"nefrologista canino" (2), castração ("clínica veterinária que faz castração" 10, "castração perto de mim" 12), raio-x
+("raio x de gato" 11, "raio x cachorro perto de mim" 12), "limpeza de tártaro cachorro perto de mim" (5), "onde vacinar
+cachorro perto de mim" (9), "veterinário que aceita petlove perto de mim" (13) e "pethealth" (6). Genéricas de cidade
+seguem longe: "clinica veterinaria recife" 54, "banho e tosa recife" 82,5, "clinicas veterinarias recife" 103.
+
+**Perfil, Tendências de pesquisa jul–dez/2026** (conta da clínica, só leitura): 55 pesquisas mostraram o Perfil
+(+52,8% contra jul–nov/2025); 1.348 visualizações e 458 interações no período. As 20 buscas: o nome com o endereço
+(22 e 16), "hospitais e clínicas" (17) e, com menos de 15 cada, **"clinica de exoticos"**, **"veterinario ave silvestre
+real da torre"**, "clinica veterinaria na torre recife", **"clinicas que atendem pela pet love em recife"**, "clínica
+veterinária", "clínica veterinária recife pe", "farmacia", "feline", "pet shop", "pet", "pets", "veterinario",
+"karina motta veterinária recife", "clin karoline oliveira", **"sim quero saber posto de vacinação para cachorro hoje
+mais próximo da torre"** e o endereço por extenso.
+
+**Página de resultados real no Google** (navegador sem conta, IP de Recife, 07/12 por volta das 18h40, a 20 minutos de a clínica
+fechar; o bloco de mapa pesa quem está aberto e muda com a hora, então ele foi anotado mas não conta como posição):
+
+| Busca | Visão geral de IA | Keffer no resultado comum | Bloco de mapa (na hora) | "As pessoas também perguntam" |
+|---|---|---|---|---|
+| veterinário torre recife | não | **3º (site) e 4º (Petlove)**; 1º Pet Villa | só 24h (Pozzier, HVR, VITA24h) | valor da consulta; hospital gratuito 24h; HVR |
+| veterinária para gatos recife | sim, sem a Keffer | não está no top 10 | Seres, CGT Recife | valor da consulta de gato; atendimento gratuito; ONG de gatos |
+| clínica veterinária que aceita petlove recife | sim, sem a Keffer | não está no top 10 (páginas da Petlove por bairro) | Seres, Pet Dream, Petz | gratuito; melhor plano em Recife; "o Petlove é vantajoso?" |
+| limpeza de tártaro cachorro recife | sim, sem a Keffer | não está no top 10 | Dra. Marília Leite, Petz | **valor**; o que remove tártaro; **sem anestesia?**; é arriscado? |
+| banho e tosa torre recife | não | 4º ("Banho e tosa na Torre, Recife") | Pet Villa Torre, Beleza Cão e Gato, Primo Pet | valor médio; tabela 2026; Petz |
+
+**Leitura (o que muda no plano):**
+- **Bairro funciona, cidade ainda não.** Com "Torre" na busca a Keffer está no top 5; com "Recife" sozinho, fora do
+  top 10 nas três buscas de serviço. Isso confirma a ordem do §6: páginas de serviço com Torre escrita, e a cidade vem
+  pelo Perfil e pelos links de fora (4.10/4.33), não por mais texto.
+- **Plano de saúde é a maior demanda sem marca** (Search Console). A busca "aceita petlove recife" mostra as páginas
+  da própria Petlove por bairro: o caminho é a Keffer estar certa na rede credenciada (está) e a página
+  `/planos-de-saude-pet/petlove-saude/` responder "o Petlove é vantajoso?" e "como consultar a rede".
+- **Preço é a pergunta nº 1 em todo "as pessoas também perguntam"** (consulta, consulta de gato, tártaro, banho e
+  tosa). Responder isso depende do parecer sobre a tabela de preços (1.121, memorando em
+  `docs/juridico/tabela-precos-pe-x-cfmv-2026-12-07.md`).
+- **Tártaro: "sem anestesia?" e "é arriscado?"** são perguntas reais; a página de odontologia já explica a anestesia,
+  conferir se responde as duas com essas palavras.
+- **Exóticos e aves confirmados pela demanda:** duas buscas no Perfil ("clinica de exoticos", "veterinario ave
+  silvestre real da torre"). A página está pronta no ramo `pagina-exoticos` esperando as respostas da clínica (1.81).
+- **Ortopedia aparece no Search Console mais do que se previa** (7 consultas, posição 5 a 10): subir da prioridade 3
+  para 2. O título da página já diz "Ortopedista veterinário na Torre, Recife".
+- **Vacinação "mais próximo da Torre, hoje"** apareceu no Perfil: o horário certo no Perfil e no site é o que responde.
+
+**O que ainda falta do 0.21:** Planejador do Google Ads (faixa de volume; precisa de uma conta do Google Ads, e criar
+conta é com o JM) e Trends (a API bloqueou em 29/10; pela página, só com o navegador livre).

@@ -13,8 +13,13 @@
  *
  * Saída em public/images/_v/ (espelha as pastas). Só refaz o que mudou.
  * Roda sozinho no `npm run publicar`; à mão: `node scripts/variantes-imagem.mjs`.
+ *
+ * 07/12/2026: grava também lib/medidas-imagens.ts (largura × altura de cada
+ * foto original). O components/ui/Foto.tsx usa essas medidas para pôr width e
+ * height numéricos no <img> das fotos que preenchem a moldura (antes `fill`,
+ * sem medida: aviso 1.20 do conferir-seo). Foto nova entra sozinha aqui.
  */
-import { readdir, stat, mkdir } from "node:fs/promises";
+import { readdir, stat, mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
@@ -35,9 +40,13 @@ async function* fotos(pasta) {
 }
 
 let geradas = 0;
+const medidas = {};
 for await (const foto of fotos(raiz)) {
   const relativo = path.relative(raiz, foto).replace(/\.(webp|jpe?g|png)$/i, "");
-  const { width: original } = await sharp(foto).metadata();
+  const { width: original, height, orientation } = await sharp(foto).metadata();
+  // EXIF 5–8 = foto deitada: o navegador mostra com largura e altura trocadas.
+  medidas[`/images/${path.relative(raiz, foto).split(path.sep).join("/")}`] =
+    orientation >= 5 ? [height, original] : [original, height];
   const mudouEm = (await stat(foto)).mtimeMs;
   for (const largura of LARGURAS) {
     const destino = path.join(saida, `${relativo}-${largura}.webp`);
@@ -52,3 +61,17 @@ for await (const foto of fotos(raiz)) {
   }
 }
 console.log(`variantes de imagem: ${geradas} geradas`);
+
+const arquivoMedidas = path.resolve(import.meta.dirname, "../lib/medidas-imagens.ts");
+const linhas = Object.keys(medidas)
+  .sort()
+  .map((k) => `  ${JSON.stringify(k)}: [${medidas[k].join(", ")}],`);
+const conteudo = `// GERADO por scripts/variantes-imagem.mjs: não editar à mão.
+// Largura × altura (px) de cada foto de public/images, para o width/height do <img>.
+export const medidasImagens: Record<string, readonly [number, number]> = {
+${linhas.join("\n")}
+};
+`;
+const antes = await readFile(arquivoMedidas, "utf8").catch(() => "");
+if (antes !== conteudo) await writeFile(arquivoMedidas, conteudo);
+console.log(`medidas de imagem: ${linhas.length} fotos em lib/medidas-imagens.ts`);

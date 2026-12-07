@@ -222,7 +222,7 @@ export const eletrocardiograma: Pagina = {
   seo: {
     titulo: "Eletrocardiograma veterinário na Torre, Recife | Caroline Keffer", // 19/11: = H1 (1.03, 6.03)
     descricao:
-      "Eletrocardiograma veterinário na Torre, Recife: arritmia, sopro, desmaio e avaliação antes da cirurgia. Sem jejum e sem dor. Agende pelo WhatsApp.",
+      "O exame do ritmo do coração do cão e do gato, em poucos minutos: arritmia, sopro, desmaio e antes da cirurgia. Sem jejum e sem dor. Agende pelo WhatsApp.",
   },
   topo: {
     sobretitulo: "Exames de imagem · Eletrocardiograma",

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Foto } from "@/components/ui/Foto";
 import { Secao } from "@/components/ui/Secao";
 import { Revelar } from "@/components/ui/Revelar";
 import { caminhoPublico } from "@/lib/caminho";
@@ -42,7 +42,7 @@ export function DraCarol() {
         <Revelar>
           <figure className="relative">
             <div className="moldura-pata relative aspect-4/5">
-              <Image
+              <Foto
                 src={caminhoPublico(draCarol.foto.src)}
                 alt={draCarol.foto.alt}
                 fill

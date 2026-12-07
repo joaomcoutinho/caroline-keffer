@@ -99,6 +99,7 @@ export function DadosEstruturados() {
       ...d,
       /* Mesmo endereço, telefone e horário da clínica: é tudo no mesmo balcão. */
       address: endereco,
+      geo: geoClinica,
       telephone: "+5581993037584",
       openingHoursSpecification: horarioClinica,
     })),

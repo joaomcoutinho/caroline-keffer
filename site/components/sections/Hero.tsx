@@ -1,5 +1,5 @@
 import type React from "react";
-import Image from "next/image";
+import { Foto } from "@/components/ui/Foto";
 import { BotaoWhatsapp } from "@/components/ui/BotaoWhatsapp";
 import { Revelar } from "@/components/ui/Revelar";
 import { PataViva } from "@/components/ui/PataViva";
@@ -54,7 +54,7 @@ export function Hero() {
         some no celular; a equipe vira a fileira de rostos acima do título.
       */}
       <div className="hero-m-foto">
-        <Image
+        <Foto
           src={caminhoPublico(hero.fotoMobile.src)}
           alt={hero.fotoMobile.alt}
           fill
@@ -67,7 +67,7 @@ export function Hero() {
       </div>
 
       <div aria-hidden className="hero-ambiente">
-        <Image src={caminhoPublico(hero.foto.src)} alt="" fill sizes="40vw" className="object-cover" />
+        <Foto src={caminhoPublico(hero.foto.src)} alt="" fill sizes="40vw" className="object-cover" />
       </div>
       <div aria-hidden className="hero-orbitas" />
       {(["esq", "dir"] as const).map((lado) => (
@@ -95,7 +95,7 @@ export function Hero() {
         {hero.pata.map((dedo) => (
           <div key={dedo.src} className={`hero-dedo${dedo.destaque ? " hero-dedo--destaque" : ""}`}>
             <div className="hero-dedo-foto">
-            <Image
+            <Foto
               src={caminhoPublico(dedo.src)}
               alt={dedo.alt}
               fill
@@ -116,7 +116,7 @@ export function Hero() {
         <div className="hero-janela">
           <Revelar atraso={0.1} className="revelar-zoom h-full">
             <div className="relative h-full w-full">
-              <Image
+              <Foto
                 src={caminhoPublico(hero.foto.src)}
                 alt={hero.foto.alt}
                 fill

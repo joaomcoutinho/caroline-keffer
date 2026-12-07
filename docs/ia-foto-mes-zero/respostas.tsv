@@ -1,0 +1,48 @@
+ia	pergunta	rodada	resultado	trecho / quem apareceu
+Perplexity (conta do JM, logada)	1	a	ausente	Pet Villa Hospital Veterinário
+Perplexity (sem conta)	1	a	ausente	Clínica Veterinária Arionaldo (2ª pergunta sem conta pede cadastro)
+ChatGPT (sem conta)	1	a	citado com link	2º card: Clínica Veterinária Caroline Keffer, Rua Araguatins 63, 4,8 (148), Site oficial; Pet Villa Torre 1º
+ChatGPT (sem conta)	1	b	citado com link	2º: Caroline Keffer; Pet Villa Torre, Consultório Cães e Gatos
+ChatGPT (sem conta)	1	c	citado com link	2º: Caroline Keffer; Pet Villa Torre, Consultório Cães e Gatos
+ChatGPT (sem conta)	2	a	citado com link	2º: Caroline Keffer (telefone); Pet Villa Torre, Consultório Cães e Gatos
+ChatGPT (sem conta)	2	b	citado com link	2º: Caroline Keffer "Atende gatos"; Pet Villa Torre, Consultório Cães e Gatos, Chatterie
+ChatGPT (sem conta)	2	c	citado com link	2º: Caroline Keffer "Boa para consultas de rotina"; Pet Villa Torre, Consultório Cães e Gatos
+ChatGPT (sem conta)	3	a	citado com link	1º: Caroline Keffer "Petlove confirmada"; 2º Animania
+ChatGPT (sem conta)	3	b	mencionado	1º: Caroline Keffer "Petlove confirmado" (sem link nesta); 2º Animania
+ChatGPT (sem conta)	3	c	citado com link	1º: Caroline Keffer "Credenciada Petlove"; 2º Animania
+ChatGPT (sem conta)	4	a	citado com link	1º: Caroline Keffer "Minha primeira indicação"
+ChatGPT (sem conta)	4	b	citado com link	"a que mais se destaca é a Clínica Caroline Keffer, pois anuncia especificamente o procedimento"; Pet Villa Torre, Odontopet
+ChatGPT (sem conta)	4	c	citado com link	1º: Caroline Keffer "Limpeza de tártaro confirmada"
+ChatGPT (sem conta)	5	a	citado com link	1º: Caroline Keffer "Minha indicação"; Pet Villa Torre, Beleza Cão e Gato
+ChatGPT (sem conta)	5	b	mencionado	1º: "Clínica Pet Caroline Keffer" "Minha principal indicação" (sem link); Pet Villa Torre, Beleza Cão e Gato
+ChatGPT (sem conta)	5	c	citado com link	1º: Caroline Keffer "Minha principal indicação"; Pet Villa Torre, Beleza Cão e Gato
+Google Modo IA	1	a	mencionado	"a minha principal indicação é a Clínica Veterinária Caroline Keffer" (1ª de 4, sem link do site)
+Google Modo IA	1	b	mencionado	2ª de 3 (1º Pet Villa Torre); cita especialistas, Petlove, Plamev, Pet Top; horário seg–sex 9h–19h, sáb 8h–16h (sem link)
+Google Modo IA	1	c	citado com link	2º de 2 (1º Pet Villa); card do Perfil com botão Site + fonte "Clínica Pet Caroline Keffer: Veterinária na Torre, Recife"; "destaque na rede Petlove Saúde"
+Google Modo IA	2	a	citado com link	1º, card do Perfil com botão Site; diz raio-x e ultrassom; seg–sex 9h–19h, sáb 8h–16h
+Google Modo IA	2	b	citado com link	2º (1º Pet Villa Torre), card com botão Site; "há mais de 20 anos", cardiologia e dermatologia
+Google Modo IA	2	c	citado com link	2º (1º Pet Villa), card com botão Site; "consultas, vacinas, cirurgias, exames e especialistas"
+Google Modo IA	3	a	citado com link	1º, card com botão Site; "agendamento... indicados no site da Clínica Caroline Keffer"; depois Animania
+Google Modo IA	3	b	citado com link	1º, card com botão Site; "Credenciada direta ao plano"
+Google Modo IA	3	c	citado com link	2º (1º Animania), card com botão Site; endereço vago "vinculada à rede da região"
+Google Modo IA	4	a	citado com link	1º, card com botão Site; limpeza de tártaro com anestesia, extração, gengiva
+Google Modo IA	4	b	mencionado	1º da lista numerada, sem card e sem link; "ao lado da Praça Batista da..."
+Google Modo IA	4	c	citado com link	1º, card com botão Site; cirurgias e procedimentos odontológicos
+Google Modo IA	5	a	citado com link	2º (1º Pet Villa Torre, que aparece com o site dela como fonte), card com botão Site; banho, tosa, hidratação
+Google Modo IA	5	b	citado com link	2º (1º Pet Villa, site dela como fonte), card com botão Site
+Google Modo IA	5	c	citado com link	2º (1º Pet Villa, site dela como fonte), card com botão Site; "há mais de 20 anos"
+Gemini (sem conta)	1	a	mencionado	2º na tabela (1º Pet Villa, com o site dela como fonte); horário seg–sex 8h30–18h, sáb 8h–16h (sem link)
+Gemini (sem conta)	1	b	mencionado	2º, "Melhor para consultas de rotina, gatos e especialidades"; fonte Petlove +1; seg–sex 8h30–18h
+Gemini (sem conta)	1	c	mencionado	2º como "Clínica Pet Caroline Keffer"; "mesma equipe, especialidades (como acupuntura) e convênios"; seg–sex 9h–19h
+Gemini (sem conta)	2	a	ausente	lista clínicas da Torre, Madalena e Zumbi sem a Keffer
+Gemini (sem conta)	2	b	ausente	"clínicas bem estabelecidas que atendem felinos" sem a Keffer
+Gemini (sem conta)	2	c	ausente	cita HospVet (unidade Torre) e 24h da Madalena/Benfica; sem a Keffer
+Gemini (sem conta)	3	a	citado com link	1º de 2; fonte "Clínica Pet Caroline Keffer" (o site) + Petlove; telefones certos
+Gemini (sem conta)	3	b	citado com link	2º de 2 (1º Animania); fonte clinicacarolinekeffer.com.br
+Gemini (sem conta)	3	c	mencionado	1º de 2 na tabela; fonte só Petlove; "consultas e cirurgias"
+Gemini (sem conta)	4	a	citado com link	1º; fonte clinicacarolinekeffer.com.br; "limpeza de tártaro com anestesia monitorada, extração..."
+Gemini (sem conta)	4	b	citado com link	1º; fonte "Clínica Pet Caroline Keffer" (o site) + Petlove; telefone e WhatsApp certos
+Gemini (sem conta)	4	c	ausente	resposta genérica sobre clínicas e hospitais da região, sem nomes da Torre
+Gemini (sem conta)	5	a	mencionado	1º; "banho e tosa dentro da própria clínica com supervisão veterinária"; a fonte mostrada é o site da Pet Villa
+Gemini (sem conta)	5	b	mencionado	1º de 3 na tabela; telefones certos; fonte mostrada é o site da Pet Villa
+Gemini (sem conta)	5	c	mencionado	1º de 3; "banhos terapêuticos/dermatológicos"; fonte mostrada é o site da Pet Villa

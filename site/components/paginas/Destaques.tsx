@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Foto } from "@/components/ui/Foto";
 import Link from "next/link";
 import { ArrowRightIcon, CheckIcon, XIcon } from "@phosphor-icons/react/dist/ssr";
 import { caminhoPublico } from "@/lib/caminho";
@@ -167,7 +167,7 @@ export function BlocoPerfis({ bloco }: { bloco: Extract<Bloco, { tipo: "perfis" 
             <Revelar atraso={0.06 + i * 0.06} className="flex w-full">
               <article className="perfil">
                 <div className="moldura-pata relative mx-auto aspect-4/5 w-full max-w-[320px]">
-                  <Image
+                  <Foto
                     src={caminhoPublico(p.foto.src)}
                     alt={p.foto.alt}
                     fill

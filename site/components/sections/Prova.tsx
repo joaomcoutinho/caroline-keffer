@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Foto } from "@/components/ui/Foto";
 import { Revelar } from "@/components/ui/Revelar";
 import { NumeroContado } from "@/components/ui/NumeroContado";
 import { caminhoPublico } from "@/lib/caminho";
@@ -31,7 +31,7 @@ export function Prova() {
           <Revelar key={item.rotulo} atraso={i * 0.08} className="h-full">
             <figure className="cartaz-numero">
               <div className="cartaz-oval moldura-pata">
-                <Image
+                <Foto
                   src={caminhoPublico(item.foto)}
                   alt={item.fotoAlt}
                   fill

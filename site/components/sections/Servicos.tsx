@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Foto } from "@/components/ui/Foto";
 import Link from "next/link";
 import { MapPinIcon, ArrowRightIcon } from "@phosphor-icons/react/dist/ssr";
 import { Revelar } from "@/components/ui/Revelar";
@@ -45,7 +45,7 @@ export function Servicos() {
             <Revelar atraso={0.12}>
               <a href={contato.mapa} target="_blank" rel="noopener noreferrer" className="casa-cartao">
                 <span className="casa-cupula">
-                  <Image
+                  <Foto
                     src={caminhoPublico("/images/fachada_ceu.webp")}
                     alt="Fachada da Clínica Veterinária Caroline Keffer"
                     fill

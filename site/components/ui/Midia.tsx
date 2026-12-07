@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Foto } from "./Foto";
 import { CameraIcon } from "@phosphor-icons/react/dist/ssr";
 import { caminhoPublico } from "@/lib/caminho";
 
@@ -61,7 +61,7 @@ export function Midia({
         className={`relative overflow-hidden bg-surface-3 ${forma} ${mescla} ${className}`}
         style={estilo}
       >
-        <Image
+        <Foto
           src={caminhoPublico(src)}
           alt={alt}
           fill

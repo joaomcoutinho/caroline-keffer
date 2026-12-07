@@ -48,10 +48,17 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
 7. Pode deixar o site aberto para as ferramentas de inteligência artificial aprenderem com o
    texto? Isso não muda nada na busca do Google. Se a senhora não se importar, a gente deixa
    como está. [0.10]
-8. Vocês atendem bichos exóticos e aves (com o Dr. Rivaldo)? Se sim, a gente faz uma página só
-   para isso, porque tem gente procurando "clínica de exóticos" no Google. [1.81]
-9. A clínica ainda atende pela Plamev? Nos sites do PetHealth, da Petlove, da CARE e do Pet Top a
-   clínica aparece na rede; no da Plamev não conseguimos confirmar. [1.47]
+8. Exóticos e aves com o Dr. Rivaldo: já deixamos pronta uma página só para isso, porque tem
+   gente achando a clínica no Google por "clínica de exóticos" e "veterinário de ave silvestre na
+   Torre". Para publicar, falta saber: quais bichos ele atende (calopsita, periquito, papagaio,
+   coelho, roedores, répteis?), o CRMV dele, em que dias e horários, se faz exame (sangue,
+   raio-x) e se atende urgência de exótico, e o valor da consulta, se puder dizer. Se tiver uma
+   foto dele atendendo uma ave ou um bichinho, melhor ainda. [1.81]
+9. Planos: a clínica ainda atende pela Plamev? Nos sites do PetHealth, da Petlove, da CARE e do
+   Pet Top a clínica aparece na rede; no da Plamev não conseguimos confirmar. E a clínica é
+   credenciada da Pet Life ou da Dog Life? As duas aparecem ligadas à clínica na internet. Se não
+   for, a gente pede para tirarem. A CARE também diz que a clínica faz urgência e emergência,
+   oftalmologia e urologia: isso está certo? [1.47, 4.10]
 10. Vacina de giárdia: no site ela aparece como opcional, só com indicação da veterinária, porque a
    associação mundial de veterinários (WSAVA) não a coloca no calendário básico. Está certo assim
    para a senhora? [1.47]
@@ -67,8 +74,8 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
 2. Revisão: a senhora (e a Dra. Adriana, na acupuntura) dá uma lida nas páginas de serviço para
    conferir se está tudo certo do ponto de vista clínico? A gente manda a lista com os links.
    Quantos textos por mês a senhora consegue revisar? [1.45, 0.25]
-3. Fotos dos aparelhos de raio-x, ultrassom e eletro, e a formação da senhora (faculdade e
-   ano) para a página da equipe. Se der, retrato da Camila, da Gerlane e do Lucas. [1.82, 1.44]
+3. Fotos de um ultrassom e de um eletro sendo feitos na clínica (o raio-x já tem foto), e a
+   formação da senhora (faculdade e ano) para a página da equipe. Se der, retrato da Camila, da Gerlane e do Lucas. [1.82, 1.44]
 4. As dúvidas que mais chegam no WhatsApp e no balcão nos últimos 1 a 3 meses (só as perguntas,
    sem nome nem telefone). Elas viram as perguntas do site. [0.18, 1.48]
 5. O que mais sai na clínica hoje, o que a senhora quer vender mais e o que não quer
@@ -91,7 +98,21 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
    com a gente. [4.45]
 11. E-mail: o clinicacarolinekeffer@gmail.com aparece no site. Alguém lê essa caixa? Vamos mandar
    um e-mail de teste; é só responder "recebido". [1.26]
-12. Combinado: os números de busca que a gente mostra são faixa, não promessa de visita; página
+12. Parceiros: quais são os médicos ou empresas que trazem o raio-x, o ultrassom e o eletro, e
+   qual laboratório faz os exames de sangue? Muitos têm no site uma lista de "clínicas
+   parceiras". Com os nomes, a gente acha o site de cada um e escreve o pedido para a clínica
+   mandar: entrar na lista com o link do site da clínica. É o tipo de link que mais ajuda no
+   Google. [4.33]
+13. Telefone antigo: na Receita Federal o CNPJ da clínica ainda está com o (81) 3268-5979, e
+   vários sites copiam de lá. O contador consegue trocar pelo (81) 3082-0083? [4.10]
+14. Planos com dados errados: o Pet Top e o PetHealth mostram horário errado (o certo é segunda a
+   sexta 9h às 19h e sábado 8h às 16h), o Pet Top e a CARE estão sem o telefone fixo, e a CARE
+   mostra o endereço como "63 A". Como a clínica é a credenciada, o pedido precisa sair de vocês.
+   O texto de cada um já está pronto; a gente manda para vocês só copiarem. [4.10]
+15. Instagram antigo (@clinicacaroline_keffer): está parado desde 2021 e ainda mostra outro
+   WhatsApp. Dá para trocar a bio por "Nos mudamos para @clinicapet_carolinekeffer" com o link
+   do site, ou arquivar a conta? [4.10]
+16. Combinado: os números de busca que a gente mostra são faixa, não promessa de visita; página
    de bairro traz visita pelo Google, mas não coloca a clínica no mapa de outro bairro. [0.26]
 
 ---
@@ -100,7 +121,13 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
 
 - Feito em 07/12: troca da hospedagem pra conta paga da MXC, SPF e DMARC no ar, diário do Perfil
   (`PERFIL-EDICOES.md`), cartão e QR das avaliações, conferência fato a fato dos textos com as
-  correções publicadas (1.47, `docs/CONFERENCIA-FATOS-2026-12-07.md`).
+  correções publicadas (1.47, `docs/CONFERENCIA-FATOS-2026-12-07.md`), foto do mês zero nas IAs
+  (3.08, `docs/ia-foto-mes-zero/`), estudo de demanda com Search Console, Perfil e Google real
+  (0.21/0.22, §12 do `ESTUDO-DE-DEMANDA.md`), notificações do Perfil conferidas (4.38), varredura
+  dos diretórios e planos (4.10/4.33, `docs/seo-local/varredura-externa-2026-12-07.md`), memorando
+  da tabela de preços para o advogado (1.121, `docs/juridico/`), página de exóticos pronta no ramo
+  `pagina-exoticos` (1.81), pergunta "é arriscado?" na página de tártaro e coordenada no banho e
+  tosa e na loja (no ar).
 - Com data: geogrid de novo (6.10), páginas de bairro medidas em 06/01, 05/02 e 07/03/2027 (6.11,
   7.22), perguntas às IAs de 60-90 dias (7.03), rotina mensal (7.04, 7.06, 7.08, 7.23, 7.25).
 - Do JM (1 minuto cada, no celular): abrir o Perfil deslogado e tocar no botão de conversa (4.25);
