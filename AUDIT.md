@@ -1,114 +1,67 @@
-# Auditoria — Clínica Pet Caroline Keffer · 2026-10-06
+# Auditoria — Clínica Pet Caroline Keffer · 2026-12-07
 
-**URL auditada:** https://joaomcoutinho.github.io/caroline-keffer/ (prévia no GitHub Pages)
-**Domínio do cliente:** clinicacarolinekeffer.com.br — **no ar desde 06/10/2026** (Cloudflare Pages)
-**Perfil:** institucional estático (Next.js `output: export`, GitHub Pages) · **Jurisdição:** BR
-**Recorrência:** não respondida — tratada como **não** até alguém dizer o contrário
-**Escopo pedido:** arquivos e configuração técnica de SEO, política de privacidade, termos e cookies
-**Módulos rodados:** 00, 01, 02, 06 (régua: blocos 1, 2, 3, 5, 6, 11, 12, 15)
+**URL auditada:** https://clinicacarolinekeffer.com.br · **Domínio do cliente:** o mesmo (no ar desde 06/10/2026, Cloudflare Pages)
+**Perfil:** institucional local estático (Next.js export) · **Jurisdição:** BR
+**Recorrência:** sim, plano mensal de R$ 200 (`[plano]`) · **Módulos rodados:** 00, 01, 02, 03 (local e citação), 04 (sem medição nova), 05, 06, 07 (observação)
+**Ficha:** `SEO.md` · 353 itens · 145 feitos · 129 N/A · 79 abertos (64,7% de 224 que valem)
 
-> ⚠️ Auditado no subdomínio da plataforma, não no domínio do cliente.
-> O que depende do domínio (www × apex, e-mail, robô na borda) ficou em "Não verificado".
+> A auditoria anterior (06/10/2026, na prévia do GitHub Pages) está no histórico do git.
 
 ## Resumo
 
-A base técnica estava boa: 404 de verdade, sitemap fiel às 38 páginas, OG e canônica
-em todas as páginas, zero rastreador, e uma política de privacidade que descreve este
-site de fato. Foram corrigidos 6 defeitos, nenhum crítico. O que falta agora não é
-código: é o **domínio no ar** e a **decisão sobre medição**.
+O site está tecnicamente limpo: as 39 páginas do mapa do site respondem 200, não há imagem nem
+link interno quebrado, o console não tem erro, a medição chega ao GA4 e a contagem sem cookie conta
+quem aceita, recusa e não clica. Nenhum achado crítico no código. Hoje entraram 3 correções que
+eram defeito de conteúdo (planos desatualizados), a trilha de navegação e as 6 páginas de bairro.
+**O gargalo é o mapa, não o site:** no geogrid do mês zero a clínica não aparece no top 3 em nenhum
+dos 100 pontos, e o que move o mapa (Perfil, avaliações, citações) depende da clínica e do JM.
 
 ## Crítico
 
-- [x] **O site não estava no domínio da clínica** — ausência (P0-1). **Resolvido em 06/10/2026.**
-  Domínio na Cloudflare (nameservers `audrey`/`guy`, delegação AA no registro.br), site no
-  Cloudflare Pages `clinica-caroline-keffer`, certificado válido até 05/01/2027.
-  **Evidência:** home 200 com canônica no domínio, sem `noindex` nem `x-robots-tag`;
-  `robots.txt` com `Allow: /` + sitemap; 38/38 URLs do sitemap → 200; 404 → 404;
-  `https://www…/especialidades/cardiologia/?utm_source=teste` → 301 para o apex com caminho
-  e query; `http://www…/equipe/` → 2 saltos → 200 no apex; OAI-SearchBot, GPTBot, ClaudeBot,
-  PerplexityBot, Googlebot e bingbot → 200. O `.pages.dev` sai com `x-robots-tag: noindex`.
-  Publicar: `npm run publicar` em `site/`.
+- [ ] **Avaliação 5 estrelas da própria dona no Perfil** — "Dra. Caroline KOS" avaliou a clínica (06/12).
+  **Evidência:** a avaliação no Perfil, lida em 07/12. Avaliar o próprio negócio fere a política do Google e é motivo de suspensão (4.45, 7.19).
+  **Conserto:** a Dra. Carol apaga pelo Maps dela (texto pronto em `docs/mensagem-dra-carol-2026-12-07.md`, mensagem 1). **Custo:** 2 min, dela.
 
-- [ ] **Nenhuma medição instalada** — ausência (P0-4). Não é falha de conformidade: é a
-  clínica sem nenhum dado sobre o próprio site.
-  **Evidência:** navegador em 2 páginas → 0 cookie, 0 storage, único host carregado
-  `joaomcoutinho.github.io`.
-  **Conserto:** responder a pergunta de recorrência e então decidir. Search Console e Bing
-  Webmaster **não usam cookie** e entram em qualquer cenário assim que o domínio existir.
-  GA4/Clarity só com banner (Aceitar/Recusar em peso igual) **e** a política atualizada antes.
+## Importante
 
-## Importante — corrigido nesta auditoria
-
-- [x] **Nota do Google marcada como avaliação da clínica** — defeito (bloco 16).
-  `aggregateRating` (4,8 · 130) no `VeterinaryCare` da home, sem avaliação publicada no site.
-  Removido do JSON-LD; a nota continua no texto. `components/DadosEstruturados.tsx`
-- [x] **Urgência "até as 18h nos dias de funcionamento"** — defeito: no sábado a clínica fecha
-  às 16h. Estava em 7 textos, incluindo FAQ com `FAQPage`, termos de uso e `llms.txt`.
-  Agora: "até as 18h de segunda a sexta e até as 16h no sábado".
-- [x] **`llms.txt` listava a Gerlane (recepção)**, que saiu da equipe em 02/10.
-- [x] **404 com canônica para a home e duas metas robots** — defeito (bloco 2).
-  `app/not-found.tsx`: canônica removida; fica só o `noindex` que o Next emite.
-- [x] **`lastmod` da home era a data do build** — defeito (bloco 2): mudava a cada deploy.
-  Agora vem de `meta.revisao` em `content/site.ts`. Saíram `changefreq` e `priority`
-  (ignorados pelo Google). Páginas que mudaram de texto hoje ganharam `2026-10-06`.
-- [x] **Virada para o domínio dependia de 3 ajustes manuais** (basePath, URL, liberar
-  indexação) — esquecer um deixava o site no ar sem indexar ou com canônica no github.io.
-  Agora é **uma variável** no GitHub. Build dos dois modos testado (ver "Passou").
+- [x] **Planos com fato desatualizado** — consertado hoje. A PetHealth tirou o Pet Max e o Pet Basic de Recife; a Petlove só libera o uso depois do microchip; o prazo de 72 h da Plamev não tem fonte; "7 em cada 10" do tártaro não tinha fonte.
+  **Evidência:** páginas das operadoras relidas em 07/12 (links agora visíveis embaixo de cada bloco). Commit f08c957.
+- [x] **Sem trilha de navegação em 19 páginas de 2º nível** (1.43) — consertado hoje, trilha visível + `BreadcrumbList` gerados da mesma lista. Commit be554b9.
+- [ ] **Mapa fraco em volta do endereço** (3.22) — top 3 em 0 de 25 pontos nas 4 buscas; posição média 20,0 em "veterinário" e 19,4 em "clínica veterinária"; ela só aparece no alfinete e a 1 km dele.
+  **Evidência:** `docs/seo-local/geogrid-2026-12-07/` (segunda 07/12, 14:09-15:03, clínica aberta, zoom 16).
+  **Conserto:** avaliação contínua (4.05), atributos do Perfil (4.27), Bing Places e Apple (4.06, 4.07), citações iguais (4.10), concorrente irregular denunciado (4.31). Repetir a grade no 6.10. **Custo:** contínuo; depende da clínica e do JM.
+- [ ] **Páginas de bairro no ar sem a clínica confirmar que atende esses bairros** (1.84) — passam nos outros 5 critérios (provas com fonte, 5-7% de texto igual, title e H1 únicos, hub, `Service` + `areaServed`). Publicadas por decisão do JM.
+  **Conserto:** um "sim" da Dra. Carol (mensagem 2, item 9).
+- [ ] **Afirmações ainda marcadas `VALIDAR` no código** (1.12) — estacionamento em frente, atendimento sem hora marcada, linhas da equipe.
+  **Conserto:** a clínica confirma (mensagem 2, item 4) ou o texto sai.
 
 ## Nice-to-have
 
-- [ ] **`BreadcrumbList`** nas páginas internas, junto com uma trilha visível
-  (ex.: Especialidades › Cardiologia). Hoje não há nenhuma das duas — não é defeito.
-- [ ] **`og:image` por página.** Todas usam `og.jpg` (carrega, 1200×630). Uma imagem por
-  serviço melhora o card no WhatsApp, que é por onde o site mais circula.
-- [ ] **Decisão escrita sobre robô de treino de IA** (GPTBot, Google-Extended).
-  Hoje nenhum é bloqueado, o que é o padrão seguro. É do dono, não da agência.
-
-## Como virar para o domínio (GitHub Pages — não usado; produção é Cloudflare)
-
-1. Apontar o DNS do domínio para o GitHub Pages (apex: registros A do Pages; `www`: CNAME
-   para `joaomcoutinho.github.io`).
-2. Repositório → Settings → Pages → **Custom domain** = `clinicacarolinekeffer.com.br`
-   e marcar **Enforce HTTPS** depois do certificado sair.
-3. Settings → Secrets and variables → Actions → **Variables** → `SITE_DOMINIO` =
-   `clinicacarolinekeffer.com.br`. Rodar o workflow (aba Actions → Run workflow).
-4. Conferir: `curl -sI https://www.clinicacarolinekeffer.com.br/equipe/` → 301 para o
-   apex **com o caminho**; `robots.txt` com `Allow: /`; home sem `noindex`.
-5. Search Console + Bing Webmaster, enviar `sitemap.xml`.
+- [ ] **Domínio sem e-mail e sem SPF/DMARC** — `clinicacarolinekeffer.com.br` não tem MX, SPF nem DMARC (a clínica usa Gmail). Domínio que não envia e-mail pode publicar `v=spf1 -all` e DMARC `p=reject` para ninguém mandar e-mail falso em nome dele. Não está na lista mestre (precisa entrar com fonte antes, regra 8) e é mudança de DNS: só com OK do JM. **Custo:** 10 min.
+- [ ] **Clique no WhatsApp gera 2 eventos** (`clique_whatsapp` e o `click` da medição automática). Não é defeito: o painel e o relatório contam só `clique_whatsapp` (1.27).
+- [ ] **Dimensões personalizadas `link_url` e `local`** registradas no GA4 — não dá para ver de fora (3.10); conferir no painel.
 
 ## Passou
 
-- 404 real: URL inventada → status 404, página na identidade do site, com atalhos e WhatsApp
-- `robots.txt` e `noindex` na prévia — correto: a prévia não compete com o domínio (GP-01)
-- Build no modo domínio: `Allow: /` + sitemap absoluto, home indexável, canônica/OG/JSON-LD
-  no domínio, arquivos na raiz; servido localmente, 7/7 URLs → 200
-- Sitemap com as 38 páginas reais, sem página morta, `lastmod` pela revisão de conteúdo
-- Título, descrição, canônica para si mesma e OG/Twitter em cada página (amostra de 6)
-- `og:image` absoluta e carregando (200, `image/jpeg`)
-- Favicon: `.ico` (200) + PNG 512 + apple-icon. Na home o Next não lista o `.ico`, mas o
-  navegador pede `/favicon.ico` na raiz e ele existe — não é achado
-- `lang="pt-BR"`, um `<h1>` por página, conteúdo e links no HTML servido (sem depender de JS)
-- JSON-LD: `VeterinaryCare` com razão social, CNPJ, endereço e horário; `WebPage` com
-  `dateModified`, `FAQPage` e `Service` nas internas
-- Zero cookie, zero `localStorage`/`sessionStorage`, zero iframe, zero host de terceiro,
-  fontes servidas pelo próprio site — **sem banner, porque não há o que consentir**
-- Política de privacidade: controlador com razão social e CNPJ, finalidades, compartilhamento,
-  prazo numérico (prontuário ≥ 5 anos, CFMV 1.321/2020), canal do titular com prazo de 15 dias
-- Termos de uso: conteúdo informativo, emergência, agendamento, valores, planos
-- Rodapé: links de política e termos em todas as páginas; CNPJ visível
-- Toda imagem com `alt`; console sem erro em 2 páginas
+- Portão 0: domínio resolve, `www` e `http` levam ao mesmo caminho profundo em 1 pulo, sem `noindex`, `robots.txt` aberto com o mapa do site, 404 de verdade.
+- 39 páginas no mapa do site, todas 200; 0 imagem quebrada, 0 `og:image` quebrada, 0 link interno quebrado; `/x` faz 308 para `/x/`.
+- Título, descrição, canônica, OG (4 tags), um H1 e `lang="pt-BR"` em todas as páginas; `conferir-seo` 0 falha; `conferir-build` ok.
+- Medição: `page_view` na entrada e na troca de página, `clique_whatsapp` e `clique_telefone` com `local`, nada antes do aceite.
+- Contagem sem cookie: conta quem não clica, quem recusa, quem aceita e quem pede para não ser rastreado (GPC/DNT); o GA4 só recebe de quem aceita.
+- Console sem erro em 3 páginas (home, /como-chegar/gracas/, /planos-de-saude-pet/petlove-saude/).
+- Cabeçalhos: HSTS, `X-Frame-Options`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`; sem sourcemap e sem segredo no bundle; `/.git` e `/.env` dão 404.
+- Política de privacidade e termos no ar e linkados no rodapé.
+- Rotina de dezembro (7.23): Safe Browsing sem alerta, Problemas de segurança e Ações manuais sem nada, 1 usuário no Search Console (o JM), 1 mapa do site (o nosso), `site:` só com páginas da clínica. Mapa do site reenviado hoje.
 
 ## Não verificado
 
-- **www × apex e HTTPS no domínio** — o domínio não existe ainda
-- **Robô de IA bloqueado na borda** (`OAI-SearchBot` etc.) — só dá para testar no domínio
-- **E-mail** (SPF/DMARC/MX) — o contato é `@gmail.com`, então não se aplica ao domínio hoje
-- **Rich Results Test** — rodar depois da virada, uma amostra por tipo de página
-- **Perfil da Empresa no Google** — fora do escopo pedido
-- **Contraste e teclado** — fora do escopo pedido
+- **Velocidade no celular hoje:** a cota diária do PageSpeed acabou e o Lighthouse local não rodou. Última medição: 19/11 (1.20 aprovado). Repetir na rotina de janeiro (7.08).
+- **Configurações internas do GA4** (retenção, Sinais, filtro interno, evento principal, vínculo com o Search Console): o `conferir-painel` não tem o acesso de leitura configurado nesta máquina.
+- **Linha real no banco do contador** (2ª prova da contagem): o envio passou; a linha no banco não foi lida.
+- **Usuários do Perfil da Empresa** conferidos com a clínica (parte do 7.23).
+- **Citação em IA:** a foto do mês zero (3.08) não foi tirada; GA4 sem visita vinda de IA ainda (3.20).
 
 ## Limites desta auditoria
 
-GitHub Pages não deixa definir cabeçalho HTTP; sem login no site, a falta de CSP/HSTS não é
-achado (bloco 15). Dado de campo de performance não existe num site sem tráfego.
-O playbook usado tem menos de 12 meses de revisão.
+- O salto do servidor do contador para o banco e o que o Google faz com o Perfil não se veem de fora.
+- O geogrid é uma foto de uma tarde (segunda, 14-15h, aberto); posição no mapa muda com hora e com quem busca.
