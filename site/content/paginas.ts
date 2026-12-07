@@ -207,7 +207,7 @@ const especialidades: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Qual especialista o seu pet precisa?",
-      intro: "Pelos sinais que ele mostra em casa. Na dúvida, a consulta clínica aponta o caminho.",
+      intro: "O especialista certo depende dos sinais que o seu pet mostra em casa. Na dúvida, a consulta clínica aponta o caminho.",
       colunas: 3,
       itens: [
         {
@@ -326,7 +326,7 @@ const cardiologia: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Quando procurar o cardiologista.",
-      intro: "Coração doente costuma dar sinal fora do coração. Estes são os mais comuns:",
+      intro: "Procure o cardiologista quando o seu pet mostrar um destes sinais, porque coração doente costuma dar sinal fora do coração.",
       colunas: 3,
       itens: [
         { titulo: "Tosse à noite", texto: "Principalmente quando ele deita, ou logo ao acordar.", icone: "moon" },
@@ -469,7 +469,7 @@ const dermatologia: Pagina = {
       tipo: "texto",
       titulo: "As causas mais comuns.",
       paragrafos: [
-        "Coceira quase nunca é o diagnóstico: é o sintoma. O trabalho do dermatologista é descobrir o que está por trás, porque o tratamento muda completamente de uma causa para outra.",
+        "As causas mais comuns de coceira em cães e gatos são a picada de pulga, a dermatite atópica, a alergia alimentar, fungos e bactérias e as sarnas. Coceira quase nunca é o diagnóstico: é o sintoma. O trabalho do dermatologista é descobrir o que está por trás, porque o tratamento muda completamente de uma causa para outra.",
       ],
       causas: [
         { titulo: "Picada de pulga", detalhe: "Uma picada basta para a alergia coçar por dias.", icone: "bug", selo: "Mais comum" },
@@ -558,7 +558,7 @@ const nefrologia: Pagina = {
     {
       tipo: "aviso",
       titulo: "Gato que não consegue urinar é emergência.",
-      intro: "Principalmente o macho: pode ser obstrução da uretra, e ela não espera.",
+      intro: "O gato macho corre mais risco: pode ser obstrução da uretra, e ela não espera.",
       sinais: [
         { titulo: "Vai à caixa e não sai nada", detalhe: "Várias vezes seguidas, fazendo força.", icone: "cat" },
         { titulo: "Sai pouco, com sangue", detalhe: "Gotas avermelhadas ou xixi escuro.", icone: "drop" },
@@ -635,6 +635,7 @@ const pneumologia: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Sinais para investigar.",
+      intro: "Tosse, chiado, espirro e respiração com esforço são os sinais que levam à pneumologia.",
       colunas: 3,
       itens: [
         { titulo: "Tosse que não passa", texto: "Mais de alguns dias, ou que piora à noite.", icone: "wind" },
@@ -648,7 +649,7 @@ const pneumologia: Pagina = {
     {
       tipo: "perfis",
       titulo: "Quem precisa de mais atenção.",
-      intro: "No calor de Recife, esses três grupos sofrem mais, e é aí que o acompanhamento evita a crise.",
+      intro: "Cães de focinho curto, raças pequenas e gatos são os que mais sofrem para respirar no calor de Recife, e o acompanhamento ajuda a evitar a crise.",
       itens: [
         {
           titulo: "Cães de focinho curto",
@@ -750,6 +751,7 @@ const nutricaoGastro: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Quando procurar.",
+      intro: "Procure a nutrição e a gastroenterologia quando o seu pet tiver vômito, diarreia, falta de apetite ou peso fora do ideal.",
       colunas: 3,
       itens: [
         { titulo: "Vômito frequente", texto: "Mais de uma vez por semana não é normal, nem em gato.", icone: "warning" },
@@ -764,7 +766,7 @@ const nutricaoGastro: Pagina = {
       tipo: "texto",
       titulo: "O que a nutrição veterinária resolve.",
       paragrafos: [
-        "Ração boa para um pet saudável pode ser errada para um pet com doença. A dieta certa ajuda a controlar doença renal, cardíaca, alergia alimentar e intestino sensível, e às vezes faz mais diferença que o remédio.",
+        "A nutrição veterinária ajuda a controlar doença renal, cardíaca, alergia alimentar e intestino sensível com a dieta certa para cada pet. Ração boa para um pet saudável pode ser errada para um pet com doença, e às vezes a dieta faz mais diferença que o remédio.",
       ],
       // VALIDAR: se a clínica formula alimentação natural.
       causas: [
@@ -897,7 +899,7 @@ const cirurgia: Pagina = {
       tipo: "texto",
       titulo: "Por que a limpeza de tártaro precisa de anestesia.",
       paragrafos: [
-        "A doença fica embaixo da gengiva, não no branco do dente. Raspar e polir ali só dá com o pet anestesiado: sem dor e sem risco de engolir o tártaro.",
+        "A limpeza de tártaro precisa de anestesia porque a doença fica embaixo da gengiva, e não no branco do dente. Raspar e polir ali só dá com o pet anestesiado: sem dor e sem risco de engolir o tártaro.",
         "Sem anestesia, sai só o que aparece. E 7 em cada 10 cães e gatos já têm doença dentária aos 3 anos: por isso a boca é avaliada em toda consulta.",
       ],
       /* Foto genérica de exame (06/10/2026, JM) até chegar uma da limpeza de
@@ -911,7 +913,7 @@ const cirurgia: Pagina = {
     {
       tipo: "limites",
       titulo: "O que a nossa internação é, e o que não é.",
-      intro: "Dito com clareza antes, para ninguém descobrir no dia.",
+      intro: "A internação da clínica é de dia: o pet se recupera aqui depois da cirurgia e vai para casa no fim do dia.",
       /* Confirmado pela clínica (29/09/2026): a internação não é 24h. Os pets
          ficam durante o dia e vão para casa à noite. */
       e: {
@@ -1126,7 +1128,7 @@ const checkUp: Pagina = {
     {
       tipo: "fases",
       titulo: "O check-up em cada fase da vida.",
-      intro: "Orientação geral, com base nas diretrizes da AAHA e da AVMA. O intervalo certo para o seu pet sai da consulta.",
+      intro: "Filhote, adulto e idoso pedem intervalos e exames diferentes. É uma orientação geral, com base nas diretrizes da AAHA e da AVMA, e o intervalo certo para o seu pet sai da consulta.",
     },
     {
       tipo: "cartoes",
@@ -1229,7 +1231,7 @@ const planos: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Credenciada aos cinco, na Torre.",
-      intro: "Toque no seu plano para ver como ele funciona aqui na clínica.",
+      intro: "A Clínica Pet Caroline Keffer é credenciada a cinco planos de saúde pet, na Torre. Toque no seu para ver como ele funciona aqui.",
       colunas: 3,
       itens: [
         {
@@ -1353,8 +1355,8 @@ const equipe: Pagina = {
       titulo: "Dra. Caroline Keffer",
       // CRMV confirmado pela clínica (29/09/2026). VALIDAR: formação e especializações.
       paragrafos: [
-        "Em mais de 20 anos na Torre, ela viu filhote virar idoso e tutor virar cliente de casa. Não é rodízio de plantonista: é a mesma veterinária acompanhando a história do seu pet.",
-        "É pouco comum, e é exatamente o que faz diferença quando o diagnóstico depende de saber como ele era antes de adoecer.",
+        "A Dra. Caroline Keffer (CRMV-PE 3053) é a médica veterinária responsável técnica da clínica, na Torre. Em mais de 20 anos ali, ela viu filhote virar idoso e tutor virar cliente de casa. Não é rodízio de plantonista: é a mesma veterinária acompanhando a história do seu pet.",
+        "Isso faz diferença quando o diagnóstico depende de saber como ele era antes de adoecer.",
       ],
       lista: ["Médica Veterinária · CRMV-PE 3053", "Responsável técnica da clínica", "Mais de 20 anos atendendo na Torre"],
       foto: {
@@ -1368,7 +1370,7 @@ const equipe: Pagina = {
       tipo: "especialistas",
       titulo: "As especialidades da clínica.",
       intro:
-        "Cinco especialidades para quando o caso pede um olhar específico, no lugar que seu pet já conhece e com o histórico à mão.",
+        "A clínica tem cinco especialidades para quando o caso pede um olhar específico, no lugar que seu pet já conhece e com o histórico à mão.",
     },
   ],
   faq: {
@@ -1464,7 +1466,7 @@ const banhoTosa: Pagina = {
     {
       tipo: "passos",
       titulo: "De quanto em quanto tempo dar banho.",
-      intro: "Orientação geral. O intervalo certo depende da pele, do pelo e da rotina do seu pet.",
+      intro: "O intervalo entre um banho e outro depende da pele, do pelo e da rotina do seu pet. Os prazos abaixo são orientação geral.",
       itens: [
         { titulo: "Cão de pelo curto", texto: "Em geral, a cada 15 a 30 dias. Banho demais resseca a pele." },
         { titulo: "Cão de pelo longo", texto: "Pode pedir intervalo menor, com escovação em casa entre um e outro." },

@@ -45,7 +45,7 @@ export const vacinacao: Pagina = {
     {
       tipo: "cartoes",
       titulo: "As vacinas aplicadas aqui.",
-      intro: "Lista confirmada pela clínica. Quais o seu pet precisa, e quando, sai da consulta.",
+      intro: "A clínica aplica a polivalente e a antirrábica em cães e gatos e, só em cães, a gripe canina, a giárdia e o ProHeart. Quais o seu pet precisa, e quando, sai da consulta.",
       colunas: 3,
       itens: [
         {
@@ -334,7 +334,7 @@ export const odontologia: Pagina = {
     {
       tipo: "limites",
       titulo: "A limpeza que trata, e a que só disfarça.",
-      intro: "A doença está embaixo da gengiva, e não no branco do dente.",
+      intro: "A limpeza que trata é feita com anestesia, acima e abaixo da gengiva, porque a doença está embaixo da gengiva, e não no branco do dente.",
       e: {
         titulo: "É",
         itens: [
@@ -583,7 +583,7 @@ export const laboratorio: Pagina = {
       tipo: "texto",
       titulo: "Quando o exame de sangue é pedido.",
       paragrafos: [
-        "No check-up do ano, mesmo sem sintoma: é ele que acha a doença de rim, fígado ou a diabetes antes de aparecer. E sempre antes de anestesia, para a cirurgia ser segura.",
+        "O exame de sangue é pedido no check-up do ano, mesmo sem sintoma, e sempre antes de anestesia, para dar segurança à cirurgia. No check-up, ele ajuda a achar a doença de rim, fígado ou a diabetes antes de aparecer.",
         "Também no pet idoso, em quem toma remédio todo dia e no acompanhamento de doença crônica. Repetir no mesmo lugar permite comparar com o resultado anterior, e é a mudança que acende o alerta.",
       ],
       lista: ["Check-up anual", "Antes de anestesia", "Pet idoso", "Remédio de uso contínuo", "Doença crônica"],
@@ -797,7 +797,7 @@ export const urgencia: Pagina = {
     {
       tipo: "limites",
       titulo: "O que a urgência aqui é, e o que não é.",
-      intro: "Dito com clareza antes, porque numa urgência cada minuto conta.",
+      intro: "A clínica atende urgência até as 18h (no sábado, até as 16h), mas não é plantão 24 horas.",
       /* Horário confirmado (01/10/2026): sáb 8h–16h, então no sábado a
          urgência vai até o fechamento. */
       e: {
@@ -880,7 +880,7 @@ export const ortopedia: Pagina = {
       tipo: "texto",
       titulo: "O que a ortopedia trata.",
       paragrafos: [
-        "Osso, articulação, ligamento e tendão. Do cão pequeno com o joelho que sai do lugar ao grande que manca depois de uma corrida, e do filhote que caiu do sofá ao idoso com dor de artrose.",
+        "A ortopedia veterinária trata osso, articulação, ligamento e tendão de cães e gatos. Vai do cão pequeno com o joelho que sai do lugar ao grande que manca depois de uma corrida, e do filhote que caiu do sofá ao idoso com dor de artrose.",
       ],
       // VALIDAR: lista de procedimentos ortopédicos que a clínica opera (mesma pendência da página de cirurgia).
       causas: [
@@ -990,7 +990,7 @@ export const acupuntura: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Quando a acupuntura ajuda.",
-      intro: "Ela entra junto do tratamento que o seu pet já faz, para ele viver com mais conforto.",
+      intro: "A acupuntura ajuda no alívio da dor, na ortopedia, em problemas neurológicos, na mobilidade, na ansiedade e no pós-cirúrgico, sempre junto do tratamento que o seu pet já faz.",
       colunas: 3,
       itens: [
         { titulo: "Dor", texto: "Alívio da dor que não passa, da articulação à coluna.", icone: "pill" },
@@ -1005,7 +1005,7 @@ export const acupuntura: Pagina = {
       tipo: "texto",
       titulo: "Dra. Adriana Lyra",
       paragrafos: [
-        "A Dra. Adriana é médica veterinária e cuida da acupuntura na clínica. A terapia estimula pontos específicos do corpo e ajuda a ativar os mecanismos naturais de recuperação do organismo, trazendo mais conforto, equilíbrio e qualidade de vida.",
+        "A Dra. Adriana Lyra (CRMV-PE 7763) é a médica veterinária que cuida da acupuntura na clínica. A terapia estimula pontos específicos do corpo e ajuda a ativar os mecanismos naturais de recuperação do organismo, trazendo mais conforto, equilíbrio e qualidade de vida.",
         "Faz diferença principalmente para cães e gatos idosos, que convivem com dor e rigidez e merecem envelhecer bem.",
       ],
       lista: ["Médica Veterinária · CRMV-PE 7763", "Acupuntura veterinária", "Cães e gatos, de filhote a idoso"],
@@ -1018,6 +1018,7 @@ export const acupuntura: Pagina = {
     {
       tipo: "passos",
       titulo: "Como funciona.",
+      intro: "O tratamento com acupuntura começa por uma avaliação com a Dra. Adriana Lyra e segue em sessões, com a evolução acompanhada a cada uma.",
       itens: [
         {
           titulo: "Avaliação",

@@ -540,7 +540,7 @@ export const comoChegar: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Saindo dos bairros vizinhos.",
-      intro: "Distância de carro, medida no mapa. O tempo depende do trânsito.",
+      intro: "Dos bairros vizinhos até a clínica, na Torre, são de 1,6 km a 5 km de carro, medidos no mapa. O tempo depende do trânsito.",
       colunas: 3,
       itens: [
         { titulo: "Graças", texto: "1,6 km pela Ponte da Torre. 5 a 10 min de carro.", icone: "bridge", href: "/como-chegar/#gracas", rotuloLink: "Ver o caminho" },

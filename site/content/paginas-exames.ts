@@ -54,6 +54,7 @@ export const ultrassom: Pagina = {
     {
       tipo: "passos",
       titulo: "Como se preparar.",
+      intro: "O preparo do ultrassom de abdome é simples: algumas horas de jejum e a bexiga cheia.",
       itens: [
         {
           titulo: "Jejum de algumas horas",
@@ -77,7 +78,7 @@ export const ultrassom: Pagina = {
       tipo: "texto",
       titulo: "Ultrassom ou raio-x?",
       paragrafos: [
-        "Os dois se completam. O ultrassom enxerga os órgãos moles por dentro: a parede do intestino, a estrutura do rim, um nódulo no baço. O raio-x enxerga osso, o tórax e o contorno dos órgãos.",
+        "Os dois se completam: o ultrassom é o exame do abdome, e o raio-x, o do osso e do tórax. O ultrassom enxerga os órgãos moles por dentro: a parede do intestino, a estrutura do rim, um nódulo no baço. O raio-x enxerga osso, o tórax e o contorno dos órgãos.",
         "Por isso, na tosse o primeiro é o raio-x, e no vômito que não passa, muitas vezes o ultrassom. A veterinária pede o que responde à pergunta do seu caso.",
       ],
       lista: ["Abdome: ultrassom", "Osso e fratura: raio-x", "Tórax e tosse: raio-x", "Gestação: os dois"],
@@ -157,6 +158,7 @@ export const raioX: Pagina = {
     {
       tipo: "passos",
       titulo: "Como é o exame.",
+      intro: "O raio-x é feito aqui na clínica, na Torre, com hora marcada, e normalmente não pede preparo.",
       itens: [
         { titulo: "Normalmente sem preparo", texto: "Sem jejum na maioria dos casos. A equipe avisa se o seu precisar." },
         {
@@ -174,7 +176,7 @@ export const raioX: Pagina = {
       tipo: "texto",
       titulo: "Raio-x mostra tudo?",
       paragrafos: [
-        "Não, e é bom saber disso antes. O raio-x é ótimo para osso, tórax e objetos densos, mas vê pouco dos detalhes dos órgãos moles do abdome. Pano, plástico e alguns brinquedos também não aparecem bem.",
+        "Não. O raio-x mostra bem osso, tórax e objetos densos, mas vê pouco dos detalhes dos órgãos moles do abdome. Pano, plástico e alguns brinquedos também não aparecem bem.",
         "Quando ele não responde tudo, o próximo passo costuma ser o ultrassom, feito aqui também.",
       ],
       lista: ["Osso e articulação", "Tórax e coração", "Objeto denso engolido"],
@@ -253,6 +255,7 @@ export const eletrocardiograma: Pagina = {
     {
       tipo: "passos",
       titulo: "Como é o exame.",
+      intro: "O eletrocardiograma é feito aqui na clínica, com hora marcada: leva poucos minutos, não dói e não pede preparo.",
       itens: [
         { titulo: "Sem preparo", texto: "Sem jejum e sem tosa." },
         { titulo: "Deitado de lado", texto: "Calmo, com alguém por perto." },

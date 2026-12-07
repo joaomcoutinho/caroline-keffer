@@ -85,7 +85,7 @@ export const pethealth: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Os planos PetHealth em Recife.",
-      intro: "Cada um cobre uma coisa. Na dúvida, mande o nome do seu que a gente confere.",
+      intro: "O PetHealth tem quatro planos em Recife: Pet Max, Pet Cat, Pet Family e Pet Basic, e cada um cobre uma coisa. Na dúvida, mande o nome do seu que a gente confere.",
       colunas: 2,
       itens: [
         {
@@ -329,7 +329,7 @@ export const petTop: Pagina = {
     {
       tipo: "cartoes",
       titulo: "O que você faz aqui pelo Pet Top.",
-      intro: "Nos planos Prata, Ouro, Diamante e Premium. O que o seu cobre, a gente confirma.",
+      intro: "A clínica atende pelos quatro planos Pet Top: Prata, Ouro, Diamante e Premium. O que o seu cobre, a gente confirma.",
       colunas: 3,
       itens: [
         { titulo: "Clínica geral", texto: "Consulta e acompanhamento.", icone: "stethoscope", href: "/consulta-veterinaria", rotuloLink: "Ver consulta" },
