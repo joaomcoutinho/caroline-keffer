@@ -23,7 +23,7 @@ export const vacinacao: Pagina = {
   caminho: "/vacinacao-de-caes-e-gatos",
   rotulo: "Vacinação",
   seo: {
-    titulo: "Vacinação de cães e gatos na Torre, Recife | Caroline Keffer",
+    titulo: "Vacina para cachorro e gato na Torre, Recife | Caroline Keffer",
     descricao:
       "Vacina polivalente e antirrábica para cães e gatos, gripe canina, giárdia e ProHeart na Torre, Recife, com o calendário montado na consulta. Agende pelo WhatsApp.",
   },
@@ -117,6 +117,8 @@ export const vacinacao: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre vacinação.",
+    resposta:
+      "A série da polivalente do filhote costuma começar entre 6 e 8 semanas de vida, e o reforço da antirrábica é, em geral, anual.",
     itens: [
       {
         pergunta: "Com quantos meses o filhote pode tomar a primeira vacina?",
@@ -252,6 +254,8 @@ export const castracao: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre castração.",
+    resposta:
+      "A idade de castrar é decidida caso a caso, pela espécie, o porte e o sexo, e o pet se recupera na clínica durante o dia e dorme em casa.",
     itens: [
       {
         pergunta: "Qual a idade certa para castrar cachorro e gato?",
@@ -372,6 +376,8 @@ export const odontologia: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre limpeza de tártaro.",
+    resposta:
+      "A limpeza de tártaro é feita com anestesia, porque a parte que adoece fica embaixo da gengiva, e muitos idosos com os exames em dia fazem a limpeza com segurança.",
     itens: [
       {
         pergunta: "Limpeza de tártaro em cachorro precisa de anestesia?",
@@ -474,6 +480,8 @@ export const consulta: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre a consulta.",
+    resposta:
+      "A consulta é com hora marcada pelo WhatsApp, de segunda a sexta das 9h às 19h e no sábado das 8h às 16h.",
     itens: [
       {
         pergunta: "Precisa marcar horário?",
@@ -583,6 +591,8 @@ export const laboratorio: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre exames de laboratório.",
+    resposta:
+      "O exame de sangue costuma pedir algumas horas de jejum, e a equipe confirma o preparo e o prazo do resultado quando você agenda.",
     itens: [
       {
         pergunta: "Precisa de jejum para exame de sangue em cachorro?",
@@ -697,6 +707,8 @@ export const gatos: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre gatos.",
+    resposta:
+      "A clínica atende gatos na consulta, na vacina, nos exames, na castração, na cirurgia, nas especialidades e no banho e tosa, e o gato adulto vem uma vez por ano.",
     itens: [
       {
         pergunta: "Vocês atendem gato?",
@@ -805,6 +817,8 @@ export const urgencia: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre urgência.",
+    resposta:
+      "A urgência é atendida até as 18h de segunda a sexta e até as 16h no sábado; fora desses horários, procure um plantão veterinário 24h.",
     itens: [
       {
         pergunta: "A clínica atende emergência 24 horas?",
@@ -843,7 +857,7 @@ export const ortopedia: Pagina = {
   caminho: "/ortopedia-veterinaria",
   rotulo: "Ortopedia",
   seo: {
-    titulo: "Ortopedia veterinária na Torre, Recife | Caroline Keffer",
+    titulo: "Ortopedista veterinário na Torre, Recife | Caroline Keffer",
     descricao:
       "Fratura, luxação de patela, ligamento e dor para andar em cães e gatos: avaliação, raio-x na clínica e cirurgia ortopédica na Torre, Recife.",
   },
@@ -904,6 +918,8 @@ export const ortopedia: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre ortopedia.",
+    resposta:
+      "Cachorro que não apoia a pata, chora de dor ou sofreu queda precisa de atendimento logo; mancar leve, que vai e volta, pede consulta nos próximos dias.",
     itens: [
       {
         pergunta: "Meu cachorro está mancando. É urgente?",
@@ -1020,6 +1036,8 @@ export const acupuntura: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre acupuntura.",
+    resposta:
+      "A acupuntura veterinária é uma terapia integrativa para cães e gatos: soma ao tratamento que o pet já faz e não substitui o remédio.",
     itens: [
       {
         /* "acupuntura para cachorro funciona" aparece no autocompletar do Google (31/10/2026). */

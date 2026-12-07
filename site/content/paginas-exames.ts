@@ -85,6 +85,8 @@ export const ultrassom: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre ultrassom.",
+    resposta:
+      "O ultrassom de abdome pede algumas horas de jejum, não dói e em geral não precisa de sedação.",
     itens: [
       {
         pergunta: "Precisa de jejum para ultrassom em cachorro?",
@@ -180,6 +182,8 @@ export const raioX: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre raio-x.",
+    resposta:
+      "O raio-x quase nunca pede jejum nem sedação, e mostra bem osso, metal e pedra engolidos.",
     itens: [
       {
         pergunta: "Precisa de jejum para raio-x em cachorro?",
@@ -269,6 +273,8 @@ export const eletrocardiograma: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre eletrocardiograma.",
+    resposta:
+      "O eletrocardiograma não dói, não tem preparo nem jejum, e o registro leva poucos minutos.",
     itens: [
       {
         pergunta: "O eletrocardiograma dói?",

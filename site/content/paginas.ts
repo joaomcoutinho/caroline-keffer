@@ -160,7 +160,8 @@ export type Pagina = {
   /** Quem atende o serviço, pelo nome em `equipe.membros` (entra no JSON-LD como `Person` com `knowsAbout`). */
   profissional?: string;
   blocos: readonly Bloco[];
-  faq: { titulo: string; itens: readonly Pergunta[] };
+  /** `resposta`: a frase que responde a dobra, visível sem clique (ficha 1.54). */
+  faq: { titulo: string; resposta?: string; itens: readonly Pergunta[] };
   relacionados: readonly string[];
   /** YMYL: quem revisou e quando. `por: null` = pendente. */
   revisao: { por: string | null; data: string };
@@ -272,6 +273,8 @@ const especialidades: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre as especialidades.",
+    resposta:
+      "As cinco especialidades atendem cães e gatos, com ou sem encaminhamento: quem já sabe o que o pet tem marca direto com o especialista pelo WhatsApp.",
     itens: [
       {
         pergunta: "Preciso passar pela clínica geral antes de ver um especialista?",
@@ -401,6 +404,8 @@ const cardiologia: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre cardiologia.",
+    resposta:
+      "Sopro no coração nem sempre é grave: a gravidade depende da causa e do estágio, e o cardiologista investiga com exame físico e exames.",
     itens: [
       {
         pergunta: "Meu cachorro tem sopro no coração. É grave?",
@@ -489,6 +494,8 @@ const dermatologia: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre dermatologia.",
+    resposta:
+      "Coceira em cachorro nem sempre é alergia: pulga, sarna, fungo e bactéria também coçam, por isso o exame de pele vem antes do remédio.",
     itens: [
       {
         pergunta: "Coceira em cachorro é sempre alergia?",
@@ -516,7 +523,7 @@ const nefrologia: Pagina = {
   rotulo: "Nefrologia",
   pais: paiEspecialidades,
   seo: {
-    titulo: "Nefrologia veterinária na Torre, Recife | Caroline Keffer",
+    titulo: "Nefrologista veterinário na Torre, Recife | Caroline Keffer",
     descricao:
       "Doença renal em cães e gatos: diagnóstico precoce e acompanhamento com exames de sangue, urina e ultrassom na Torre, Recife. Agende pelo WhatsApp.",
   },
@@ -573,6 +580,8 @@ const nefrologia: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre os rins.",
+    resposta:
+      "A doença renal crônica do gato não tem cura, mas tem tratamento, e o exame dos rins é anual no adulto e a cada seis meses a partir dos 7 anos.",
     itens: [
       {
         pergunta: "Doença renal em gato tem cura?",
@@ -600,7 +609,7 @@ const pneumologia: Pagina = {
   rotulo: "Pneumologia",
   pais: paiEspecialidades,
   seo: {
-    titulo: "Pneumologia veterinária na Torre, Recife | Caroline Keffer",
+    titulo: "Pneumologista veterinário na Torre, Recife | Caroline Keffer",
     descricao:
       "Tosse, espirro, chiado e falta de ar em cães e gatos: pneumologia veterinária com raio-x de tórax na clínica, na Torre, Recife. Agende pelo WhatsApp.",
   },
@@ -686,6 +695,8 @@ const pneumologia: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre respiração.",
+    resposta:
+      "Tosse de cachorro nem sempre é gripe: ela também vem da traqueia, do coração ou do pulmão, e a que dura mais de alguns dias merece investigação.",
     itens: [
       {
         pergunta: "Tosse de cachorro é gripe?",
@@ -784,6 +795,8 @@ const nutricaoGastro: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre alimentação e intestino.",
+    resposta:
+      "Vômito toda semana não é normal, nem em gato com bola de pelo: pode ser dieta, parasita, doença inflamatória intestinal ou outro órgão.",
     itens: [
       {
         pergunta: "Vômito uma vez por semana é normal?",
@@ -919,6 +932,8 @@ const cirurgia: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre cirurgia.",
+    resposta:
+      "Depois da cirurgia, o pet se recupera na internação da clínica durante o dia e vai para casa à noite, com as orientações da equipe.",
     itens: [
       {
         pergunta: "O pet dorme internado depois da cirurgia?",
@@ -1051,6 +1066,8 @@ const examesImagem: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre os exames.",
+    resposta:
+      "Ultrassom, raio-x e eletrocardiograma são feitos aqui na clínica, na Torre, com hora marcada, e a equipe confirma o preparo ao agendar.",
     itens: [
       {
         pergunta: "O exame é feito na clínica mesmo?",
@@ -1155,6 +1172,8 @@ const checkUp: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre o check-up.",
+    resposta:
+      "O adulto faz check-up pelo menos uma vez por ano e, a partir dos 7 anos, a cada seis meses, com exame físico, hemograma, bioquímico e urinálise.",
     itens: [
       {
         pergunta: "De quanto em quanto tempo levar o cachorro ao veterinário?",
@@ -1279,6 +1298,8 @@ const planos: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre os planos.",
+    resposta:
+      "A clínica atende PetHealth, CARE, Petlove Saúde, Pet Top e Plamev, e confirma a cobertura do seu plano pelo WhatsApp antes da consulta.",
     itens: [
       {
         pergunta: "Vocês aceitam Petlove?",
@@ -1352,6 +1373,8 @@ const equipe: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre a equipe.",
+    resposta:
+      "A Dra. Caroline Keffer (CRMV-PE 3053) e a Dra. Isa Lopes (CRMV-PE 6871) atendem na clínica geral, e a Dra. Adriana Lyra (CRMV-PE 7763) na acupuntura veterinária.",
     itens: [
       {
         pergunta: "Quem atende na clínica?",
@@ -1451,6 +1474,8 @@ const banhoTosa: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre banho e tosa.",
+    resposta:
+      "O banho e tosa de cães e gatos é com hora marcada pelo WhatsApp, e o pet com alergia de pele toma banho com o produto do tratamento.",
     itens: [
       {
         pergunta: "Precisa agendar o banho e tosa?",

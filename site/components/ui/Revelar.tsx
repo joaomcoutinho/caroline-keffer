@@ -36,6 +36,14 @@ export function Revelar({ children, atraso = 0, className = "" }: Props) {
     if (!el) return;
     if (document.visibilityState === "hidden") return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    /*
+      O que já está na tela quando o JavaScript hidrata NÃO se esconde
+      (ficha 1.103, 07/12/2026). O HTML já pintou o título e o subtítulo do
+      topo; escondê-los na hidratação para animar a entrada fazia o maior
+      elemento da tela sumir e voltar, e o LCP no 4G esperava o script.
+      Só o que está abaixo da primeira tela entra animado, depois do LCP.
+    */
+    if (el.getBoundingClientRect().top < window.innerHeight) return;
 
     el.style.transitionDelay = `${atraso}s`;
     el.classList.add("revelar-oculto");

@@ -560,6 +560,8 @@ export const comoChegar: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre como chegar.",
+    resposta:
+      "A clínica fica na Rua Araguatins, 63, na Torre, em Recife, e abre de segunda a sexta das 9h às 19h e no sábado das 8h às 16h.",
     itens: [
       {
         pergunta: "Onde fica a Clínica Caroline Keffer?",

@@ -147,6 +147,16 @@ export function PaginaSeo({ pagina }: { pagina: Pagina }) {
                   {pagina.faq.titulo}
                 </h2>
               </Revelar>
+              {/* A resposta da dobra fica fora do acordeão, visível sem clique
+                  (ficha 1.54, 07/12/2026): o Google só leva o "Ler mais" a
+                  trecho visível, e a IA pode pular o que está fechado. */}
+              {pagina.faq.resposta ? (
+                <Revelar atraso={0.04}>
+                  <p className="mt-5 max-w-[46ch] text-lg leading-relaxed text-text-2">
+                    {pagina.faq.resposta}
+                  </p>
+                </Revelar>
+              ) : null}
               <Revelar atraso={0.08}>
                 <div className="mt-8">
                   <CartaoDuvida href={linkWhatsapp(pagina.topo.mensagemWhatsapp)} />

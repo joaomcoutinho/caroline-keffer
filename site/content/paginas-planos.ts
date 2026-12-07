@@ -106,6 +106,8 @@ export const pethealth: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre o PetHealth.",
+    resposta:
+      "A clínica é credenciada Plano Pet Health, na Torre, e no dia do atendimento você leva o app com a carteirinha digital e o token.",
     itens: [
       {
         pergunta: "A Clínica Caroline Keffer aceita PetHealth?",
@@ -182,6 +184,8 @@ export const care: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre o CARE.",
+    resposta:
+      "A clínica é credenciada CARE Saúde Animal, na Torre, e os planos CARE não têm coparticipação.",
     itens: [
       {
         pergunta: "A Clínica Caroline Keffer aceita o plano CARE?",
@@ -262,6 +266,8 @@ export const petloveSaude: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre a Petlove Saúde.",
+    resposta:
+      "A clínica é credenciada Petlove Saúde, na Torre, e a carência da Petlove começa a contar a partir da microchipagem do pet.",
     itens: [
       {
         pergunta: "A Clínica Caroline Keffer aceita Petlove?",
@@ -338,6 +344,8 @@ export const petTop: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre o Pet Top.",
+    resposta:
+      "A clínica está na rede credenciada do Pet Top Saúde em Pernambuco, nos planos Prata, Ouro, Diamante e Premium.",
     itens: [
       {
         pergunta: "A Clínica Caroline Keffer aceita Pet Top?",
@@ -412,6 +420,8 @@ export const plamevPet: Pagina = {
   ],
   faq: {
     titulo: "Dúvidas sobre o Plamev.",
+    resposta:
+      "A clínica é credenciada Plamev Pet, na Torre, os planos Plamev não têm coparticipação e o ID Pet é ativado no app antes da consulta.",
     itens: [
       {
         pergunta: "A Clínica Caroline Keffer aceita Plamev?",

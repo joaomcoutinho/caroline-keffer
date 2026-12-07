@@ -652,9 +652,10 @@ export const depoimentos = {
  * Só a Dra. Caroline é nomeada, e só onde ela é reconhecível pelo retrato.
  */
 export const pets = {
-  headline: "Cada consulta termina em colo.",
+  /* H2 literal, frase de efeito no corpo (ficha 1.76, 07/12/2026). */
+  headline: "Pets atendidos na clínica.",
   subhead:
-    "Alguns dos cães e gatos que a nossa equipe atendeu.",
+    "Cada consulta termina em colo. Alguns dos cães e gatos que a nossa equipe atendeu.",
   itens: [
     /* A Dra. Carol abre a galeria (fotos enviadas em 02/10/2026, JM: "dar mais
        destaque para as fotos dela"). */
@@ -796,7 +797,8 @@ export const vacinas = {
  * confirmar os dados.
  */
 export const faq = {
-  headline: "Antes de trazer seu pet.",
+  /* H2 literal, frase de efeito no corpo (ficha 1.76, 07/12/2026). */
+  headline: "Dúvidas antes de trazer seu pet.",
   subhead:
     "As perguntas que mais chegam no WhatsApp, respondidas aqui para você não precisar perguntar.",
   itens: [
@@ -1058,9 +1060,10 @@ export const ondeFicamos = {
 } as const;
 
 export const ctaFinal = {
-  headline: "Traga ele para conhecer a gente.",
+  /* H2 literal, frase de efeito no corpo (ficha 1.76, 07/12/2026). */
+  headline: "Agende a consulta pelo WhatsApp.",
   subhead:
-    "Mande uma mensagem contando o que está acontecendo. A gente responde e marca o melhor horário.",
+    "Traga ele para conhecer a gente. Mande uma mensagem contando o que está acontecendo, e a gente responde e marca o melhor horário.",
   cta: CTA_PRIMARIO,
   /** Tira o último atrito antes do clique: dizer que não custa nada tentar. */
   microcopy: "Sem compromisso. Você conta o caso e a gente diz como ajudar.",
