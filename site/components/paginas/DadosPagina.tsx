@@ -1,6 +1,6 @@
 import { contato, meta, equipe } from "@/content/site";
 import { geoClinica, horarioClinica } from "@/components/DadosEstruturados";
-import type { Pagina } from "@/content/paginas";
+import { trilhaDe, type Pagina } from "@/content/paginas";
 
 /**
  * JSON-LD das páginas internas, num @graph só (receita de
@@ -8,8 +8,8 @@ import type { Pagina } from "@/content/paginas";
  *
  * - A clínica entra com o MESMO @id da home (`/#clinica`), em versão curta:
  *   é o que diz ao buscador que as páginas falam da mesma entidade.
- * - SEM `BreadcrumbList`: a trilha visível saiu do topo (27/09/2026), e a
- *   régua pede a marcação casada com o que está na tela.
+ * - `BreadcrumbList` só nas páginas de 2º nível (com `pais`), igual à trilha
+ *   visível do topo (ficha 1.43, 07/12/2026): os mesmos nomes e links.
  * - `Service` só em página de serviço, com a clínica como `provider`.
  * - `FAQPage` só com as perguntas que ESTÃO na tela. O resultado rico de FAQ
  *   foi desligado pelo Google em 05/2026; fica como sinal semântico, sem
@@ -108,8 +108,23 @@ export function DadosPagina({ pagina }: { pagina: Pagina }) {
     })),
   };
 
+  const trilha = trilhaDe(pagina);
+  const migalhas = trilha
+    ? {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#trilha`,
+        itemListElement: trilha.map((t, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: t.rotulo,
+          item: `${meta.url}${t.caminho}/`,
+        })),
+      }
+    : null;
+
   const grafo = [
     clinica,
+    ...(migalhas ? [migalhas] : []),
     pagina_,
     perguntas,
     ...(servico ? [servico] : []),

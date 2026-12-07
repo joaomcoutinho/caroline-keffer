@@ -1575,6 +1575,19 @@ export const paginas = {
 
 export type ChavePagina = keyof typeof paginas;
 
+/**
+ * Trilha de navegação da página de 2º nível (ficha 1.43, 07/12/2026): os pais
+ * e a própria página, com o nome que o sobretítulo já mostra ("Pai · Nome").
+ * A mesma lista alimenta a trilha visível (TopoPagina) e o `BreadcrumbList`
+ * (DadosPagina), para os dois nunca divergirem. Página de 1º nível: null.
+ */
+export function trilhaDe(p: Pagina): { rotulo: string; caminho: string }[] | null {
+  if (!p.pais?.length) return null;
+  const partes = p.topo.sobretitulo.split(" · ");
+  const atual = partes[partes.length - 1] ?? p.rotulo;
+  return [...p.pais, { rotulo: atual, caminho: p.caminho }];
+}
+
 /** As cinco especialidades, na ordem do cartão da home. Alimenta a rota dinâmica. */
 export const especialidadesFilhas = {
   cardiologia,

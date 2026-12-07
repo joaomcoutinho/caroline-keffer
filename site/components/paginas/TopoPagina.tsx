@@ -4,7 +4,8 @@ import { caminhoPublico } from "@/lib/caminho";
 import { BotaoWhatsapp } from "@/components/ui/BotaoWhatsapp";
 import { Revelar } from "@/components/ui/Revelar";
 import { CTA_PRIMARIO, contato, linkWhatsapp } from "@/content/site";
-import type { Pagina } from "@/content/paginas";
+import Link from "next/link";
+import { trilhaDe, type Pagina } from "@/content/paginas";
 
 /**
  * Topo das páginas internas.
@@ -21,6 +22,7 @@ import type { Pagina } from "@/content/paginas";
  */
 export function TopoPagina({ pagina }: { pagina: Pagina }) {
   const { topo } = pagina;
+  const trilha = trilhaDe(pagina);
 
   const foto = topo.foto;
   const enquadramento = {
@@ -67,9 +69,30 @@ export function TopoPagina({ pagina }: { pagina: Pagina }) {
 
       <div className="topo-sangrado-copy">
         <Revelar>
-          <p className="text-sm font-semibold tracking-[0.08em] text-brand uppercase">
-            {topo.sobretitulo}
-          </p>
+          {/* Página de 2º nível: o sobretítulo é a trilha (ficha 1.43, 07/12/2026),
+              com o pai como link; mesmo visual de antes. */}
+          {trilha ? (
+            <nav aria-label="Você está em">
+              <ol className="flex flex-wrap items-baseline gap-x-2 text-sm font-semibold tracking-[0.08em] text-brand uppercase">
+                {trilha.map((t, i) => (
+                  <li key={t.caminho} className="flex items-baseline gap-x-2">
+                    {i > 0 ? <span aria-hidden>·</span> : null}
+                    {i < trilha.length - 1 ? (
+                      <Link href={t.caminho} className="underline-offset-4 hover:underline">
+                        {t.rotulo}
+                      </Link>
+                    ) : (
+                      <span aria-current="page">{t.rotulo}</span>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          ) : (
+            <p className="text-sm font-semibold tracking-[0.08em] text-brand uppercase">
+              {topo.sobretitulo}
+            </p>
+          )}
         </Revelar>
         <Revelar atraso={0.04}>
           <h1 className="mt-3 font-display text-[2.05rem] leading-[1.08] font-bold tracking-tight text-balance sm:text-5xl lg:text-[3.35rem]">
