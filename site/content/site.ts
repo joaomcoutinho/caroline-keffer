@@ -494,7 +494,7 @@ export const draCarol = {
      * dobra é sobre a pessoa, e retrato vertical em coluna própria lê melhor
      * do que espremido ao lado da copy.
      *
-     * A foto anterior (`dra_caroline_alargado.webp`) segue em /public/images.
+     * A foto anterior (`dra_caroline_alargado.webp`) saiu de /public/images em 07/12/2026 (está em _fontes/nao-usadas/publico-retirado-2026-12-07).
      */
     src: "/images/hero_dra_keffer.webp",
     alt: "Dra. Caroline Keffer sorrindo, retrato em fundo claro",
