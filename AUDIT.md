@@ -37,7 +37,7 @@ dos 100 pontos, e o que move o mapa (Perfil, avaliações, citações) depende d
 
 ## Nice-to-have
 
-- [ ] **Domínio sem e-mail e sem SPF/DMARC** — `clinicacarolinekeffer.com.br` não tem MX, SPF nem DMARC (a clínica usa Gmail). Domínio que não envia e-mail pode publicar `v=spf1 -all` e DMARC `p=reject` para ninguém mandar e-mail falso em nome dele. Não está na lista mestre (precisa entrar com fonte antes, regra 8) e é mudança de DNS: só com OK do JM. **Custo:** 10 min.
+- [x] **Domínio sem e-mail e sem SPF/DMARC** — feito em 07/12: `v=spf1 -all` e DMARC `p=reject` no ar (zona nova na conta Contato). — `clinicacarolinekeffer.com.br` não tem MX, SPF nem DMARC (a clínica usa Gmail). Domínio que não envia e-mail pode publicar `v=spf1 -all` e DMARC `p=reject` para ninguém mandar e-mail falso em nome dele. Não está na lista mestre (precisa entrar com fonte antes, regra 8) e é mudança de DNS: só com OK do JM. **Custo:** 10 min.
 - [ ] **Clique no WhatsApp gera 2 eventos** (`clique_whatsapp` e o `click` da medição automática). Não é defeito: o painel e o relatório contam só `clique_whatsapp` (1.27).
 - [ ] **Dimensões personalizadas `link_url` e `local`** registradas no GA4 — não dá para ver de fora (3.10); conferir no painel.
 

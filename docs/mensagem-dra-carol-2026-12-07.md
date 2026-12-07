@@ -1,7 +1,25 @@
 # Pedidos à Dra. Carol — 07/12/2026 (rascunho pro JM mandar)
 
 > O que só a clínica resolve para a ficha de SEO subir. Em linguagem de cliente, dividido em
-> 3 mensagens. Item da ficha entre colchetes (não mandar os colchetes).
+> 4 mensagens. Item da ficha entre colchetes (não mandar os colchetes).
+> Conferido em 07/12 à tarde: tudo o que dependia só da MXC e podia ser feito hoje foi feito
+> (lista do que é nosso e tem data marcada no fim deste arquivo). Mandar junto da mensagem 0
+> o arquivo `avaliacoes/cartao-balcao.pdf` (cartão A6 com o QR das avaliações).
+
+## Mensagem 0 (abre a conversa)
+
+Oi, Dra. Carol! Passando para atualizar: o site da clínica está todo em dia. Hoje revisamos as
+páginas dos planos de saúde, colocamos as fontes das informações, criamos uma página para cada
+bairro vizinho e reforçamos a segurança do endereço do site. Daqui para frente, o que mais faz a
+clínica aparecer no Google e no Maps depende de algumas coisas que só vocês conseguem fazer. Vou
+mandar em partes curtas, e a mais importante é a primeira.
+
+Hoje quem mais procura a clínica chega pelo Maps e já liga ou pede a rota, sem passar pelo site.
+Para a clínica subir no mapa do bairro, o que mais pesa são as avaliações novas. Por isso:
+peça avaliação para **todo** cliente depois do atendimento (não junte vários de uma vez). Segue
+um cartão com o QR code para imprimir e deixar no balcão, e o link para mandar no WhatsApp depois
+da consulta: https://g.page/r/CXY6nz8Oj71WEBM/review. E responda cada avaliação nova com uma
+frase sobre o atendimento daquele bichinho, nunca com texto padrão. [4.05]
 
 ## Mensagem 1 (urgente)
 
@@ -59,5 +77,27 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
    manda mensagem pedindo código. Se alguém fizer isso, é golpe. [4.04]
 9. Aviso: travamos o endereço do site (clinicacarolinekeffer.com.br) para ninguém conseguir mandar
    e-mail falso em nome da clínica. Não muda nada para vocês: o e-mail da clínica continua o Gmail. [2.07]
-10. Combinado: os números de busca que a gente mostra são faixa, não promessa de visita; página
+10. Documentos para proteger o perfil do Google: se um dia o Google bloquear o perfil da clínica
+   (acontece até com empresa certinha), ele pede provas de que a clínica existe naquele endereço.
+   Para não correr na hora, pode mandar: contrato social, alvará (ou inscrição municipal), uma
+   conta de luz ou água no nome da empresa com o endereço da Rua Araguatins, e um vídeo curto no
+   celular saindo da rua, mostrando a fachada com o número e entrando na clínica. Fica guardado
+   com a gente. [4.45]
+11. E-mail: o clinicacarolinekeffer@gmail.com aparece no site. Alguém lê essa caixa? Vamos mandar
+   um e-mail de teste; é só responder "recebido". [1.26]
+12. Combinado: os números de busca que a gente mostra são faixa, não promessa de visita; página
    de bairro traz visita pelo Google, mas não coloca a clínica no mapa de outro bairro. [0.26]
+
+---
+
+## O que é da MXC e já está com data (não vai pra Dra. Carol)
+
+- Feito em 07/12: troca da hospedagem pra conta paga da MXC, SPF e DMARC no ar, diário do Perfil
+  (`PERFIL-EDICOES.md`), cartão e QR das avaliações. Em andamento: conferência fato a fato dos
+  textos (1.47, `docs/CONFERENCIA-FATOS-2026-12-07.md`).
+- Com data: geogrid de novo (6.10), páginas de bairro medidas em 06/01, 05/02 e 07/03/2027 (6.11,
+  7.22), perguntas às IAs de 60-90 dias (7.03), rotina mensal (7.04, 7.06, 7.08, 7.23, 7.25).
+- Do JM (1 minuto cada, no celular): abrir o Perfil deslogado e tocar no botão de conversa (4.25);
+  mandar o link do site no WhatsApp e ver a imagem (3.24); conferir a verificação em duas etapas da
+  conta Cloudflare Contato (2.15); OK pra denunciar o concorrente com palavra no nome (4.31); OK pra
+  criar contas nos guias (BenditoGuia, Solutudo, TutorCanino, Apple Business) (4.06, 4.17, 4.36).
