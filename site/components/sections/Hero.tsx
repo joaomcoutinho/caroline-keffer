@@ -60,7 +60,8 @@ export function Hero() {
           fill
           priority
           fetchPriority="high"
-          sizes="100vw"
+          /* A partir de 640px a `.hero-m-foto` some: `1px` evita baixar a variante de 1920 à toa no computador (07/12). */
+          sizes="(max-width: 639px) 100vw, 1px"
           className="object-cover"
           style={{ objectPosition: hero.fotoMobile.posicao }}
         />
@@ -121,7 +122,14 @@ export function Hero() {
                 alt={hero.foto.alt}
                 fill
                 priority
-                sizes="(max-width: 639px) 70vw, (max-width: 1023px) 45vw, 560px"
+                /*
+                  Abaixo de 640px o palco fica escondido (`.hero-palco`
+                  display:none) e a foto da dobra é a `.hero-m-foto`. Com
+                  `1px` o celular pré-carrega só a menor variante (256w) e não
+                  disputa banda com a foto que é o LCP (07/12: p75 2,65 s no
+                  celular, Cloudflare Web Analytics).
+                */
+                sizes="(max-width: 639px) 1px, (max-width: 1023px) 45vw, 560px"
                 className="hero-foto object-cover"
                 style={
                   {
