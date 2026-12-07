@@ -57,5 +57,7 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
    banho comprado pelo plano. Vale a clínica ver com a Petlove e responder. [4.37]
 8. Aviso: o Google nunca cobra para verificar ou reativar o perfil da clínica e nunca liga ou
    manda mensagem pedindo código. Se alguém fizer isso, é golpe. [4.04]
-9. Combinado: os números de busca que a gente mostra são faixa, não promessa de visita; página
+9. Aviso: travamos o endereço do site (clinicacarolinekeffer.com.br) para ninguém conseguir mandar
+   e-mail falso em nome da clínica. Não muda nada para vocês: o e-mail da clínica continua o Gmail. [2.07]
+10. Combinado: os números de busca que a gente mostra são faixa, não promessa de visita; página
    de bairro traz visita pelo Google, mas não coloca a clínica no mapa de outro bairro. [0.26]

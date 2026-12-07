@@ -3,7 +3,7 @@
 **URL auditada:** https://clinicacarolinekeffer.com.br · **Domínio do cliente:** o mesmo (no ar desde 06/10/2026, Cloudflare Pages)
 **Perfil:** institucional local estático (Next.js export) · **Jurisdição:** BR
 **Recorrência:** sim, plano mensal de R$ 200 (`[plano]`) · **Módulos rodados:** 00, 01, 02, 03 (local e citação), 04 (sem medição nova), 05, 06, 07 (observação)
-**Ficha:** `SEO.md` · 353 itens · 145 feitos · 129 N/A · 79 abertos (64,7% de 224 que valem)
+**Ficha:** `SEO.md` · 353 itens · 146 feitos · 129 N/A · 78 abertos (65,2% de 224 que valem)
 
 > A auditoria anterior (06/10/2026, na prévia do GitHub Pages) está no histórico do git.
 
