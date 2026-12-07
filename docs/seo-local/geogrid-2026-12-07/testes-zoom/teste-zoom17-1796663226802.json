@@ -1,0 +1,65 @@
+{
+ "inicio": "07/12/2026, 14:07:06",
+ "fim": "07/12/2026, 14:07:27",
+ "parada": null,
+ "aparelho": "computador 1366x900, Chrome (Playwright headless) sem login, pt-BR, fuso America/Recife, geolocalização = o ponto",
+ "centro": {
+  "lat": -8.04107,
+  "lng": -34.90832
+ },
+ "lado": 5,
+ "passo_km": 1,
+ "zoom": 17,
+ "buscas": [
+  "veterinário"
+ ],
+ "alvo": {
+  "nome": "Caroline Keffer",
+  "cid": "6250309149219830390",
+  "cid_hex": "0x56bd8f0e3f9f3a76"
+ },
+ "regra": "posicao 1–20 entre os resultados orgânicos (anúncios \"Patrocinado\" fora); 21 = ausente do top 20",
+ "resultados": [
+  {
+   "busca": "veterinário",
+   "linha": 2,
+   "col": 2,
+   "lat": -8.04107,
+   "lng": -34.90832,
+   "posicao": 3,
+   "top": [
+    "Centro veterinário Dr. Dupet",
+    "Pet Dream Hospital Veterinário 24h Casa Forte",
+    "Clínica Veterinária Caroline Keffer"
+   ],
+   "lidos": 20,
+   "anuncios": [
+    "Centro Veterinário Seres",
+    "Hospital Veterinário VITA24h - Madalena"
+   ],
+   "erro": null,
+   "top20": [
+    "Centro veterinário Dr. Dupet",
+    "Pet Dream Hospital Veterinário 24h Casa Forte",
+    "Clínica Veterinária Caroline Keffer",
+    "Animania-Clínica Veterinária",
+    "Veterinarii Recife",
+    "Pet Villa Torre",
+    "Seres",
+    "OhPet! Centro Veterinário 24h - Graças",
+    "Dra. Danielle Brito",
+    "Consultório Veterinário Adriana Lubambo",
+    "Hospital Veterinário Harmonia - HVH - Unidade Boa Viagem",
+    "Clínica Real Pet",
+    "Pet Dream Hospital Veterinário 24h Boa Viagem",
+    "Pet Dream Resort & Park Casa Forte",
+    "Clínica veterinária do amor",
+    "Beleza Cão e Gato - Torre",
+    "Marília Andrade Azevedo Diagnóstico Veterinário",
+    "Mundo Pet Recife Casa Forte: Veterinário, Banho e tosa, Vacinas em Recife",
+    "Zoo Vet Clinica Veterinária",
+    "Centro Veterinário Seres"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "inicio": "07/12/2026, 14:06:20",
+ "fim": "07/12/2026, 14:06:46",
+ "parada": null,
+ "aparelho": "computador 1366x900, Chrome (Playwright headless) sem login, pt-BR, fuso America/Recife, geolocalização = o ponto",
+ "centro": {
+  "lat": -8.04107,
+  "lng": -34.90832
+ },
+ "lado": 5,
+ "passo_km": 1,
+ "zoom": 16,
+ "buscas": [
+  "veterinário"
+ ],
+ "alvo": {
+  "nome": "Caroline Keffer",
+  "cid": "6250309149219830390",
+  "cid_hex": "0x56bd8f0e3f9f3a76"
+ },
+ "regra": "posicao 1–20 entre os resultados orgânicos (anúncios \"Patrocinado\" fora); 21 = ausente do top 20",
+ "resultados": [
+  {
+   "busca": "veterinário",
+   "linha": 2,
+   "col": 2,
+   "lat": -8.04107,
+   "lng": -34.90832,
+   "posicao": 16,
+   "top": [
+    "Veterinarii Recife",
+    "OhPet! Centro Veterinário 24h - Graças",
+    "Pet Villa Torre"
+   ],
+   "lidos": 20,
+   "anuncios": [
+    "Centro Veterinário Seres",
+    "Hospital Veterinário VITA24h - Madalena"
+   ],
+   "erro": null,
+   "top20": [
+    "Veterinarii Recife",
+    "OhPet! Centro Veterinário 24h - Graças",
+    "Pet Villa Torre",
+    "Clínica Real Pet",
+    "Centro veterinário Dr. Dupet",
+    "Animania-Clínica Veterinária",
+    "Dra. Danielle Brito",
+    "Pet Dream Hospital Veterinário 24h Casa Forte",
+    "ECCOS Diagnóstico Veterinário (Dra. Jéssica Yasminne)",
+    "Hospital Veterinário do Recife",
+    "Day Clinic Pet Clínica Veterinária",
+    "Pet's House Clínica Veterinária",
+    "Hospital Veterinário VITA24h - Madalena",
+    "Clínica Veterinária Arionaldo de Sá",
+    "Caninos & Felinos 24 Horas",
+    "Clínica Veterinária Caroline Keffer",
+    "Consultório Veterinário Adriana Lubambo",
+    "CVET - Centro de Especialidades Veterinárias",
+    "Hospital Veterinário Harmonia - HVH - Unidade Casa Forte",
+    "Consultório Veterinário Ninho | Silvestres e Exóticos | Recife - PE"
+   ]
+  }
+ ]
+}

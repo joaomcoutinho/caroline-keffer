@@ -1,0 +1,62 @@
+{
+ "inicio": "07/12/2026, 14:07:47",
+ "fim": "07/12/2026, 14:08:11",
+ "parada": null,
+ "aparelho": "computador 1366x900, Chrome (Playwright headless) sem login, pt-BR, fuso America/Recife, geolocalização = o ponto",
+ "centro": {
+  "lat": -8.04107,
+  "lng": -34.90832
+ },
+ "lado": 5,
+ "passo_km": 1,
+ "zoom": 14,
+ "buscas": [
+  "veterinário"
+ ],
+ "alvo": {
+  "nome": "Caroline Keffer",
+  "cid": "6250309149219830390",
+  "cid_hex": "0x56bd8f0e3f9f3a76"
+ },
+ "regra": "posicao 1–20 entre os resultados orgânicos (anúncios \"Patrocinado\" fora); 21 = ausente do top 20",
+ "resultados": [
+  {
+   "busca": "veterinário",
+   "linha": 2,
+   "col": 2,
+   "lat": -8.04107,
+   "lng": -34.90832,
+   "posicao": 21,
+   "top": [
+    "Centro veterinário Dr. Dupet",
+    "Cemeve Pet",
+    "PET TOP SAÚDE - PLANO DE SAUDE"
+   ],
+   "lidos": 20,
+   "anuncios": [],
+   "erro": null,
+   "top20": [
+    "Centro veterinário Dr. Dupet",
+    "Cemeve Pet",
+    "PET TOP SAÚDE - PLANO DE SAUDE",
+    "Chatterie - Clínica exclusiva para felinos",
+    "Veterinarii Recife",
+    "PET&VET Hospital Veterinário",
+    "OhPet! Centro Veterinário 24h - Graças",
+    "VetMais Hospital Veterinário 24h",
+    "Seres",
+    "Clínica Veterinária Amor de Bicho",
+    "Pet's House Clínica Veterinária",
+    "DOK - Hospital Veterinário em Recife",
+    "Hospital Veterinário 4 Patas Recife",
+    "CLÍNICA VETERINÁRIA ALFA",
+    "Pet Villa Torre",
+    "Hospital Veterinário do Recife",
+    "Consultório Veterinário Dra Cris",
+    "Aclive - Clínica Veterinária",
+    "Consultório Veterinário Dra. Cristiane Aguiar",
+    "Focus diagnóstico veterinário Agamenon"
+   ]
+  }
+ ]
+}

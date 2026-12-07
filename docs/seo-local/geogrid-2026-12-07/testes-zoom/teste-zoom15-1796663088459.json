@@ -1,0 +1,62 @@
+{
+ "inicio": "07/12/2026, 14:04:48",
+ "fim": "07/12/2026, 14:05:08",
+ "parada": null,
+ "aparelho": "computador 1366x900, Chrome (Playwright headless) sem login, pt-BR, fuso America/Recife, geolocalização = o ponto",
+ "centro": {
+  "lat": -8.04107,
+  "lng": -34.90832
+ },
+ "lado": 5,
+ "passo_km": 1,
+ "zoom": 15,
+ "buscas": [
+  "veterinário"
+ ],
+ "alvo": {
+  "nome": "Caroline Keffer",
+  "cid": "6250309149219830390",
+  "cid_hex": "0x56bd8f0e3f9f3a76"
+ },
+ "regra": "posicao 1–20 entre os resultados orgânicos (anúncios \"Patrocinado\" fora); 21 = ausente do top 20",
+ "resultados": [
+  {
+   "busca": "veterinário",
+   "linha": 2,
+   "col": 2,
+   "lat": -8.04107,
+   "lng": -34.90832,
+   "posicao": 21,
+   "top": [
+    "Veterinarii Recife",
+    "Centro veterinário Dr. Dupet",
+    "OhPet! Centro Veterinário 24h - Graças"
+   ],
+   "lidos": 20,
+   "anuncios": [],
+   "erro": null,
+   "top20": [
+    "Veterinarii Recife",
+    "Centro veterinário Dr. Dupet",
+    "OhPet! Centro Veterinário 24h - Graças",
+    "Pet Villa Torre",
+    "Pet's House Clínica Veterinária",
+    "Consultório Veterinário Dra. Marlene Reis - Reabilitação Animal Integrativa & Especialidades",
+    "DOK - Hospital Veterinário em Recife",
+    "Aclive - Clínica Veterinária",
+    "VetMais Hospital Veterinário 24h",
+    "Hospital Veterinário do Recife",
+    "Clínica Real Pet",
+    "Animania-Clínica Veterinária",
+    "Caninos & Felinos 24 Horas",
+    "Chatterie - Clínica exclusiva para felinos",
+    "ECCOS Diagnóstico Veterinário (Dra. Jéssica Yasminne)",
+    "Dra. Danielle Brito",
+    "Villa Pet",
+    "Hospital Veterinário VITA24h - Madalena",
+    "Hospital Veterinário Harmonia - HVH - Unidade Madalena",
+    "Bicho Mimado Hospital Veterinário"
+   ]
+  }
+ ]
+}
