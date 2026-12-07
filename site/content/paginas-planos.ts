@@ -28,10 +28,15 @@ const chamadaSemPlano: Bloco = {
   mensagem: "Olá! Vim pelo site. Não tenho plano de saúde pet e queria saber o valor do atendimento.",
 };
 
-function perguntaCarencia(plano: string): Pergunta {
+/* 07/12/2026 (conferência de fatos): só a CARE e a Petlove mostram os prazos no
+   app. PetHealth e Plamev mostram na cobertura do plano, no site; o Pet Top não
+   tem app e a tabela dele é igual nos quatro planos (resposta própria). */
+function perguntaCarencia(plano: string, ondeVer = `no app do ${plano}`, resposta?: string): Pergunta {
   return {
     pergunta: `O ${plano} tem carência?`,
-    resposta: `Tem, e ela muda conforme o nível do plano e o procedimento. Os prazos do seu contrato aparecem no app do ${plano}, e a gente confirma se o atendimento já está liberado antes de marcar.`,
+    resposta:
+      resposta ??
+      `Tem, e ela muda conforme o nível do plano e o procedimento. Os prazos do seu contrato aparecem ${ondeVer}, e a gente confirma se o atendimento já está liberado antes de marcar.`,
   };
 }
 
@@ -91,15 +96,16 @@ export const pethealth: Pagina = {
       /* 07/12/2026: a PetHealth tirou o Pet Max e o Pet Basic de Recife. A lista
          muda: a página não lista todos, aponta os dois que se reconhecem pelo nome
          e manda conferir pelo WhatsApp. */
-      intro: "O PetHealth vende vários planos em Recife, e a lista muda: em dezembro de 2026 eram Pet Puppy, Pet Comfort, Pet Exclusive, Pet Cat, Pet Family, Pet Business e Pet Style. Na dúvida, mande o nome do seu que a gente confere.",
+      intro: "O PetHealth vende vários planos em Recife, e a lista muda: em dezembro de 2026 eram Pet Slim, Pet Puppy, Pet Comfort, Pet Exclusive, Pet Cat, Pet Family, Pet Business e Pet Style (este de banho e tosa). Na dúvida, mande o nome do seu que a gente confere.",
       colunas: 2,
       fontes: [
         { rotulo: "planos do PetHealth (busca por Recife)", url: "https://planopethealth.com.br/planos", lida: "07/12/2026" },
         { rotulo: "plano Pet Cat em Recife", url: "https://planopethealth.com.br/recife-pernambuco/plano/plano-pet-cat", lida: "07/12/2026" },
+        { rotulo: "plano Pet Family em Recife", url: "https://planopethealth.com.br/recife-pernambuco/plano/plano-pet-family", lida: "07/12/2026" },
       ],
       itens: [
         { titulo: "Pet Cat", texto: "Plano criado só para gatos.", icone: "cat" },
-        { titulo: "Pet Family", texto: "Um plano só para vários pets da mesma família.", icone: "paw" },
+        { titulo: "Pet Family", texto: "Um plano só para 3 a 5 pets do mesmo tutor.", icone: "paw" },
       ],
     },
     chamadaSemPlano,
@@ -119,7 +125,7 @@ export const pethealth: Pagina = {
         resposta:
           "O celular com o app Plano Pet Health: é nele que estão a carteirinha digital e o token que autoriza o procedimento.",
       },
-      perguntaCarencia("PetHealth"),
+      perguntaCarencia("PetHealth", "na tabela de cobertura do seu plano, no site do PetHealth"),
       perguntaCobertura("PetHealth"),
     ],
   },
@@ -367,7 +373,11 @@ export const petTop: Pagina = {
         resposta:
           "Clínica geral, especialistas, cirurgia, internação, exames de imagem e laboratório. O que o seu plano cobre, a gente confirma antes.",
       },
-      perguntaCarencia("Pet Top"),
+      perguntaCarencia(
+        "Pet Top",
+        "",
+        "Tem, e ela muda conforme o procedimento, de 30 dias a 1 ano. Os prazos aparecem na área do cliente do Pet Top, e a gente confirma se o atendimento já está liberado antes de marcar.",
+      ),
       perguntaCobertura("Pet Top"),
     ],
   },
@@ -390,7 +400,7 @@ export const plamevPet: Pagina = {
     sobretitulo: "Planos de saúde pet · Plamev Pet",
     h1: "Clínica credenciada Plamev Pet na Torre, em Recife.",
     lead:
-      "Sim, a clínica atende pelo Plamev Pet. Antes da primeira consulta, ative o ID Pet no app Plamev Appet: é ele que você apresenta no dia. A cobertura depende do plano que você contratou, e a gente confirma antes.",
+      "Sim, a clínica atende pelo Plamev Pet. Antes da primeira consulta, ative o ID Pet no app Plamev Appet: é a ativação que libera o uso do plano. A cobertura depende do plano que você contratou, e a gente confirma antes.",
     foto: {
       src: "/images/galeria/colaboradora-yorkshire.webp",
       alt: "Colaboradora abraçando um yorkshire",
@@ -415,7 +425,7 @@ export const plamevPet: Pagina = {
           texto: "No app Plamev Appet, com o CPF do titular. A carência só começa a contar depois que o ID Pet é ativado: não deixe para o dia.",
         },
         { titulo: "Confirme pelo WhatsApp", texto: "Nome do plano e número do ID: a gente diz o que está coberto." },
-        { titulo: "Apresente o ID Pet", texto: "No dia, o ID digital no app identifica o seu pet." },
+        { titulo: "Venha com o ID Pet ativo", texto: "No dia, venha com o ID Pet já ativado no app Plamev Appet: é a ativação que libera o uso do plano." },
         { titulo: "Sem surpresa no caixa", texto: "O que não estiver coberto é avisado antes, com o valor." },
       ],
     },
@@ -445,13 +455,13 @@ export const plamevPet: Pagina = {
       {
         pergunta: "O que é o ID Pet do Plamev?",
         resposta:
-          "É a identificação digital do seu pet no app Plamev Appet. Ative no primeiro acesso, com o CPF do titular, logo que contratar: a carência só começa a contar depois da ativação.",
+          "É o cadastro do seu pet no app Plamev Appet, e é a ativação dele que libera o uso do plano. Ative no primeiro acesso, com o CPF do titular, logo que contratar: a carência só começa a contar depois da ativação.",
       },
       {
         pergunta: "O Plamev tem coparticipação?",
-        resposta: "Depende do plano: a Plamev tem planos sem coparticipação. Mande o nome do seu que a gente confirma, antes da consulta, o que é coberto e se há valor a pagar.",
+        resposta: "Não. Segundo a Plamev, todos os planos são sem coparticipação: você paga só a mensalidade. O que o seu cobre, a gente confirma antes da consulta.",
       },
-      perguntaCarencia("Plamev"),
+      perguntaCarencia("Plamev", "na cobertura do seu plano, no site da Plamev"),
       perguntaCobertura("Plamev"),
     ],
   },

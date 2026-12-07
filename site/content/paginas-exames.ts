@@ -27,7 +27,7 @@ export const ultrassom: Pagina = {
     sobretitulo: "Exames de imagem · Ultrassom",
     h1: "Ultrassom veterinário na Torre, em Recife.",
     lead:
-      "A ultrassonografia mostra por dentro os órgãos do abdome (fígado, rins, bexiga, baço, intestino e útero), sem dor e sem radiação, e é feita aqui na clínica, com hora marcada. O preparo é simples: algumas horas de jejum e a bexiga cheia.",
+      "A ultrassonografia mostra por dentro os órgãos do abdome (fígado, rins, bexiga, baço, intestino e útero), sem dor e sem radiação, e é feita aqui na clínica, com hora marcada. O preparo é simples: algumas horas de jejum, e a equipe diz ao agendar se ele deve vir de bexiga cheia.",
     foto: {
       src: "/images/consultorio_lema.webp",
       alt: "Consultório da clínica com a mesa de atendimento e a frase da parede",
@@ -54,15 +54,15 @@ export const ultrassom: Pagina = {
     {
       tipo: "passos",
       titulo: "Como se preparar.",
-      intro: "O preparo do ultrassom de abdome é simples: algumas horas de jejum e a bexiga cheia.",
+      intro: "O preparo do ultrassom de abdome é simples: algumas horas de jejum, e a equipe diz ao agendar se ele deve vir de bexiga cheia.",
       itens: [
         {
           titulo: "Jejum de algumas horas",
           texto: "Estômago vazio deixa a imagem mais limpa. A equipe confirma o tempo ao agendar.",
         },
         {
-          titulo: "Bexiga cheia",
-          texto: "Evite que ele faça xixi logo antes do exame: bexiga cheia aparece melhor.",
+          titulo: "Bexiga cheia?",
+          texto: "Ao agendar, a equipe diz se ele deve vir de bexiga cheia.",
         },
         {
           titulo: "Um pouco de pelo",
@@ -96,12 +96,12 @@ export const ultrassom: Pagina = {
       },
       {
         pergunta: "O pet precisa ser sedado?",
-        resposta: "Em geral, não. O exame não dói, e a maioria fica deitada com calma, com alguém por perto.",
+        resposta: "Nem sempre. O exame não dói, e muitos ficam deitados com calma, com alguém por perto. Se ele precisar de sedação, a veterinária avalia, e a equipe avisa ao agendar.",
       },
       {
         pergunta: "Com quantos dias o ultrassom mostra a gestação?",
         resposta:
-          "Em cadelas e gatas, a gestação costuma aparecer no ultrassom a partir de cerca de 25 dias depois do cruzamento.",
+          "Na cadela, a partir de cerca de 25 dias depois do cruzamento; na gata, a partir de cerca de 15 a 20 dias.",
       },
       {
         pergunta: "O exame é feito na clínica mesmo?",
@@ -124,13 +124,13 @@ export const raioX: Pagina = {
   seo: {
     titulo: "Raio-x veterinário na Torre, Recife | Caroline Keffer",
     descricao:
-      "Radiografia para cães e gatos na Torre, Recife: fratura, tosse, coração, objeto engolido e articulações. Normalmente sem preparo. Agende pelo WhatsApp.",
+      "Radiografia para cães e gatos na Torre, Recife: fratura, tosse, coração, objeto engolido e articulações. Preparo confirmado ao agendar pelo WhatsApp.",
   },
   topo: {
     sobretitulo: "Exames de imagem · Raio-x",
     h1: "Raio-x veterinário na Torre, em Recife.",
     lead:
-      "O raio-x mostra ossos, articulações, o tórax e objetos engolidos, e é o exame da fratura, da tosse que não passa e do tamanho do coração. É feito aqui na clínica, com hora marcada, e normalmente não pede preparo.",
+      "O raio-x mostra ossos, articulações, o tórax e objetos engolidos, e é o exame da fratura, da tosse que não passa e do tamanho do coração. É feito aqui na clínica, com hora marcada, e a equipe confirma o preparo ao agendar.",
     /* Raio-x de verdade, feito na clínica (fotos recebidas em 02/10/2026). */
     foto: {
       src: "/images/clinica/raio-x-posicionando.webp",
@@ -158,16 +158,16 @@ export const raioX: Pagina = {
     {
       tipo: "passos",
       titulo: "Como é o exame.",
-      intro: "O raio-x é feito aqui na clínica, na Torre, com hora marcada, e normalmente não pede preparo.",
+      intro: "O raio-x é feito aqui na clínica, na Torre, com hora marcada, e a equipe confirma o preparo ao agendar.",
       itens: [
-        { titulo: "Normalmente sem preparo", texto: "Sem jejum na maioria dos casos. A equipe avisa se o seu precisar." },
+        { titulo: "Preparo confirmado ao agendar", texto: "A equipe diz se o seu precisa de jejum ou de algum cuidado antes." },
         {
           titulo: "Posicionamento",
           texto: "Ele é deitado em duas posições ou mais, para ver a mesma área de ângulos diferentes.",
         },
         {
-          titulo: "Sedação, só se precisar",
-          texto: "Em pet com dor ou agitado demais para ficar parado, pode ser indicada sedação leve.",
+          titulo: "Sedação, quando indicada",
+          texto: "Muitos fazem sem sedação; com dor, agitação ou posição difícil, a sedação leve deixa o exame mais seguro. A veterinária avalia.",
         },
         { titulo: "O resultado explicado", texto: "Quem acompanha o seu pet explica o que a imagem mostrou." },
       ],
@@ -185,16 +185,16 @@ export const raioX: Pagina = {
   faq: {
     titulo: "Dúvidas sobre raio-x.",
     resposta:
-      "O raio-x quase nunca pede jejum nem sedação, e mostra bem osso, metal e pedra engolidos.",
+      "O raio-x mostra bem osso, metal e pedra engolidos, e a equipe confirma ao agendar se ele precisa de jejum ou de sedação.",
     itens: [
       {
         pergunta: "Precisa de jejum para raio-x em cachorro?",
-        resposta: "Na maioria das vezes, não. Em alguns exames de abdome pode ser pedido; a equipe avisa ao agendar.",
+        resposta: "Depende do exame: em alguns de abdome pode ser pedido. A equipe confirma o preparo ao agendar.",
       },
       {
         pergunta: "O pet precisa ser sedado para o raio-x?",
         resposta:
-          "Na maioria das vezes, não. A sedação leve só é indicada quando ele está com dor ou agitado demais para ficar na posição certa.",
+          "Muitos fazem sem sedação. Com dor, agitação ou posição difícil, a sedação leve deixa o exame mais seguro: a veterinária avalia, e a equipe avisa ao agendar se ela pode ser necessária.",
       },
       {
         pergunta: "O raio-x mostra objeto engolido?",

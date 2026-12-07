@@ -235,7 +235,7 @@ const especialidades: Pagina = {
       itens: [
         {
           titulo: "Cardiologia",
-          texto: "Tosse à noite, cansaço no passeio, desmaio ou sopro descoberto na consulta.",
+          texto: "Tosse, cansaço no passeio, desmaio ou sopro descoberto na consulta.",
           icone: "heartbeat",
           href: "/especialidades/cardiologia",
           rotuloLink: "Ver cardiologia",
@@ -352,7 +352,7 @@ const cardiologia: Pagina = {
       intro: "Procure o cardiologista quando o seu pet mostrar um destes sinais, porque coração doente costuma dar sinal fora do coração.",
       colunas: 3,
       itens: [
-        { titulo: "Tosse à noite", texto: "Principalmente quando ele deita, ou logo ao acordar.", icone: "moon" },
+        { titulo: "Tosse", texto: "No cão, às vezes pior em repouso ou à noite. No gato, o sinal costuma ser respiração rápida, não tosse.", icone: "moon" },
         { titulo: "Cansaço no passeio", texto: "Para no meio do caminho, senta, não acompanha mais o ritmo.", icone: "dog" },
         { titulo: "Respiração acelerada", texto: "Mesmo em repouso, dormindo, sem ter feito esforço.", icone: "wind" },
         { titulo: "Desmaio ou fraqueza", texto: "Um apagão rápido, perna que falha, língua arroxeada.", icone: "warning" },
@@ -370,7 +370,7 @@ const cardiologia: Pagina = {
           condicao: "Doença da válvula mitral",
           texto:
             "É a cardiopatia mais comum em cães. O primeiro sinal costuma ser um sopro na consulta de rotina, antes de qualquer sintoma.",
-          racas: ["Poodle", "Pinscher", "Yorkshire", "Shih-tzu", "Cavalier"],
+          racas: ["Poodle", "Pinscher", "Yorkshire", "Dachshund", "Cavalier"],
           foto: { src: "/images/galeria/colaboradora-yorkshire.webp", alt: "Colaboradora abraçando um yorkshire", posicao: "50% 35%" },
         },
         {
@@ -438,7 +438,7 @@ const cardiologia: Pagina = {
       {
         pergunta: "Cachorro cardiopata pode passear?",
         resposta:
-          "Na maioria dos casos, sim, com intensidade ajustada ao estágio da doença. O cardiologista diz o limite certo para o seu cão.",
+          "O cardiologista diz quanto e como ele pode passear, conforme o estágio da doença.",
       },
       {
         pergunta: "Pet idoso precisa de avaliação do coração antes de cirurgia?",
@@ -464,7 +464,7 @@ const dermatologia: Pagina = {
     sobretitulo: "Especialidades · Dermatologia",
     h1: "Dermatologia veterinária na Torre, em Recife.",
     lead:
-      "Coceira que não passa, queda de pelo, feridas, otite que volta e alergia são casos de dermatologia. Com o calor e a umidade de Recife, problema de pele é dos motivos mais comuns de consulta, e quase sempre tem uma causa que dá para identificar.",
+      "Coceira que não passa, queda de pelo, feridas, otite que volta e alergia são casos de dermatologia. Com o calor de Recife, a pulga fica o ano todo, e problema de pele está entre os motivos mais comuns de consulta. Quase sempre tem uma causa que dá para identificar.",
     foto: {
       src: "/images/galeria/colaboradora-dois-shih-tzus.webp",
       alt: "Colaboradora no consultório com dois shih-tzus de gravata",
@@ -495,7 +495,7 @@ const dermatologia: Pagina = {
         "As causas mais comuns de coceira em cães e gatos são a picada de pulga, a dermatite atópica, a alergia alimentar, fungos e bactérias e as sarnas. Coceira quase nunca é o diagnóstico: é o sintoma. O trabalho do dermatologista é descobrir o que está por trás, porque o tratamento muda completamente de uma causa para outra.",
       ],
       causas: [
-        { titulo: "Picada de pulga", detalhe: "Uma picada basta para a alergia coçar por dias.", icone: "bug", selo: "Mais comum" },
+        { titulo: "Picada de pulga", detalhe: "Mesmo poucas picadas mantêm a coceira de quem tem alergia.", icone: "bug", selo: "Mais comum" },
         { titulo: "Dermatite atópica", detalhe: "Alergia a ácaro, pólen e ao ambiente.", icone: "wind" },
         { titulo: "Alergia alimentar", detalhe: "Reação a algum ingrediente da ração ou do petisco.", icone: "bowl" },
         { titulo: "Fungos e bactérias", detalhe: "Infecção que costuma vir junto com a alergia.", icone: "flask" },
@@ -574,7 +574,7 @@ const nefrologia: Pagina = {
         { titulo: "Urina demais", texto: "Mais xixi, caixa de areia mais pesada, escapes em casa.", icone: "drop" },
         { titulo: "Emagrece", texto: "Perde peso comendo o mesmo, ou come menos.", icone: "scales" },
         { titulo: "Vômito", texto: "Enjoo frequente, principalmente em gatos mais velhos.", icone: "warning" },
-        { titulo: "Hálito forte", texto: "Cheiro diferente na boca, às vezes com feridinhas.", icone: "tooth" },
+        { titulo: "Feridas na boca", texto: "Aparecem nos casos mais avançados.", icone: "tooth" },
         { titulo: "Exame alterado", texto: "Creatinina ou ureia alta no check-up, mesmo sem sintoma.", icone: "flask" },
       ],
     },
@@ -604,7 +604,7 @@ const nefrologia: Pagina = {
   faq: {
     titulo: "Dúvidas sobre os rins.",
     resposta:
-      "A doença renal crônica do gato não tem cura, mas tem tratamento, e o exame dos rins é anual no adulto e a cada seis meses a partir dos 7 anos.",
+      "A doença renal crônica do gato não tem cura, mas tem tratamento, e o exame dos rins é anual no adulto e a cada seis meses acima dos 10 anos.",
     itens: [
       {
         pergunta: "Doença renal em gato tem cura?",
@@ -614,12 +614,12 @@ const nefrologia: Pagina = {
       {
         pergunta: "A partir de que idade fazer exame dos rins?",
         resposta:
-          "No adulto, uma vez por ano, junto com o check-up. A partir dos 7 anos, a cada seis meses, porque é nessa fase que a doença renal mais aparece.",
+          "No adulto, uma vez por ano, junto com o check-up. A partir dos 7 anos, fase em que a doença renal passa a aparecer mais, no mínimo uma vez por ano; acima dos 10, a cada seis meses.",
       },
       {
         pergunta: "Meu gato bebe muita água. É normal?",
         resposta:
-          "Não é o esperado. Gato bebe pouca água por natureza, então aumento de sede é sinal para investigar rim, diabetes e tireoide.",
+          "Não é o esperado. Aumento de sede no gato é sinal para investigar rim, diabetes e tireoide.",
       },
     ],
   },
@@ -687,7 +687,7 @@ const pneumologia: Pagina = {
           condicao: "Colapso de traqueia",
           texto:
             "A traqueia perde firmeza e a tosse soa como buzina, a tosse de ganso. Piora com agitação e com coleira no pescoço.",
-          racas: ["Yorkshire", "Pinscher", "Lulu da Pomerânia", "Poodle"],
+          racas: ["Yorkshire", "Chihuahua", "Lulu da Pomerânia", "Poodle"],
           foto: { src: "/images/dra/dra-carol-lulu.webp", alt: "Dra. Caroline Keffer sorrindo de rosto colado a um lulu da pomerânia branco", posicao: "50% 45%" },
         },
         {
@@ -789,7 +789,7 @@ const nutricaoGastro: Pagina = {
       tipo: "texto",
       titulo: "O que a nutrição veterinária resolve.",
       paragrafos: [
-        "A nutrição veterinária ajuda a controlar doença renal, cardíaca, alergia alimentar e intestino sensível com a dieta certa para cada pet. Ração boa para um pet saudável pode ser errada para um pet com doença, e às vezes a dieta faz mais diferença que o remédio.",
+        "A nutrição veterinária ajuda a controlar doença renal, cardíaca, alergia alimentar e intestino sensível com a dieta certa para cada pet. Ração boa para um pet saudável pode ser errada para um pet com doença, e às vezes a dieta faz tanta diferença quanto o remédio.",
       ],
       // VALIDAR: se a clínica formula alimentação natural.
       causas: [
@@ -821,12 +821,12 @@ const nutricaoGastro: Pagina = {
   faq: {
     titulo: "Dúvidas sobre alimentação e intestino.",
     resposta:
-      "Vômito toda semana não é normal, nem em gato com bola de pelo: pode ser dieta, parasita, doença inflamatória intestinal ou outro órgão.",
+      "Bola de pelo de vez em quando pode ser normal. Vômito mais de uma vez por semana, ou com apatia, sangue ou diarreia, merece investigação.",
     itens: [
       {
         pergunta: "Vômito uma vez por semana é normal?",
         resposta:
-          "Não. Vômito frequente, mesmo em gato que vomita bola de pelo, merece investigação. Pode ser dieta, parasita, doença inflamatória intestinal ou outro órgão.",
+          "Depende. Bola de pelo de vez em quando pode ser normal. Vômito mais de uma vez por semana, ou com apatia, sangue ou diarreia, merece investigação: pode ser dieta, parasita, doença inflamatória intestinal ou outro órgão.",
       },
       {
         pergunta: "Posso fazer alimentação natural para o meu pet?",
@@ -922,7 +922,7 @@ const cirurgia: Pagina = {
       tipo: "texto",
       titulo: "Por que a limpeza de tártaro precisa de anestesia.",
       paragrafos: [
-        "A limpeza de tártaro precisa de anestesia porque a doença fica embaixo da gengiva, e não no branco do dente. Raspar e polir ali só dá com o pet anestesiado: sem dor e sem risco de engolir o tártaro.",
+        "A limpeza de tártaro precisa de anestesia porque a doença fica embaixo da gengiva, e não no branco do dente. Raspar e polir ali só dá com o pet anestesiado: sem dor e com as vias aéreas protegidas, sem risco de aspirar o tártaro e a água da limpeza.",
         "Sem anestesia, sai só o que aparece. E a maioria dos cães e gatos já tem algum grau de doença periodontal aos 3 anos, segundo as diretrizes de odontologia da AAHA: por isso a boca é avaliada em toda consulta.",
       ],
       fontes: [
@@ -1073,11 +1073,11 @@ const examesImagem: Pagina = {
         },
         {
           titulo: "Ultrassom de abdome",
-          texto: "Jejum de algumas horas e bexiga cheia: evite que ele faça xixi logo antes do exame.",
+          texto: "Jejum de algumas horas. Ao agendar, a equipe diz se ele deve vir de bexiga cheia.",
         },
         {
           titulo: "Raio-x",
-          texto: "Normalmente sem preparo. Em pet muito agitado ou com dor, pode ser indicada sedação leve.",
+          texto: "A equipe confirma o preparo ao agendar. Muitos fazem sem sedação; com dor, agitação ou posição difícil, a sedação leve deixa o exame mais seguro. A veterinária avalia.",
         },
         {
           titulo: "Eletrocardiograma",
@@ -1114,7 +1114,7 @@ const examesImagem: Pagina = {
       {
         pergunta: "O pet precisa ser sedado para o raio-x?",
         resposta:
-          "Na maioria das vezes, não. A sedação leve só é indicada quando ele está com dor ou agitado demais para ficar na posição certa.",
+          "Muitos fazem sem sedação. Com dor, agitação ou posição difícil, a sedação leve deixa o exame mais seguro: a veterinária avalia, e a equipe avisa ao agendar se ela pode ser necessária.",
       },
       {
         pergunta: "Em quanto tempo sai o resultado?",
@@ -1144,7 +1144,7 @@ const checkUp: Pagina = {
     sobretitulo: "Check-up preventivo",
     h1: "Check-up veterinário: o que fazer em cada fase da vida.",
     lead:
-      "Cão e gato adultos precisam de consulta pelo menos uma vez por ano e, a partir dos 7 anos, a cada seis meses. O check-up junta exame físico e exames de sangue e urina para achar mudanças antes do sintoma, com a coleta feita aqui mesmo, na Torre.",
+      "Cão e gato adultos precisam de consulta pelo menos uma vez por ano. Gato a partir dos 10 anos e cão idoso (a idade muda com o porte), a cada seis meses. O check-up junta exame físico e exames de sangue e urina para achar mudanças antes do sintoma, com a coleta feita aqui mesmo, na Torre.",
     foto: {
       src: "/images/servico_clinica_geral.webp",
       alt: "Dra. Caroline Keffer sorrindo no consultório com um lulu da pomerânia no colo",
@@ -1205,12 +1205,12 @@ const checkUp: Pagina = {
   faq: {
     titulo: "Dúvidas sobre o check-up.",
     resposta:
-      "O adulto faz check-up pelo menos uma vez por ano e, a partir dos 7 anos, a cada seis meses, com exame físico, hemograma, bioquímico e urinálise.",
+      "O adulto faz check-up pelo menos uma vez por ano e, na fase idosa (gato a partir dos 10 anos, cão conforme o porte), a cada seis meses, com exame físico, hemograma, bioquímico e urinálise.",
     itens: [
       {
         pergunta: "De quanto em quanto tempo levar o cachorro ao veterinário?",
         resposta:
-          "Filhote, a cada retorno indicado no primeiro ano. Adulto, pelo menos uma vez por ano. A partir dos 7 anos, a cada seis meses. Vale o mesmo para gatos.",
+          "Filhote, a cada retorno indicado no primeiro ano. Adulto, pelo menos uma vez por ano. Idoso, a cada seis meses: a idade muda com o porte, e a veterinária diz quando o seu entra nessa fase. No gato, de 7 a 10 anos, no mínimo uma vez por ano; a partir dos 10, a cada seis meses.",
       },
       {
         pergunta: "Quais exames entram no check-up?",
@@ -1427,7 +1427,7 @@ const equipe: Pagina = {
       {
         pergunta: "A clínica faz acupuntura veterinária?",
         resposta:
-          "Faz, com a Dra. Adriana Lyra (CRMV-PE 7763), para cães e gatos: alívio da dor, problemas ortopédicos e neurológicos, mobilidade e ansiedade. Agende uma avaliação pelo WhatsApp.",
+          "Faz, com a Dra. Adriana Lyra (CRMV-PE 7763), para cães e gatos: alívio da dor, problemas ortopédicos e neurológicos e mobilidade. Agende uma avaliação pelo WhatsApp.",
       },
       {
         pergunta: "Quem cuida do banho e tosa?",
@@ -1498,7 +1498,7 @@ const banhoTosa: Pagina = {
       titulo: "De quanto em quanto tempo dar banho.",
       intro: "O intervalo entre um banho e outro depende da pele, do pelo e da rotina do seu pet. Os prazos abaixo são orientação geral.",
       itens: [
-        { titulo: "Cão de pelo curto", texto: "Em geral, a cada 15 a 30 dias. Banho demais resseca a pele." },
+        { titulo: "Cão de pelo curto", texto: "Depende do pelo e da rotina; em geral, a cada poucas semanas. Banho demais resseca a pele." },
         { titulo: "Cão de pelo longo", texto: "Pode pedir intervalo menor, com escovação em casa entre um e outro." },
         { titulo: "Gato", texto: "Raramente precisa de banho. Tosa higiênica e desembaraço ajudam nos de pelo longo, como o persa." },
       ],

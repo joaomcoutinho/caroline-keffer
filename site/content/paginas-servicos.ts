@@ -31,7 +31,7 @@ export const vacinacao: Pagina = {
     sobretitulo: "Vacinação",
     h1: "Vacinação de cães e gatos na Torre, em Recife.",
     lead:
-      "A clínica aplica a vacina polivalente e a antirrábica em cães e gatos e, para cães, a vacina da gripe (tosse dos canis), a de giárdia e o ProHeart, contra o verme do coração. O calendário do seu pet é montado na consulta, conforme a idade, o histórico e a rotina dele.",
+      "A clínica aplica a vacina polivalente e a antirrábica em cães e gatos e, para cães, a vacina da tosse dos canis (conhecida como gripe canina), a de giárdia e o ProHeart, contra o verme do coração. O calendário do seu pet é montado na consulta, conforme a idade, o histórico e a rotina dele.",
     foto: {
       src: "/images/galeria/colaboradora-filhote-de-yorkshire.webp",
       alt: "Colaboradora da clínica segurando um filhote de yorkshire junto ao rosto",
@@ -45,7 +45,7 @@ export const vacinacao: Pagina = {
     {
       tipo: "cartoes",
       titulo: "As vacinas aplicadas aqui.",
-      intro: "A clínica aplica a polivalente e a antirrábica em cães e gatos e, só em cães, a gripe canina, a giárdia e o ProHeart. Quais o seu pet precisa, e quando, sai da consulta.",
+      intro: "A clínica aplica a polivalente e a antirrábica em cães e gatos e, só em cães, a da tosse dos canis, a de giárdia e o ProHeart. Quais o seu pet precisa, e quando, sai da consulta.",
       colunas: 3,
       itens: [
         {
@@ -60,14 +60,14 @@ export const vacinacao: Pagina = {
           icone: "shield",
         },
         {
-          titulo: "Gripe canina",
+          titulo: "Tosse dos canis",
           texto:
-            "Cães. Contra a tosse dos canis, indicada para quem convive com outros cães em creche, hotel, banho e tosa ou parque.",
+            "Cães. Conhecida como \"gripe canina\", é indicada para quem convive com outros cães em creche, hotel, banho e tosa ou parque.",
           icone: "wind",
         },
         {
           titulo: "Giárdia",
-          texto: "Cães. Ajuda a prevenir a giardíase, causa comum de diarreia que vai e volta.",
+          texto: "Cães. Opcional, só com indicação da veterinária: a proteção é limitada e ela não faz parte do calendário básico.",
           icone: "drop",
         },
         {
@@ -105,11 +105,11 @@ export const vacinacao: Pagina = {
       titulo: "Filhote e adulto: o que muda no calendário.",
       paragrafos: [
         "O filhote toma a série inicial: várias doses da polivalente, com algumas semanas de intervalo, até por volta dos 4 meses de idade, e a antirrábica a partir dos 3 meses. Enquanto a série não termina, ele ainda não está protegido, e o passeio na rua espera.",
-        "Depois, o adulto mantém a proteção com o reforço, em geral anual. O pet idoso continua vacinando, e a consulta antes da dose ganha ainda mais peso.",
+        "Depois, o adulto mantém a proteção com reforços: o da antirrábica e o da leptospirose são anuais; o das outras doenças pode ser mais espaçado, conforme a vacina e a avaliação. O pet idoso continua vacinando, e a consulta antes da dose ganha ainda mais peso.",
       ],
       lista: [
         "Filhote: série inicial, até uns 4 meses",
-        "Adulto: reforço, em geral anual",
+        "Adulto: antirrábica todo ano; as outras, conforme a vacina",
         "Resgatado sem histórico: calendário montado do zero",
         "Carteira atrasada: traga para a veterinária ver",
       ],
@@ -143,7 +143,7 @@ export const vacinacao: Pagina = {
       {
         pergunta: "Gato que não sai de casa precisa de vacina?",
         resposta:
-          "Precisa. Ele pode ter contato com vírus pela roupa e pelo sapato de quem chega da rua, e a antirrábica é obrigatória para cães e gatos.",
+          "Precisa. Ele pode ter contato com vírus pela roupa e pelo sapato de quem chega da rua, e a antirrábica é essencial: o Ministério da Saúde orienta vacinar cães e gatos todo ano.",
       },
       {
         pergunta: "Pode vacinar no mesmo dia da consulta?",
@@ -199,7 +199,7 @@ export const castracao: Pagina = {
         },
         {
           titulo: "Comportamento",
-          texto: "Menos fuga, marcação de território e briga, principalmente quando feita antes do hábito se firmar.",
+          texto: "Menos fuga e menos marcação de território; em parte dos cães, menos briga.",
           icone: "paw",
         },
         {
@@ -237,7 +237,7 @@ export const castracao: Pagina = {
       tipo: "texto",
       titulo: "Os cuidados depois da castração.",
       paragrafos: [
-        "Os primeiros dias pedem repouso e um corte limpo e protegido. Lamber ou coçar os pontos é o que mais complica a recuperação, por isso ele volta para casa com roupa cirúrgica ou colar.",
+        "Os primeiros dias pedem repouso e um corte limpo e protegido. Lamber ou coçar os pontos pode abrir o corte ou infeccionar, por isso ele volta para casa com roupa cirúrgica ou colar.",
         "Remédio no horário certo, sem pulo, sem escada e sem banho até a retirada dos pontos. Se o corte inchar, sangrar ou abrir, mande uma foto no WhatsApp.",
       ],
       lista: [
@@ -348,7 +348,7 @@ export const odontologia: Pagina = {
         itens: [
           "Limpeza sem anestesia, que só raspa o que aparece",
           "Estética: a infecção fica onde estava",
-          "Seguro para o pet, que pode engolir o tártaro solto",
+          "Seguro: o pet se mexe e pode se machucar, e o tártaro e a água podem ir para as vias aéreas",
         ],
       },
       rodape: "Por isso a boca é avaliada em toda consulta, antes de o tártaro virar dor.",
@@ -382,7 +382,7 @@ export const odontologia: Pagina = {
       {
         pergunta: "Limpeza de tártaro em cachorro precisa de anestesia?",
         resposta:
-          "Precisa. A parte que adoece fica embaixo da gengiva e só dá para limpar com o animal anestesiado, sem dor e sem risco de engolir o tártaro solto.",
+          "Precisa. A parte que adoece fica embaixo da gengiva e só dá para limpar com o animal anestesiado, sem dor e com as vias aéreas protegidas, sem risco de aspirar o tártaro e a água da limpeza.",
       },
       {
         pergunta: "Meu pet é idoso. É seguro anestesiar?",
@@ -448,7 +448,7 @@ export const consulta: Pagina = {
         { titulo: "Check-up do ano", texto: "Exame físico e exames de rotina, mesmo sem sintoma.", icone: "stethoscope" },
         { titulo: "Coceira que não passa", texto: "Pele, pelo e ouvido.", icone: "bug" },
         { titulo: "Vômito ou diarreia", texto: "Principalmente se volta ou vem com sangue.", icone: "drop" },
-        { titulo: "Pet idoso", texto: "A partir dos 7 anos, consulta a cada seis meses.", icone: "heartbeat" },
+        { titulo: "Pet idoso", texto: "Consulta a cada seis meses: no gato, a partir dos 10 anos; no cão, conforme o porte.", icone: "heartbeat" },
       ],
     },
     {
@@ -583,7 +583,7 @@ export const laboratorio: Pagina = {
       tipo: "texto",
       titulo: "Quando o exame de sangue é pedido.",
       paragrafos: [
-        "O exame de sangue é pedido no check-up do ano, mesmo sem sintoma, e sempre antes de anestesia, para dar segurança à cirurgia. No check-up, ele ajuda a achar a doença de rim, fígado ou a diabetes antes de aparecer.",
+        "O exame de sangue é pedido no check-up do ano, mesmo sem sintoma, e antes de anestesia, conforme a idade e a saúde do pet, para dar segurança à cirurgia. No check-up, ele ajuda a achar a doença de rim, fígado ou a diabetes antes de aparecer.",
         "Também no pet idoso, em quem toma remédio todo dia e no acompanhamento de doença crônica. Repetir no mesmo lugar permite comparar com o resultado anterior, e é a mudança que acende o alerta.",
       ],
       lista: ["Check-up anual", "Antes de anestesia", "Pet idoso", "Remédio de uso contínuo", "Doença crônica"],
@@ -682,7 +682,7 @@ export const gatos: Pagina = {
         { titulo: "O cheiro dele", texto: "Uma toalha ou manta que ele usa vai dentro da caixa." },
         {
           titulo: "Caixa coberta no caminho",
-          texto: "Firme no banco do carro e coberta com um pano: ver menos coisa acalma.",
+          texto: "No assoalho do carro, atrás do banco da frente, e coberta com um pano: ver menos coisa acalma.",
         },
         {
           titulo: "No tempo dele",
@@ -696,7 +696,7 @@ export const gatos: Pagina = {
       titulo: "Gato que não sai de casa também vai ao veterinário.",
       paragrafos: [
         "Gato disfarça dor e doença por instinto. Quando o tutor percebe, o problema de rim, dente ou tireoide muitas vezes já avançou.",
-        "Por isso a orientação é a mesma do cão: consulta pelo menos uma vez por ano e, a partir dos 7 anos, a cada seis meses, com vacina em dia mesmo para quem nunca pisa na rua.",
+        "Por isso a orientação é parecida com a do cão: consulta pelo menos uma vez por ano e, a partir dos 10 anos, a cada seis meses, com vacina em dia mesmo para quem nunca pisa na rua.",
       ],
       foto: {
         src: "/images/galeria/colaboradora-dois-gatos-persas.webp",
@@ -716,7 +716,7 @@ export const gatos: Pagina = {
       },
       {
         pergunta: "Gato precisa ir ao veterinário todo ano?",
-        resposta: "Precisa: uma vez por ano no adulto e, a partir dos 7 anos, a cada seis meses.",
+        resposta: "Precisa: uma vez por ano no adulto, também dos 7 aos 10 anos, e a cada seis meses a partir dos 10 anos.",
       },
       {
         pergunta: "Meu gato macho não consegue fazer xixi. O que faço?",
@@ -768,7 +768,7 @@ export const urgencia: Pagina = {
       intro: "Com qualquer um destes, não espere para ver se melhora.",
       sinais: [
         { titulo: "Respiração difícil", detalhe: "Boca aberta, gengiva roxa ou esforço para puxar o ar.", icone: "wind" },
-        { titulo: "Convulsão", detalhe: "Ou desmaio, mesmo que passe em poucos minutos.", icone: "warning" },
+        { titulo: "Convulsão", detalhe: "De mais de 5 minutos, ou mais de uma no dia. Se passou rápido, procure a veterinária o quanto antes.", icone: "warning" },
         { titulo: "Atropelamento ou queda", detalhe: "Mesmo que pareça bem: a lesão pode ser interna.", icone: "firstAid" },
         { titulo: "Envenenamento", detalhe: "Veneno, remédio de gente, chocolate ou planta.", icone: "flask" },
         { titulo: "Barriga inchada", detalhe: "Com ânsia de vômito sem conseguir vomitar.", icone: "bowl" },
@@ -886,7 +886,7 @@ export const ortopedia: Pagina = {
       causas: [
         { titulo: "Luxação de patela", detalhe: "O joelho sai do lugar. Comum em cães pequenos.", icone: "bone", selo: "Mais comum" },
         { titulo: "Fraturas", detalhe: "Queda, atropelamento ou briga.", icone: "firstAid" },
-        { titulo: "Ligamento cruzado", detalhe: "Manca de repente, sem apoiar a pata de trás.", icone: "paw" },
+        { titulo: "Ligamento cruzado", detalhe: "Manca da pata de trás: às vezes de repente e sem apoiar, muitas vezes aos poucos.", icone: "paw" },
         { titulo: "Displasia e artrose", detalhe: "Dor ao levantar, mais comum em raças grandes e idosos.", icone: "dog" },
         { titulo: "Trauma", detalhe: "Pancada, torção ou mordida em pata e articulação.", icone: "warning" },
       ],
@@ -958,6 +958,9 @@ export const ortopedia: Pagina = {
  * 7763), que entrou na equipe. A copy parte do texto que a clínica mandou:
  * dor, problemas neurológicos e ortopédicos, mobilidade, ansiedade e estresse,
  * pós-cirúrgico e o bem-estar do pet idoso. Nada além disso é afirmado.
+ * 07/12/2026 (conferência de fatos): ansiedade, estresse e pós-cirúrgico não têm
+ * estudo que mostre efeito em cão e gato. Ficam só como "pode ser usada como
+ * apoio", sem prometer resultado.
  * VALIDAR: duração da sessão, quantas sessões costuma levar, se atende em
  * domicílio (a foto da sessão não parece ser na clínica) e preço.
  * A foto da sessão foi melhorada no ChatGPT (nitidez, luz e cor, mesmo
@@ -969,13 +972,13 @@ export const acupuntura: Pagina = {
   seo: {
     titulo: "Acupuntura veterinária na Torre, Recife | Caroline Keffer",
     descricao:
-      "Acupuntura para cães e gatos na Torre, Recife: alívio da dor, ortopedia, problemas neurológicos, mobilidade e ansiedade. Agende pelo WhatsApp.",
+      "Acupuntura para cães e gatos na Torre, Recife: alívio da dor, ortopedia, problemas neurológicos e mobilidade. Agende pelo WhatsApp.",
   },
   topo: {
     sobretitulo: "Acupuntura veterinária",
     h1: "Acupuntura veterinária na Torre, em Recife.",
     lead:
-      "A acupuntura é uma terapia integrativa que alivia a dor e ajuda no tratamento de problemas neurológicos e ortopédicos, na mobilidade, na ansiedade e no estresse de cães e gatos. Quem atende é a Dra. Adriana Lyra (CRMV-PE 7763), da equipe da clínica.",
+      "A acupuntura é uma terapia integrativa que alivia a dor e ajuda no tratamento de problemas neurológicos e ortopédicos e na mobilidade de cães e gatos. Quem atende é a Dra. Adriana Lyra (CRMV-PE 7763), da equipe da clínica.",
     foto: {
       src: "/images/acupuntura/sessao-cao.webp",
       alt: "Dra. Adriana Lyra sentada no chão aplicando acupuntura em um cão de pelo longo caramelo e preto, deitado e tranquilo",
@@ -990,22 +993,22 @@ export const acupuntura: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Quando a acupuntura ajuda.",
-      intro: "A acupuntura ajuda no alívio da dor, na ortopedia, em problemas neurológicos, na mobilidade, na ansiedade e no pós-cirúrgico, sempre junto do tratamento que o seu pet já faz.",
+      intro: "A acupuntura ajuda no alívio da dor, na ortopedia, em problemas neurológicos e na mobilidade, e pode ser usada como apoio no pet ansioso e depois da cirurgia, sempre junto do tratamento que o seu pet já faz.",
       colunas: 3,
       itens: [
         { titulo: "Dor", texto: "Alívio da dor que não passa, da articulação à coluna.", icone: "pill" },
         { titulo: "Ortopedia", texto: "Artrose, displasia e problemas de coluna e articulação.", icone: "bone" },
         { titulo: "Problemas neurológicos", texto: "Apoio no tratamento de quadros que afetam nervos e movimento.", icone: "waveform" },
         { titulo: "Mobilidade", texto: "Para quem passou a evitar a escada, o passeio ou o salto no sofá.", icone: "walk" },
-        { titulo: "Ansiedade e estresse", texto: "Mais calma e equilíbrio para o pet agitado ou medroso.", icone: "paw" },
-        { titulo: "Pós-cirúrgico", texto: "Ajuda na recuperação depois da cirurgia.", icone: "firstAid" },
+        { titulo: "Pet ansioso", texto: "Pode ser usada como apoio, junto do que a veterinária indicar.", icone: "paw" },
+        { titulo: "Pós-cirúrgico", texto: "Pode ser usada como apoio, junto dos cuidados da cirurgia.", icone: "firstAid" },
       ],
     },
     {
       tipo: "texto",
       titulo: "Dra. Adriana Lyra",
       paragrafos: [
-        "A Dra. Adriana Lyra (CRMV-PE 7763) é a médica veterinária que cuida da acupuntura na clínica. A terapia estimula pontos específicos do corpo e ajuda a ativar os mecanismos naturais de recuperação do organismo, trazendo mais conforto, equilíbrio e qualidade de vida.",
+        "A Dra. Adriana Lyra (CRMV-PE 7763) é a médica veterinária que cuida da acupuntura na clínica. A terapia estimula pontos específicos do corpo e é usada junto do tratamento para aliviar a dor.",
         "Faz diferença principalmente para cães e gatos idosos, que convivem com dor e rigidez e merecem envelhecer bem.",
       ],
       lista: ["Médica Veterinária · CRMV-PE 7763", "Acupuntura veterinária", "Cães e gatos, de filhote a idoso"],
@@ -1044,7 +1047,7 @@ export const acupuntura: Pagina = {
         /* "acupuntura para cachorro funciona" aparece no autocompletar do Google (31/10/2026). */
         pergunta: "Acupuntura para cachorro funciona?",
         resposta:
-          "Funciona como terapia integrativa. Ajuda no alívio da dor, no tratamento de problemas neurológicos e ortopédicos, na mobilidade, na ansiedade e no estresse, e na recuperação depois de cirurgia. A avaliação diz se ela é indicada para o caso do seu pet.",
+          "Funciona como terapia integrativa. Ajuda no alívio da dor, no tratamento de problemas neurológicos e ortopédicos e na mobilidade. No pet ansioso e depois de cirurgia, pode ser usada como apoio. A avaliação diz se ela é indicada para o caso do seu pet.",
       },
       {
         pergunta: "A acupuntura substitui o remédio?",

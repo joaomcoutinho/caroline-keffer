@@ -709,11 +709,12 @@ export const vacinas = {
         {
           id: "filhote",
           rotulo: "Filhote",
-          detalhe: "até 4 meses",
+          detalhe: "até 6 meses",
           itens: [
             {
               nome: "Múltipla (V8 ou V10)",
-              quando: "3 doses, a partir das 6 semanas, com 21 a 30 dias entre elas",
+              quando:
+                "a partir de 6 a 8 semanas, a cada 3 a 4 semanas, até 16 semanas ou mais (em geral 3 a 4 doses), com um reforço por volta dos 6 meses",
             },
             { nome: "Antirrábica", quando: "dose única a partir dos 3 meses" },
             {
@@ -727,7 +728,7 @@ export const vacinas = {
           rotulo: "Adulto",
           detalhe: "a partir de 1 ano",
           itens: [
-            { nome: "Múltipla (V8 ou V10)", quando: "reforço anual" },
+            { nome: "Múltipla (V8 ou V10)", quando: "reforço anual da leptospirose; o das outras doenças da múltipla é definido na consulta" },
             { nome: "Antirrábica", quando: "reforço anual" },
             { nome: "Tosse dos canis", quando: "reforço anual, quando indicada" },
           ],
@@ -735,9 +736,9 @@ export const vacinas = {
         {
           id: "idoso",
           rotulo: "Idoso",
-          detalhe: "a partir de 7 anos",
+          detalhe: "idade conforme o porte",
           itens: [
-            { nome: "Múltipla e antirrábica", quando: "reforço anual, como no adulto" },
+            { nome: "Múltipla e antirrábica", quando: "antirrábica anual; múltipla no intervalo que a veterinária definir" },
             {
               nome: "Check-up antes da vacina",
               quando: "exames para confirmar que está tudo bem para vacinar",
@@ -753,11 +754,12 @@ export const vacinas = {
         {
           id: "filhote",
           rotulo: "Filhote",
-          detalhe: "até 4 meses",
+          detalhe: "até 6 meses",
           itens: [
             {
               nome: "Múltipla felina (V3, V4 ou V5)",
-              quando: "2 a 3 doses, a partir das 8 semanas, com 21 a 30 dias entre elas",
+              quando:
+                "a partir de 6 a 8 semanas, a cada 3 a 4 semanas, até 16 semanas ou mais (em geral 3 doses), com um reforço por volta dos 6 meses",
             },
             { nome: "Antirrábica", quando: "dose única a partir dos 3 meses" },
           ],
@@ -767,16 +769,19 @@ export const vacinas = {
           rotulo: "Adulto",
           detalhe: "a partir de 1 ano",
           itens: [
-            { nome: "Múltipla felina", quando: "reforço anual" },
+            {
+              nome: "Múltipla felina",
+              quando: "reforço conforme o risco: anual para quem sai ou convive com outros gatos; mais espaçado para o gato só de casa",
+            },
             { nome: "Antirrábica", quando: "reforço anual" },
           ],
         },
         {
           id: "idoso",
           rotulo: "Idoso",
-          detalhe: "a partir de 7 anos",
+          detalhe: "a partir de 10 anos",
           itens: [
-            { nome: "Múltipla e antirrábica", quando: "reforço anual, como no adulto" },
+            { nome: "Múltipla e antirrábica", quando: "antirrábica anual; múltipla no intervalo que a veterinária definir" },
             {
               nome: "Check-up antes da vacina",
               quando: "avaliação de rim e tireoide costuma entrar nessa idade",
@@ -944,20 +949,30 @@ export const comparativo = {
  *     mínimo para adultos, e SEMESTRAL para idosos.
  *   - AAHA: entre 70% e 80% dos cães e gatos já apresentam sinal de doença
  *     periodontal aos 3 anos de idade.
- *   - Prática clínica brasileira corrente para o painel geriátrico: hemograma,
- *     bioquímico e urinálise duas vezes ao ano a partir dos 7 anos, e T4 em
- *     gatos a partir dos 8.
+ *   - AAHA Canine Life Stage 2019 (Tabela 4): no adulto jovem, hemograma e
+ *     bioquímico de linha de base; no idoso, hemograma, bioquímico e urinálise
+ *     a cada 6 a 12 meses.
+ *   - AAHA/AAFP Feline Life Stage 2021: gato de 7 a 10 anos, no mínimo anual;
+ *     semestral acima dos 10. T4 no gato a partir dos 7 (Merck, Hyperthyroidism:
+ *     "over the age of 7").
  *
  * REVISÃO DE 15/09/2026, item por item contra as fontes:
  *   - "parasita é o achado MAIS comum" virou "verminose é muito comum": o
  *     superlativo não tinha fonte.
  *   - hemograma anual para adulto ganhou "geralmente": é a recomendação
  *     corrente, não uma regra das diretrizes.
- *   - T4 do gato passou de "idoso" (7) para "a partir dos 8", que é o que a
- *     fonte diz.
  *   Todo o resto conferiu, e cada item continua amarrado a um serviço que a
  *   clínica presta (exames laboratoriais e de imagem, cirurgia odontológica,
  *   consulta).
+ *
+ * REVISÃO DE 07/12/2026 (docs/CONFERENCIA-FATOS-2026-12-07.md):
+ *   - T4 do gato voltou para 7 anos (AAHA/AAFP 2021 e Merck); a troca para 8,
+ *     feita em 15/09, foi desfeita.
+ *   - "A partir de 7 anos, a cada 6 meses" virou: de 7 a 10 anos no mínimo
+ *     anual; semestral no gato acima de 10 e no cão idoso (conforme o porte).
+ *   - Hemograma do adulto jovem virou linha de base; anual a partir da
+ *     meia-idade. Painel do idoso: a cada 6 a 12 meses.
+ *   - Escovação: saiu "adulto resiste" (sem fonte).
  *
  * ⚠️ CONTEÚDO DE SAÚDE. É orientação geral e está marcado como tal na interface,
  * com a fonte citada. Mesmo assim precisa da revisão e do aval da Dra. Carol
@@ -999,18 +1014,18 @@ export const preventivo = {
       itens: [
         "Consulta de rotina uma vez por ano, no mínimo.",
         "Boca avaliada em toda consulta: entre 70% e 80% dos cães e gatos já têm sinal de doença dentária aos 3 anos.",
-        "Hemograma e bioquímico, geralmente uma vez por ano, formam a linha de base que mostra mudança antes do sintoma.",
-        "Escovação dos dentes em casa, começada cedo. Filhote aceita, adulto resiste.",
+        "No adulto jovem, um primeiro hemograma e bioquímico servem de linha de base; a partir da meia-idade, o exame passa a ser anual.",
+        "Escovação dos dentes em casa: começar cedo facilita.",
       ],
     },
     {
       id: "setemais",
       rotulo: "A partir de 7 anos",
-      detalhe: "a cada 6 meses",
+      detalhe: "a cada 6 a 12 meses",
       itens: [
-        "A consulta passa a ser semestral. Nessa fase a doença avança rápido entre uma visita e outra.",
-        "Hemograma, bioquímico e urinálise duas vezes por ano: é o trio que pega rim e fígado cedo.",
-        "Gato a partir dos 8 anos ganha também a dosagem de T4, porque alteração de tireoide é comum nessa fase.",
+        "De 7 a 10 anos, consulta no mínimo uma vez por ano. Gato a partir dos 10 anos e cão idoso (a idade muda com o porte), a cada seis meses. Nessa fase o corpo envelhece mais depressa, e um ano faz mais diferença.",
+        "Hemograma, bioquímico e urinálise a cada 6 a 12 meses no idoso: é o trio que pega rim e fígado cedo.",
+        "Gato a partir dos 7 anos ganha também a dosagem de T4, porque alteração de tireoide é comum nessa fase.",
         "Ultrassom de abdome e eletrocardiograma entram quando o exame físico ou o sangue pedem.",
       ],
     },

@@ -69,7 +69,7 @@ export const politica: Documento = {
       titulo: "Cookies",
       paragrafos: [
         "O site usa um tipo de cookie só, o de análise, e só se você tocar em Aceitar no aviso que aparece na primeira visita. Ele é do Google Analytics e serve para a clínica saber quantas pessoas visitam o site, quais páginas leem e quantas tocam em WhatsApp, Ligar ou Como chegar. Não usamos cookie de anúncio nem de redes sociais.",
-        "Esses dados chegam à clínica somados, sem o seu nome nem o seu telefone, e o Google guarda os números por até 14 meses. O Google é a empresa que presta esse serviço e pode tratar esses dados nos Estados Unidos, com as garantias da própria política dele.",
+        "Esses dados chegam à clínica somados, sem o seu nome nem o seu telefone, e o Google guarda os dados detalhados pelo prazo configurado na conta da clínica (no máximo 14 meses). O Google é a empresa que presta esse serviço e pode tratar esses dados nos Estados Unidos, com as garantias da própria política dele.",
         "Se você recusar, nada muda no site e nenhum cookie de análise é gravado. A sua escolha fica guardada no seu navegador por 12 meses, num cookie que só diz se você aceitou ou recusou. Para mudar de ideia a qualquer momento, toque em Preferências de cookies, no rodapé de qualquer página.",
       ],
     },

@@ -35,7 +35,8 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
    nos do Recife. Faltam 3 datas que não são feriado oficial: Carnaval (8 e 9 de fevereiro),
    6 de março (data magna de Pernambuco) e Corpus Christi (27 de maio). A clínica abre nesses
    dias? [7.10]
-2. Em que ano a clínica abriu? O site fala em "mais de 20 anos" e a gente precisa da data para
+2. Em que ano a clínica abriu? O site fala em "mais de 20 anos", mas o CNPJ atual é de 2012. Se
+   a clínica (ou a senhora no endereço) já atendia antes, de quando é? Precisamos da data para
    manter esse número. [1.32, 1.92]
 3. Qual o nome exato que está no letreiro da fachada? Hoje aparecem "Clínica Pet Caroline
    Keffer" e "Clínica Veterinária Caroline Keffer". [1.51]
@@ -49,7 +50,12 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
    como está. [0.10]
 8. Vocês atendem bichos exóticos e aves (com o Dr. Rivaldo)? Se sim, a gente faz uma página só
    para isso, porque tem gente procurando "clínica de exóticos" no Google. [1.81]
-9. O site agora tem uma página para cada bairro vizinho: Madalena, Graças, Jaqueira e
+9. A clínica ainda atende pela Plamev? Nos sites do PetHealth, da Petlove, da CARE e do Pet Top a
+   clínica aparece na rede; no da Plamev não conseguimos confirmar. [1.47]
+10. Vacina de giárdia: no site ela aparece como opcional, só com indicação da veterinária, porque a
+   associação mundial de veterinários (WSAVA) não a coloca no calendário básico. Está certo assim
+   para a senhora? [1.47]
+11. O site agora tem uma página para cada bairro vizinho: Madalena, Graças, Jaqueira e
    Parnamirim, Zumbi, Cordeiro e Iputinga. A clínica recebe tutores desses bairros? Um "sim"
    aqui já serve, e se lembrar de algum que vem sempre de lá, melhor ainda. [1.84]
 
@@ -93,8 +99,8 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
 ## O que é da MXC e já está com data (não vai pra Dra. Carol)
 
 - Feito em 07/12: troca da hospedagem pra conta paga da MXC, SPF e DMARC no ar, diário do Perfil
-  (`PERFIL-EDICOES.md`), cartão e QR das avaliações. Em andamento: conferência fato a fato dos
-  textos (1.47, `docs/CONFERENCIA-FATOS-2026-12-07.md`).
+  (`PERFIL-EDICOES.md`), cartão e QR das avaliações, conferência fato a fato dos textos com as
+  correções publicadas (1.47, `docs/CONFERENCIA-FATOS-2026-12-07.md`).
 - Com data: geogrid de novo (6.10), páginas de bairro medidas em 06/01, 05/02 e 07/03/2027 (6.11,
   7.22), perguntas às IAs de 60-90 dias (7.03), rotina mensal (7.04, 7.06, 7.08, 7.23, 7.25).
 - Do JM (1 minuto cada, no celular): abrir o Perfil deslogado e tocar no botão de conversa (4.25);
