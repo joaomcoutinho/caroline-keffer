@@ -874,10 +874,16 @@ export const expediente = {
   /**
    * Dias em que a clínica fecha (seo-mxc 1.101 e 7.10). A clínica fecha em todo
    * feriado nacional (confirmado em 28/10/2026); os mesmos estão no Perfil da
-   * Empresa como horário especial. Os municipais do Recife entram quando a
-   * clínica confirmar. Formato AAAA-MM-DD, no fuso de Recife.
+   * Empresa como horário especial. Os municipais do Recife também (o JM
+   * confirmou em 25/11/2026 que ela fecha neles). Iguais ao Perfil em 07/12/2026;
+   * Carnaval, 06/03 e Corpus Christi esperam a clínica dizer se abre.
+   * Formato AAAA-MM-DD, no fuso de Recife.
    */
-  feriados: ["2026-11-02", "2026-11-15", "2026-11-20", "2026-12-25", "2027-01-01"],
+  feriados: [
+    "2026-11-02", "2026-11-15", "2026-11-20", "2026-12-08", "2026-12-25", "2027-01-01",
+    "2027-03-26", "2027-04-21", "2027-05-01", "2027-06-24", "2027-07-16", "2027-09-07",
+    "2027-10-12", "2027-11-02", "2027-11-15", "2027-11-20", "2027-12-08", "2027-12-25",
+  ],
   nomes: [
     "domingo",
     "segunda",
