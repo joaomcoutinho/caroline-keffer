@@ -7,6 +7,8 @@
  * Régua aplicada (skill `checklist-final`):
  * - Uma página por INTENÇÃO de busca, nunca por bairro (página-ponte é spam) e
  *   nunca disputando a intenção da home ("veterinário na Torre").
+ *   Exceção: as 6 páginas de bairro de /como-chegar (decisão do JM, recriadas
+ *   em 07/12/2026 com busca própria e prova local; ver paginas-local.ts).
  * - A resposta vem na PRIMEIRA frase abaixo do H1 (`topo.lead`): é o trecho
  *   que o Google e a IA extraem.
  * - Nicho YMYL: todo conteúdo de saúde sai com revisão clínica visível e data.
@@ -33,7 +35,15 @@ import {
 } from "@/content/paginas-servicos";
 import { eletrocardiograma, raioX, ultrassom } from "@/content/paginas-exames";
 import { care, pethealth, petloveSaude, petTop, plamevPet } from "@/content/paginas-planos";
-import { comoChegar } from "@/content/paginas-local";
+import {
+  comoChegar,
+  cordeiro,
+  gracas,
+  iputinga,
+  jaqueiraParnamirim,
+  madalena,
+  zumbi,
+} from "@/content/paginas-local";
 
 export type Foto = {
   src: string;
@@ -155,8 +165,13 @@ export type Pagina = {
     foto: Foto;
     mensagemWhatsapp: string;
   };
-  /** Vira `Service` no JSON-LD. Ausente em página que não é serviço (equipe). */
-  servico?: { nome: string; tipo: string };
+  /**
+   * Vira `Service` no JSON-LD. Ausente em página que não é serviço (equipe).
+   * `area`: só nas páginas de bairro (07/12/2026): o bairro de onde o tutor
+   * vem entra como `areaServed`, e o `provider` continua a clínica da Torre
+   * pelo @id (régua seo-mxc, paginas.md §5: nunca LocalBusiness no bairro).
+   */
+  servico?: { nome: string; tipo: string; area?: string };
   /** Quem atende o serviço, pelo nome em `equipe.membros` (entra no JSON-LD como `Person` com `knowsAbout`). */
   profissional?: string;
   blocos: readonly Bloco[];
@@ -1534,6 +1549,13 @@ export const paginas = {
   "pet-top": petTop,
   "plamev-pet": plamevPet,
   "como-chegar": comoChegar,
+  /* 07/12/2026 (JM): as seis de bairro voltam como página própria, reescritas. */
+  madalena,
+  cordeiro,
+  zumbi,
+  iputinga,
+  "jaqueira-e-parnamirim": jaqueiraParnamirim,
+  gracas,
 } as const satisfies Record<string, Pagina>;
 
 export type ChavePagina = keyof typeof paginas;
@@ -1563,6 +1585,15 @@ export const planosFilhos = {
   "plamev-pet": plamevPet,
 } as const;
 
+/** Um bairro por página, filhas de /como-chegar. Alimenta a rota dinâmica (07/12/2026). */
+export const bairros = {
+  madalena,
+  cordeiro,
+  zumbi,
+  iputinga,
+  "jaqueira-e-parnamirim": jaqueiraParnamirim,
+  gracas,
+} as const;
 
 /**
  * Especialidades atendidas por especialistas que VÊM ATÉ A CLÍNICA em dias

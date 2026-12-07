@@ -87,7 +87,13 @@ export function DadosPagina({ pagina }: { pagina: Pagina }) {
         name: pagina.servico.nome,
         serviceType: pagina.servico.tipo,
         provider: { "@id": idClinica },
-        areaServed: { "@type": "City", name: "Recife" },
+        areaServed: pagina.servico.area
+          ? {
+              "@type": "Place",
+              name: pagina.servico.area,
+              containedInPlace: { "@type": "City", name: "Recife" },
+            }
+          : { "@type": "City", name: "Recife" },
         url,
       }
     : null;

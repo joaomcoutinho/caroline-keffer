@@ -19,6 +19,12 @@ tags: [mxc, seo, mapa-de-paginas, caroline-keffer]
 > #iputinga), com 301 de cada URL antiga. Cardiologia × eletrocardiograma ficam separadas:
 > no Google (aba anônima, 29/10) as duas buscas dividem só 3 de 10 resultados (Kardyo, Instagram
 > da Kardyo e PetHealth Recife), então são vizinhas e passam a se linkar nos dois sentidos.
+>
+> **Decisão de 07/12/2026 (JM):** as 6 páginas de bairro **voltam como página própria**, reescritas
+> do zero (busca dona de cada uma pelo autocomplete de 07/12, trajetos medidos de novo, prova local
+> com fonte, blocos diferentes entre si; 5-8% de trechos de 5 palavras iguais e 22-33% no difflib). Os 12 × 301 saíram do
+> `_redirects`; o hub ficou com um resumo por bairro. Detalhe e matriz de semelhança:
+> `seo-local/bairros-2026-12-07.md`. Não publicado em 07/12.
 
 ## Réguas deste site
 
@@ -78,12 +84,12 @@ mensagem própria da página (conferido no HTML).
 | 3 | `/especialidades/nutricao-e-gastroenterologia/` | serviço | nutricionista veterinário Recife (**sem sugestão**; "gastroenterologista" também sem) | cachorro vomitando (AC, informativa), alimentação natural, obesidade | fornecedor | Nutrição e gastro veterinária em Recife \| Caroline Keffer | Nutrição e gastroenterologia veterinária na Torre. | vômito semanal; alimentação natural; sobrepeso | — | nutrição | briefing | em observação | **⚠ D: demanda não comprovada** (entra só se aparecer 2+ vezes no WhatsApp ou a clínica disser que quer vender mais)·✓·⚠·✓·⚠ |
 | 4 | `/exames-de-imagem/eletrocardiograma-veterinario/` | serviço | eletrocardiograma veterinário Recife (sem sugestão com cidade; "eletrocardiograma cachorro preparo" AC) | antes da cirurgia, dói, jejum | solução | Eletrocardiograma veterinário em Recife \| Caroline Keffer | Eletrocardiograma veterinário na Torre, em Recife. | dói; jejum; quanto tempo; antes de operar; plano | — | agendar exame | briefing | **candidata a seção de cardiologia** | ⚠·**✗ 6/10 iguais a "cardiologista veterinário Recife"**·⚠·✓·⚠ |
 | 4 | `/urgencia-veterinaria/` | serviço | urgência / emergência veterinária Recife (AC) | 24h (não atrair), comeu chocolate | decisão | Urgência veterinária até 18h na Torre, Recife \| Caroline Keffer | Urgência veterinária na Torre: atendimento até as 18h. | é 24h; até que horas; chocolate; avisar antes; internação | honestidade: até 18h e encaminha ao 24h | estou indo | briefing | existe (manter pela objeção; não investir) | ✓·✓·✓·✓·⚠ — V=0: 10/10 hospitais 24h |
-| 4 | `/como-chegar/madalena/` | lugar (decisão do JM) | veterinário Madalena Recife (AC) | hospital veterinário madalena (AC, é da VITA24h) | fornecedor | Veterinário perto da Madalena, Recife \| Caroline Keffer | Clínica veterinária perto da Madalena, na Torre. | tem clínica perto; caminho; estacionar; urgência | trajeto medido (2,0 km) | moro na Madalena | pesquisa (OSM, 01/10) | existe (decisão do JM) | ✓·✓·**✗ 1 prova local; 80-81% do texto igual aos outros bairros**·✓·⚠ |
-| 4 | `/como-chegar/cordeiro/` | lugar (decisão do JM) | veterinário Cordeiro Recife (AC) | hospital veterinário cordeiro (público) | fornecedor | Veterinário perto do Cordeiro, Recife \| Caroline Keffer | Clínica veterinária perto do Cordeiro, na Torre. | idem | trajeto medido (4,2 km) | moro no Cordeiro | pesquisa | existe (decisão do JM) | ✓·✓·✗ (76% igual à Iputinga)·✓·⚠ |
-| 4 | `/como-chegar/iputinga/` | lugar (decisão do JM) | veterinário Iputinga (AC) | — | fornecedor | Veterinário perto da Iputinga, Recife \| Caroline Keffer | Clínica veterinária para quem vem da Iputinga. | idem | trajeto medido (5,0 km) | moro na Iputinga | pesquisa | existe (decisão do JM) | ✓·✓·✗·✓·⚠ |
-| 4 | `/como-chegar/gracas/` | lugar (decisão do JM) | veterinário Graças Recife (**sem sugestão**) | — | fornecedor | Veterinário perto das Graças, Recife \| Caroline Keffer | Clínica veterinária perto das Graças, na Torre. | idem | trajeto medido (1,6 km) | moro nas Graças | pesquisa | existe (decisão do JM) | ✗·✓·✗·✓·⚠ |
-| 4 | `/como-chegar/zumbi/` | lugar (decisão do JM) | veterinário Zumbi Recife (**sem sugestão**) | — | fornecedor | Veterinário perto do Zumbi, Recife \| Caroline Keffer | Clínica veterinária perto do Zumbi, na Torre. | idem | trajeto medido (2,5 km) | moro no Zumbi | pesquisa | existe (decisão do JM) | ✗·✓·✗·✓·⚠ |
-| 4 | `/como-chegar/jaqueira-e-parnamirim/` | lugar (decisão do JM) | veterinário Jaqueira / Parnamirim Recife (**sem sugestão**) | — | fornecedor | Veterinário perto da Jaqueira e Parnamirim \| Caroline Keffer | Clínica veterinária perto da Jaqueira e do Parnamirim. | idem | trajeto a pé (~1,1 km) | moro na Jaqueira/Parnamirim | pesquisa | existe (decisão do JM) | ✗·✓·✗ (64% igual à Madalena)·✓·⚠ |
+| 4 | `/como-chegar/madalena/` | lugar | clínica veterinária Madalena Recife (AC 07/12) | veterinário Madalena Recife, veterinário na Madalena, veterinário Real da Torre (AC) | fornecedor | Clínica veterinária vizinha da Madalena, Recife \| Caroline Keffer | Clínica veterinária vizinha da Madalena, no Recife. | é na Madalena; divisa; hospital 24h; banho e tosa | divisa (OSM); 1,9 km de carro; 1,3 km a pé da Praça Eça de Queiroz; Ciclovia Entre Pontes | moro na Madalena / urgência saindo da Madalena | pesquisa (OSM/OSRM 07/12) | **recriada 07/12, decisão do JM** | ✓·✓·⚠ (3 provas de mapa, sem depoimento)·✓·⚠ |
+| 4 | `/como-chegar/cordeiro/` | lugar | veterinário Cordeiro Recife (AC 07/12) | clínica veterinária Cordeiro Recife, veterinário Avenida do Forte (AC) | fornecedor | Veterinário para quem mora no Cordeiro, Recife \| Caroline Keffer | Veterinário para quem mora no Cordeiro, no Recife. | divisa; Parque de Exposições; castração no dia | 4,2 km pela Av. do Forte; linha 2434 do TI Getúlio Vargas (Grande Recife, 03/2025) | moro no Cordeiro | pesquisa (OSM/OSRM 07/12, Folha PE) | **recriada 07/12, decisão do JM** | ✓·✓·⚠·✓·⚠ |
+| 4 | `/como-chegar/iputinga/` | lugar | veterinário Iputinga (AC 07/12) | clínica veterinária Iputinga, veterinário na Iputinga (AC) | fornecedor | Veterinário para quem vem da Iputinga, Recife \| Caroline Keffer | Veterinário para quem vem da Iputinga: 4,7 km até a Torre. | é perto; do Parque do Caiara; plano; estacionar | sem divisa (atravessa o Cordeiro); 4,7 km; Parque do Caiara 3,9 km | moro na Iputinga | pesquisa (OSM/OSRM 07/12) | **recriada 07/12, decisão do JM** | ✓·✓·⚠·✓·⚠ |
+| 4 | `/como-chegar/gracas/` | lugar | clínica veterinária Graças Recife (AC 07/12; em 29/10 sem sugestão) | veterinário Graças, clínica veterinária Graças (AC) | fornecedor | Clínica veterinária perto das Graças, Recife \| Caroline Keffer | Clínica veterinária perto das Graças, depois da Ponte da Torre. | é nas Graças; ponte a pé; carro | divisa pelo rio; Ponte da Torre a pé (1,5 km); Parque das Graças 1,1 km | moro nas Graças | pesquisa (OSM/OSRM 07/12) | **recriada 07/12, decisão do JM** | ✓·✓·⚠·✓·⚠ |
+| 4 | `/como-chegar/zumbi/` | lugar | veterinário Zumbi (AC 07/12; em 29/10 sem sugestão) | clínica veterinária Zumbi, veterinário Av. Caxangá (AC) | fornecedor | Veterinário perto do Zumbi, Recife \| Clínica Caroline Keffer | Veterinário perto do Zumbi: 2,2 km pela Caxangá, na Torre. | divisa; do centro do bairro; gato | Praça das Acácias / Estação Zumbi; a pé pela Praça da Torre (2,0 km) | moro no Zumbi / vacina | pesquisa (OSM/OSRM 07/12) | **recriada 07/12, decisão do JM** | ✓·✓·⚠·✓·⚠ |
+| 4 | `/como-chegar/jaqueira-e-parnamirim/` | lugar | clínica veterinária Parnamirim Recife (AC 07/12); Jaqueira sem sugestão de veterinário | veterinária Parnamirim, veterinário Parnamirim (Recife), pet shop Jaqueira (AC) | fornecedor | Clínica veterinária a 1 km do Parnamirim, Recife \| Caroline Keffer | Clínica veterinária para o Parnamirim e a Jaqueira, no Recife. | é Parnamirim (RN)?; ônibus; do ParCão a pé | 1,0 km a pé pela ponte da José Bonifácio; linha 2434; ParCão da Souto Filho 1,6 km | moro no Parnamirim/Jaqueira | pesquisa (OSM/OSRM 07/12, Folha PE, Panrotas) | **recriada 07/12, decisão do JM** | ✓·✓·⚠·✓·⚠ |
 | — | `/politica-de-privacidade/` | legal | — | — | — | Política de privacidade \| Clínica Pet Caroline Keffer | Política de privacidade | — | — | pedido sobre dados | briefing | existe | fora dos portões (legal) |
 | — | `/termos-de-uso/` | legal | — | — | — | Termos de uso \| Clínica Pet Caroline Keffer | Termos de uso | — | — | dúvida | briefing | existe | fora dos portões (legal) |
 
@@ -128,7 +134,7 @@ cardiologia e eletrocardiograma no portão 2). O portão 5 só fecha com a revis
 | banho e tosa Recife / Torre | `/banho-e-tosa/` | — |
 | Dra. Caroline Keffer | `/equipe/` | — |
 | endereço da clínica, como chegar | `/como-chegar/` | — |
-| veterinário [Madalena, Cordeiro, Iputinga, Graças, Zumbi, Jaqueira, Parnamirim] | `/como-chegar/<bairro>/` | decisão do JM; ver Páginas de lugar |
+| clínica veterinária Madalena Recife · veterinário Cordeiro Recife · veterinário Iputinga · clínica veterinária Graças Recife · veterinário Zumbi (+ Av. Caxangá) · clínica veterinária Parnamirim Recife | `/como-chegar/<bairro>/` (uma busca por página) | recriadas 07/12 (decisão do JM); tabela completa em `seo-local/bairros-2026-12-07.md`; "banho e tosa / pet shop <bairro>" não é alvo de nenhuma |
 
 Duas páginas nunca disputam a mesma intenção. Post novo acrescenta linha aqui.
 
@@ -141,7 +147,7 @@ Nada foi mudado no site. Esta é a leitura da régua, para decidir com o Search 
 | `/exames-de-imagem/eletrocardiograma-veterinario/` | 2 (intenção: 6/10 iguais à cardiologia) | `/especialidades/cardiologia/` (e um bloco no hub de imagem), com 301 — **só se o Search Console confirmar a disputa no dia 60** |
 | `/especialidades/nutricao-e-gastroenterologia/` | 1 ⚠ (sem sugestão no autocomplete) | `/especialidades/` — **só se aos 90 dias (04/01/2027) não tiver impressão** e o WhatsApp não trouxer a dúvida |
 | `/consulta-veterinaria/` | 2 ⚠ (4-5/10 iguais à home) | não fundir agora: é o serviço principal; diferenciar e medir |
-| 6 × `/como-chegar/<bairro>/` | 3 (1 prova local; texto 64-81% igual) e, em 3 delas, 1 (sem sugestão) | régua: seções de `/como-chegar/`. **Mantidas no ar por decisão do JM** |
+| 6 × `/como-chegar/<bairro>/` | 3 em 29/10 (1 prova local; texto 64-81% igual) | viraram seções em 29/10; **recriadas como página em 07/12 (decisão do JM)**, com texto < 35% igual (ver `seo-local/bairros-2026-12-07.md`) |
 
 ## Páginas de lugar
 
@@ -152,20 +158,21 @@ mapa.**
 
 | Lugar | Atendimento real confirmado | Provas locais (2+) | Demanda | Publicada |
 |---|---|---|---|---|
-| Madalena | não confirmado pela clínica por escrito | 1: trajeto medido (2,0 km); falta paciente ou depoimento de lá | AC ✓ ("veterinario madalena recife"); top 10 = VITA24h e Harmonia da Madalena | sim (06/10), decisão do JM |
-| Cordeiro | não confirmado | 1: trajeto (4,2 km) | AC ✓; top 10 = diretórios e Hospital Veterinário do Recife (público) | sim, decisão do JM |
-| Iputinga | não confirmado | 1: trajeto (5,0 km) | AC ✓; top 10 = CVI e HS da Iputinga | sim, decisão do JM |
-| Graças | não confirmado | 1: trajeto (1,6 km) | **AC sem sugestão**; top 10 = Meu Pet & Companhia, OhPet | sim, decisão do JM |
-| Zumbi | não confirmado | 1: trajeto (2,5 km) | **AC sem sugestão**; top 10 = Unidog | sim, decisão do JM |
-| Jaqueira e Parnamirim | não confirmado | 1: trajeto a pé (~1,1 km) | **AC sem sugestão** | sim, decisão do JM |
+| Madalena | não confirmado pela clínica por escrito | 3: divisa e Rua Real da Torre (OSM); trajeto de carro 1,9 km e a pé da Praça Eça de Queiroz 1,3 km; hospital 24h no bairro × urgência até 18h. Falta depoimento | AC ✓ "clinica veterinaria madalena recife" (07/12) | **recriada 07/12, decisão do JM** (não publicada) |
+| Cordeiro | não confirmado | 3: divisa; 4,2 km pela Av. do Forte; linha 2434 do TI Getúlio Vargas (Folha PE, 14/03/2025); Parque de Exposições 3,2 km | AC ✓ "veterinario cordeiro recife" | **recriada 07/12, decisão do JM** |
+| Iputinga | não confirmado | 2: sem divisa, atravessa o Cordeiro (4,7 km); Parque do Caiara 3,9 km | AC ✓ "veterinário iputinga" | **recriada 07/12, decisão do JM** |
+| Graças | não confirmado | 3: divisa pelo rio; Ponte da Torre a pé 1,5 km (passagem de pedestre no OSM); Parque das Graças 1,1 km | AC ✓ "clinica veterinaria gracas recife" (07/12; em 29/10 sem) | **recriada 07/12, decisão do JM** |
+| Zumbi | não confirmado | 3: divisa e Rua Conselheiro Teodoro; Praça das Acácias/Estação Zumbi 2,2 km de carro; a pé pela Praça da Torre 2,0 km | AC ✓ "veterinário zumbi" (07/12; em 29/10 sem) | **recriada 07/12, decisão do JM** |
+| Jaqueira e Parnamirim | não confirmado | 4: Parnamirim a 1,0 km a pé pela ponte da José Bonifácio; linha 2434 na Praça de Parnamirim; Jaqueira 1,8 km a pé; ParCão da Souto Filho 1,6 km (Panrotas 2018, OSM) | AC ✓ "clinica veterinaria parnamirim recife"; **Jaqueira sem sugestão** de veterinário | **recriada 07/12, decisão do JM** |
 
-Portão de publicação da régua, como está hoje: atendimento real ✗ (não registrado) · 2+ provas ✗ ·
-texto principal < ~50% igual ✗ (76-81% entre Madalena, Graças, Zumbi, Cordeiro e Iputinga; 64%
-Jaqueira × Madalena; medido em 29/10 no `<main>` até "Continue por aqui") · title e H1 únicos ✓ ·
-linkada pelo hub ✓ · dado estruturado a conferir (1.84). Em nenhum dos 6 bairros a Keffer aparece
-no top 10 de "veterinário [bairro] Recife" (DuckDuckGo, 29/10). **Revisão aos 90 dias:
-04/01/2027** (7.22): sem impressão, melhorar (paciente de lá, depoimento com bairro autorizado) ou
-fundir no `/como-chegar/`.
+Portão de publicação da régua em 07/12 (depois de recriadas): atendimento real ✗ (não registrado
+pela clínica) · 2+ provas ✓ (prova de mapa e de transporte com fonte; nenhum depoimento) · texto
+principal < ~50% igual ✓ (5-8% em trechos de 5 palavras, 22-33% no difflib, medido no `<main>` até
+"Continue por aqui"; em 29/10 era 64-81%) · title e H1 únicos ✓ · linkada pelo hub ✓ · dado
+estruturado ✓ (`Service` com `areaServed` do bairro e `provider` pelo `@id`). Página de lugar traz
+orgânico, não mapa: nada nelas promete posição. **Revisão aos 30, 60 e 90 dias da publicação**
+(Search Console filtrado por `/como-chegar/`): sem impressão aos 90 dias, melhorar (paciente de
+lá, depoimento com bairro autorizado) ou fundir no `/como-chegar/` de novo.
 
 ## Lacunas (busca sem página)
 

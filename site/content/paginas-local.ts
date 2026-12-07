@@ -1,60 +1,55 @@
 /**
- * COMO CHEGAR + PÁGINAS POR BAIRRO (01/10/2026).
+ * COMO CHEGAR + PÁGINAS POR BAIRRO.
  *
- * ⚠️ Decisão do JM, contra a régua da checklist-final (página de bairro com
- * unidade única é risco de "página-ponte"/doorway). Para não ser clone com o
- * nome trocado, cada página tem o que SÓ vale para aquele bairro: o trajeto
- * rua a rua, as distâncias, as referências do caminho e as perguntas com
- * esses números. Nunca dizemos que a clínica fica no bairro: ela fica na
- * Torre, e a página diz a que distância.
+ * Histórico:
+ * - 01/10/2026: seis páginas de bairro, decisão do JM contra a régua (página
+ *   de bairro com unidade única é risco de "página-ponte").
+ * - 29/10/2026: viraram seções do hub, com 301. O texto era 76-81% igual entre
+ *   elas e cada uma tinha uma prova local só (o trajeto).
+ * - 07/12/2026 (JM): voltam como página própria, REESCRITAS do zero. Cada uma
+ *   tem uma busca dona que nenhuma outra disputa (docs/seo-local/
+ *   bairros-2026-12-07.md, autocomplete do Google de 07/12), o que só vale
+ *   para aquele bairro, com fonte, e blocos diferentes entre si. Os blocos e
+ *   perguntas iguais nas seis (serviços, estacionamento, urgência) saíram.
  *
- * DADOS DE ROTA (medidos em 01/10/2026, OpenStreetMap):
- * - ponto de partida = centro do limite oficial do bairro no OSM;
- * - carro: OSRM (sem trânsito: o tempo aparece como faixa, nunca exato);
- * - a pé e de bicicleta: routing.openstreetmap.de;
- * - vizinhança com a Torre: limites de bairro no OSM (Overpass). Madalena,
- *   Cordeiro, Zumbi, Jaqueira e Graças fazem divisa; Parnamirim e Iputinga não.
- * - referências: pontos do OSM a até ~80 m do trajeto.
- * VALIDAR: estacionamento em frente à clínica (exclusivo para clientes?).
+ * Regras que não mudam: nunca dizer que a clínica fica no bairro (fica na
+ * Torre, e a página diz a que distância); nunca prometer posição no mapa;
+ * nada de população, renda ou "muitos tutores" sem fonte; sem preço.
+ *
+ * DADOS DE ROTA (medidos de novo em 07/12/2026, OpenStreetMap):
+ * - ponto de partida "centro do bairro" = centro do limite oficial do bairro
+ *   no OSM (Overpass, `out center`); quando a página cita um lugar (praça,
+ *   terminal, parque), a rota sai das coordenadas dele no OSM;
+ * - carro: OSRM (router.project-osrm.org; sem trânsito: o tempo aparece como
+ *   faixa, nunca exato);
+ * - a pé e de bicicleta: routing.openstreetmap.de. Da Jaqueira, o roteador a
+ *   pé usava a travessia de barco do Capibaribe (marcada no OSM em 2021); a
+ *   rota publicada passa pela ponte da Rua José Bonifácio;
+ * - vizinhança com a Torre: limites de bairro no OSM (relações que dividem
+ *   linha com a da Torre). Madalena, Cordeiro, Zumbi, Jaqueira e Graças fazem
+ *   divisa; Parnamirim e Iputinga não.
+ * - linha de ônibus 2434: itinerário divulgado pelo Grande Recife na estreia
+ *   (Folha de Pernambuco, 14/03/2025). A página manda conferir no app.
+ * - ParCão da Praça Souto Filho: inaugurado em 2017 (Panrotas, 08/01/2018) e
+ *   mapeado no OSM como `leisure=dog_park`.
+ * - hospital 24h na Madalena: ESTUDO-DE-DEMANDA §8 e autocomplete de 07/12.
  */
 
-import type { Bloco, Pagina, Pergunta } from "@/content/paginas";
+import type { Pagina, Pergunta } from "@/content/paginas";
 
-const PENDENTE = { por: null, data: "2026-10-06" } as const;
+const PENDENTE = { por: null, data: "2026-12-07" } as const;
 const paiComoChegar = [{ rotulo: "Como chegar", caminho: "/como-chegar" }] as const;
 
-/** O último trecho é o mesmo para todo mundo. */
-const CHEGADA = {
-  via: "Rua José Bonifácio",
-  nota: "O Carrefour fica nessa rua, a uns 200 m da clínica. Vire na Rua Araguatins.",
+/** Foto do topo das seis: a fachada (a única foto que é de "chegar"). */
+const FACHADA = {
+  src: "/images/clinica/fachada.webp",
+  alt: "Fachada da Clínica Veterinária Caroline Keffer, na Rua Araguatins, com o letreiro e o céu aberto",
+  posicao: "50% 50%",
+  posicaoCelular: "30% 50%",
 } as const;
 
-const perguntaUrgencia: Pergunta = {
-  pergunta: "Vocês atendem urgência?",
-  resposta:
-    "Sim, até as 18h de segunda a sexta e até as 16h no sábado: a equipe estabiliza o pet e, se ele precisar ficar internado à noite, encaminha para um hospital 24h. Avise pelo WhatsApp antes de sair.",
-};
-
-const perguntaEstacionamento: Pergunta = {
-  pergunta: "Tem onde estacionar?",
-  resposta:
-    "Sim, em frente à clínica. Se estiver cheio, o estacionamento do Carrefour da Rua José Bonifácio fica a uns 200 m.",
-};
-
-const servicosPerto = {
-  tipo: "cartoes" as const,
-  titulo: "O que o seu pet encontra aqui.",
-  colunas: 3 as const,
-  itens: [
-    { titulo: "Consulta", texto: "Clínica geral para cães e gatos.", icone: "stethoscope", href: "/consulta-veterinaria", rotuloLink: "Ver consulta" },
-    { titulo: "Vacinação", texto: "Polivalente, antirrábica e mais.", icone: "syringe", href: "/vacinacao-de-caes-e-gatos", rotuloLink: "Ver vacinas" },
-    { titulo: "Urgência até 18h", texto: "Estabiliza e, se preciso, encaminha.", icone: "warning", href: "/urgencia-veterinaria", rotuloLink: "Ver urgência" },
-    { titulo: "Exames", texto: "Imagem e laboratório, aqui na clínica.", icone: "scan", href: "/exames-de-imagem", rotuloLink: "Ver exames" },
-    { titulo: "Cirurgia e castração", texto: "Com recuperação durante o dia.", icone: "firstAid", href: "/cirurgia-veterinaria", rotuloLink: "Ver cirurgia" },
-    { titulo: "Banho e tosa", texto: "Dentro da clínica, para cães e gatos.", icone: "bath", href: "/banho-e-tosa", rotuloLink: "Ver banho e tosa" },
-  ],
-};
-
+/* ------------------------------------------------------------------ */
+/* MADALENA · busca dona: "clínica veterinária Madalena Recife"        */
 /* ------------------------------------------------------------------ */
 
 export const madalena: Pagina = {
@@ -62,343 +57,84 @@ export const madalena: Pagina = {
   rotulo: "Madalena",
   pais: paiComoChegar,
   seo: {
-    titulo: "Veterinário perto da Madalena, Recife | Caroline Keffer",
+    titulo: "Clínica veterinária vizinha da Madalena, Recife | Caroline Keffer",
     descricao:
-      "Clínica veterinária a 2 km da Madalena, na Torre: consulta, vacina, exames, cirurgia e urgência até 18h para cães e gatos. Veja o caminho e agende pelo WhatsApp.",
+      "A Torre faz divisa com a Madalena: a clínica fica a 1,9 km de carro pela Rua Real da Torre e a 1,3 km a pé da Praça Eça de Queiroz. Cães e gatos.",
   },
   topo: {
     sobretitulo: "Como chegar · Madalena",
-    h1: "Clínica veterinária perto da Madalena, na Torre.",
+    h1: "Clínica veterinária vizinha da Madalena, no Recife.",
     lead:
-      "A Clínica Pet Caroline Keffer fica na Torre, vizinha da Madalena: são cerca de 2 km de carro pela Rua Real da Torre, ou uns 20 minutos a pé. Consulta, vacina, exames, cirurgia, urgência até as 18h e banho e tosa para cães e gatos.",
-    foto: {
-      src: "/images/clinica/fachada.webp",
-      alt: "Fachada da Clínica Veterinária Caroline Keffer, na Rua Araguatins, com o letreiro e o céu aberto",
-      posicao: "50% 50%",
-      posicaoCelular: "30% 50%",
-    },
-    mensagemWhatsapp: "Olá! Moro na Madalena, vim pelo site e queria marcar um horário para o meu pet.",
+      "Quem mora na Madalena tem clínica veterinária vizinha, no Recife: a Clínica Pet Caroline Keffer, na Torre, a 1,9 km de carro do centro do bairro pela Rua Real da Torre. Da Praça Eça de Queiroz, dá para vir a pé em uns 17 minutos.",
+    foto: FACHADA,
+    mensagemWhatsapp: "Olá! Moro na Madalena, vi a página do bairro no site e queria marcar um horário para o meu pet.",
   },
+  servico: { nome: "Clínica veterinária para cães e gatos", tipo: "Clínica veterinária", area: "Madalena" },
   blocos: [
     {
       tipo: "rota",
-      titulo: "Da Madalena até a clínica.",
-      intro: "A Madalena faz divisa com a Torre. O caminho mais curto de carro sai pela Rua Real da Torre.",
+      titulo: "Da Madalena de carro, pela Rua Real da Torre.",
+      intro: "A Rua Real da Torre passa pela Madalena e pela Torre. De carro, saindo do meio do bairro, o caminho segue por ela até a Visconde de Albuquerque.",
       origem: "Madalena, Recife - PE",
       medidas: [
-        { rotulo: "Distância", valor: "2,0 km" },
+        { rotulo: "Distância", valor: "1,9 km" },
         { rotulo: "De carro", valor: "5 a 10 min" },
-        { rotulo: "A pé", valor: "cerca de 20 min" },
+        { rotulo: "De bicicleta", valor: "cerca de 8 min" },
       ],
       trajeto: [
-        { via: "Rua Real da Torre", nota: "Saindo do centro da Madalena, perto da Praça Eça de Queiroz." },
-        { via: "Rua Lopes de Carvalho" },
-        { via: "Av. Visconde de Albuquerque", nota: "Passa pelo Hospital De Ávila." },
-        CHEGADA,
+        { via: "Rua Bartolomeu de Gusmão", nota: "Ponto de saída: o centro do bairro no mapa oficial." },
+        { via: "Rua Real da Torre e Rua Lopes de Carvalho" },
+        { via: "Av. Visconde de Albuquerque", nota: "O trecho mais longo, uns 600 m." },
+        { via: "Rua José Bonifácio", nota: "Siga até a esquina da Rua Araguatins." },
       ],
     },
-    servicosPerto,
+    {
+      tipo: "texto",
+      titulo: "A pé, saindo da Praça Eça de Queiroz.",
+      paragrafos: [
+        "Da Praça Eça de Queiroz até a porta da clínica são 1,3 km: Rua Desembargador Luiz Salazar, Rua Pessoa de Melo e Rua José Bonifácio. Andando, leva uns 17 minutos.",
+        "Do meio da Madalena, a pé, o caminho tem 2,1 km e uns 27 minutos, e passa pela Rua Pio IX antes de voltar à Real da Torre. Para filhote, gato ou cachorro idoso, a gente sugere vir de carro.",
+        "Quem prefere a beira do rio tem a Ciclovia Entre Pontes, que corre ao lado do Capibaribe e passa pela Madalena e pela Torre.",
+      ],
+    },
+    {
+      tipo: "chamada",
+      titulo: "Urgência saindo da Madalena? Avise antes.",
+      texto:
+        "A clínica atende urgência até as 18h de segunda a sexta e até as 16h no sábado. Avise pelo WhatsApp que está saindo da Madalena e a equipe prepara a sala antes de você chegar. Com a clínica fechada, procure um plantão veterinário 24h.",
+      icone: "warning",
+      rotuloBotao: "Avisar que estou indo",
+      mensagem: "Olá! Estou saindo da Madalena com meu pet em urgência. Posso ir agora?",
+    },
   ],
   faq: {
-    titulo: "Dúvidas de quem vem da Madalena.",
+    titulo: "Perguntas de quem mora na Madalena.",
+    resposta:
+      "A clínica não fica na Madalena: fica na Torre, bairro vizinho, a 1,9 km de carro do centro da Madalena e a 1,3 km a pé da Praça Eça de Queiroz.",
     itens: [
       {
-        pergunta: "Tem clínica veterinária perto da Madalena?",
+        pergunta: "A Madalena faz divisa com a Torre?",
         resposta:
-          "A Clínica Caroline Keffer fica na Torre, bairro vizinho: são cerca de 2 km de carro, ou uns 20 minutos a pé.",
+          "Faz. No limite oficial dos bairros (OpenStreetMap), Madalena e Torre são vizinhas, e a Rua Real da Torre passa pelas duas.",
       },
       {
-        pergunta: "Qual o caminho da Madalena até a clínica?",
+        pergunta: "Vocês são hospital 24h, como os da Madalena?",
         resposta:
-          "Pela Rua Real da Torre, Rua Lopes de Carvalho e Av. Visconde de Albuquerque, até a Rua José Bonifácio. A clínica fica na Rua Araguatins, logo ali.",
+          "Não. A gente é clínica: abre de segunda a sexta das 9h às 19h e no sábado das 8h às 16h. Se o pet precisar passar a noite internado, a equipe encaminha para um hospital 24h.",
       },
-      perguntaEstacionamento,
-      perguntaUrgencia,
+      {
+        pergunta: "Tem banho e tosa para quem vem da Madalena?",
+        resposta:
+          "Tem, dentro da clínica e com hora marcada pelo WhatsApp. Se aparecer algo na pele ou no ouvido durante o banho, a veterinária olha no mesmo dia.",
+      },
     ],
   },
-  relacionados: ["como-chegar", "gracas", "consulta"],
+  relacionados: ["zumbi", "gracas", "urgencia"],
   revisao: PENDENTE,
 };
 
 /* ------------------------------------------------------------------ */
-
-export const cordeiro: Pagina = {
-  caminho: "/como-chegar/cordeiro",
-  rotulo: "Cordeiro",
-  pais: paiComoChegar,
-  seo: {
-    titulo: "Veterinário perto do Cordeiro, Recife | Caroline Keffer",
-    descricao:
-      "Clínica veterinária a 4 km do Cordeiro, na Torre: consulta, vacina, exames, cirurgia e urgência até 18h para cães e gatos. Veja o caminho e agende pelo WhatsApp.",
-  },
-  topo: {
-    sobretitulo: "Como chegar · Cordeiro",
-    h1: "Clínica veterinária perto do Cordeiro, na Torre.",
-    lead:
-      "A Clínica Pet Caroline Keffer fica na Torre, que faz divisa com o Cordeiro: são cerca de 4 km de carro, saindo pela Av. do Forte. Consulta, vacina, exames, cirurgia, urgência até as 18h e banho e tosa para cães e gatos.",
-    foto: {
-      src: "/images/clinica/fachada.webp",
-      alt: "Fachada da Clínica Veterinária Caroline Keffer, na Rua Araguatins, com o letreiro e o céu aberto",
-      posicao: "50% 50%",
-      posicaoCelular: "30% 50%",
-    },
-    mensagemWhatsapp: "Olá! Moro no Cordeiro, vim pelo site e queria marcar um horário para o meu pet.",
-  },
-  blocos: [
-    {
-      tipo: "rota",
-      titulo: "Do Cordeiro até a clínica.",
-      intro: "O Cordeiro faz divisa com a Torre. De carro, o caminho cruza o bairro pela Av. do Forte e segue pelas ruas internas até a José Bonifácio.",
-      origem: "Cordeiro, Recife - PE",
-      medidas: [
-        { rotulo: "Distância", valor: "4,2 km" },
-        { rotulo: "De carro", valor: "10 a 20 min" },
-        { rotulo: "De bicicleta", valor: "cerca de 16 min" },
-      ],
-      trajeto: [
-        { via: "Av. do Forte", nota: "Saindo da Rua Eurico de Souza Leão." },
-        { via: "Rua Gomes Taborda e Rua Gregório Júnior" },
-        { via: "Rua Souza Bandeira e Rua Tomaz Gonzaga", nota: "Perto da Praça Professor Barreto Campelo." },
-        { via: "Rua Conselheiro Teodoro, Rua Dom Manoel da Costa e Rua Padre Anchieta" },
-        CHEGADA,
-      ],
-    },
-    servicosPerto,
-  ],
-  faq: {
-    titulo: "Dúvidas de quem vem do Cordeiro.",
-    itens: [
-      {
-        pergunta: "Tem clínica veterinária perto do Cordeiro?",
-        resposta:
-          "A Clínica Caroline Keffer fica na Torre, que faz divisa com o Cordeiro: são cerca de 4 km de carro, de 10 a 20 minutos conforme o trânsito.",
-      },
-      {
-        pergunta: "Qual o caminho do Cordeiro até a clínica?",
-        resposta:
-          "Pela Av. do Forte, seguindo pelas ruas Souza Bandeira, Tomaz Gonzaga e Padre Anchieta até a Rua José Bonifácio. A clínica fica na Rua Araguatins.",
-      },
-      perguntaEstacionamento,
-      perguntaUrgencia,
-    ],
-  },
-  relacionados: ["como-chegar", "zumbi", "consulta"],
-  revisao: PENDENTE,
-};
-
-/* ------------------------------------------------------------------ */
-
-export const zumbi: Pagina = {
-  caminho: "/como-chegar/zumbi",
-  rotulo: "Zumbi",
-  pais: paiComoChegar,
-  seo: {
-    titulo: "Veterinário perto do Zumbi, Recife | Caroline Keffer",
-    descricao:
-      "Clínica veterinária a 2,5 km do Zumbi, na Torre: consulta, vacina, exames, cirurgia e urgência até 18h para cães e gatos. Veja o caminho e agende pelo WhatsApp.",
-  },
-  topo: {
-    sobretitulo: "Como chegar · Zumbi",
-    h1: "Clínica veterinária perto do Zumbi, na Torre.",
-    lead:
-      "A Clínica Pet Caroline Keffer fica na Torre, vizinha do Zumbi: são cerca de 2,5 km de carro saindo da Av. Caxangá, ou uns 30 minutos a pé. Consulta, vacina, exames, cirurgia, urgência até as 18h e banho e tosa para cães e gatos.",
-    foto: {
-      src: "/images/clinica/fachada.webp",
-      alt: "Fachada da Clínica Veterinária Caroline Keffer, na Rua Araguatins, com o letreiro e o céu aberto",
-      posicao: "50% 50%",
-      posicaoCelular: "30% 50%",
-    },
-    mensagemWhatsapp: "Olá! Moro no Zumbi, vim pelo site e queria marcar um horário para o meu pet.",
-  },
-  blocos: [
-    {
-      tipo: "rota",
-      titulo: "Do Zumbi até a clínica.",
-      intro: "O Zumbi faz divisa com a Torre. Saindo da Caxangá, são poucas quadras até a José Bonifácio.",
-      origem: "Zumbi, Recife - PE",
-      medidas: [
-        { rotulo: "Distância", valor: "2,5 km" },
-        { rotulo: "De carro", valor: "5 a 15 min" },
-        { rotulo: "A pé", valor: "cerca de 30 min" },
-      ],
-      trajeto: [
-        { via: "Av. Caxangá", nota: "Saindo perto do terminal do Zumbi e da Faculdade Santa Helena." },
-        { via: "Rua Souza Bandeira e Rua Tomaz Gonzaga", nota: "Perto da Praça Professor Barreto Campelo." },
-        { via: "Rua Conselheiro Teodoro, Rua Dom Manoel da Costa e Rua Padre Anchieta" },
-        CHEGADA,
-      ],
-    },
-    servicosPerto,
-  ],
-  faq: {
-    titulo: "Dúvidas de quem vem do Zumbi.",
-    itens: [
-      {
-        pergunta: "Tem clínica veterinária perto do Zumbi?",
-        resposta:
-          "A Clínica Caroline Keffer fica na Torre, bairro vizinho: são cerca de 2,5 km de carro, ou uns 30 minutos a pé.",
-      },
-      {
-        pergunta: "Qual o caminho do Zumbi até a clínica?",
-        resposta:
-          "Da Av. Caxangá, entre na Rua Souza Bandeira e siga pela Tomaz Gonzaga e pela Padre Anchieta até a Rua José Bonifácio. A clínica fica na Rua Araguatins.",
-      },
-      perguntaEstacionamento,
-      perguntaUrgencia,
-    ],
-  },
-  relacionados: ["como-chegar", "cordeiro", "vacinacao"],
-  revisao: PENDENTE,
-};
-
-/* ------------------------------------------------------------------ */
-
-export const iputinga: Pagina = {
-  caminho: "/como-chegar/iputinga",
-  rotulo: "Iputinga",
-  pais: paiComoChegar,
-  seo: {
-    titulo: "Veterinário perto da Iputinga, Recife | Caroline Keffer",
-    descricao:
-      "Clínica veterinária a 5 km da Iputinga, na Torre: consulta, vacina, exames, cirurgia e urgência até 18h para cães e gatos. Veja o caminho e agende pelo WhatsApp.",
-  },
-  topo: {
-    sobretitulo: "Como chegar · Iputinga",
-    h1: "Clínica veterinária para quem vem da Iputinga.",
-    lead:
-      "A Clínica Pet Caroline Keffer fica na Torre, a cerca de 5 km da Iputinga, passando pelo Cordeiro pela Av. Maurício de Nassau. Consulta, vacina, exames, cirurgia, urgência até as 18h e banho e tosa para cães e gatos.",
-    foto: {
-      src: "/images/clinica/fachada.webp",
-      alt: "Fachada da Clínica Veterinária Caroline Keffer, na Rua Araguatins, com o letreiro e o céu aberto",
-      posicao: "50% 50%",
-      posicaoCelular: "30% 50%",
-    },
-    mensagemWhatsapp: "Olá! Moro na Iputinga, vim pelo site e queria marcar um horário para o meu pet.",
-  },
-  blocos: [
-    {
-      tipo: "rota",
-      titulo: "Da Iputinga até a clínica.",
-      intro: "A Iputinga não faz divisa com a Torre: o caminho passa pelo Cordeiro. Vale avisar pelo WhatsApp quando sair.",
-      origem: "Iputinga, Recife - PE",
-      medidas: [
-        { rotulo: "Distância", valor: "5,0 km" },
-        { rotulo: "De carro", valor: "15 a 25 min" },
-        { rotulo: "De bicicleta", valor: "cerca de 20 min" },
-      ],
-      trajeto: [
-        { via: "Rua São Mateus", nota: "Saindo da Rua Doutor Virgínio Marquês." },
-        { via: "Av. Maurício de Nassau", nota: "Passa perto do Parque do Caiara." },
-        { via: "Rua Odete Monteiro, Rua Doutor João Lacerda e Rua Dez de Novembro", nota: "Perto do Parque de Exposições do Cordeiro." },
-        { via: "Rua Tomaz Gonzaga, Rua Conselheiro Teodoro e Rua Padre Anchieta" },
-        CHEGADA,
-      ],
-    },
-    servicosPerto,
-  ],
-  faq: {
-    titulo: "Dúvidas de quem vem da Iputinga.",
-    itens: [
-      {
-        pergunta: "A clínica fica longe da Iputinga?",
-        resposta:
-          "São cerca de 5 km de carro, de 15 a 25 minutos conforme o trânsito, passando pelo Cordeiro até a Torre.",
-      },
-      {
-        pergunta: "Qual o caminho da Iputinga até a clínica?",
-        resposta:
-          "Pela Av. Maurício de Nassau, cruzando o Cordeiro pelas ruas Dez de Novembro, Tomaz Gonzaga e Padre Anchieta, até a Rua José Bonifácio. A clínica fica na Rua Araguatins.",
-      },
-      perguntaEstacionamento,
-      perguntaUrgencia,
-    ],
-  },
-  relacionados: ["como-chegar", "cordeiro", "planos"],
-  revisao: PENDENTE,
-};
-
-/* ------------------------------------------------------------------ */
-
-export const jaqueiraParnamirim: Pagina = {
-  caminho: "/como-chegar/jaqueira-e-parnamirim",
-  rotulo: "Jaqueira e Parnamirim",
-  pais: paiComoChegar,
-  seo: {
-    titulo: "Veterinário perto da Jaqueira e Parnamirim | Caroline Keffer",
-    descricao:
-      "Clínica veterinária do outro lado do Capibaribe, na Torre: a cerca de 1 km a pé da Jaqueira e do Parnamirim. Consulta, vacina, exames e urgência até 18h.",
-  },
-  topo: {
-    sobretitulo: "Como chegar · Jaqueira e Parnamirim",
-    h1: "Clínica veterinária perto da Jaqueira e do Parnamirim.",
-    lead:
-      "A Clínica Pet Caroline Keffer fica na Torre, do outro lado do Capibaribe: da Jaqueira e do Parnamirim são cerca de 1 km a pé, cruzando o rio pela Rua José Bonifácio. Consulta, vacina, exames, cirurgia, urgência até as 18h e banho e tosa para cães e gatos.",
-    foto: {
-      src: "/images/clinica/fachada.webp",
-      alt: "Fachada da Clínica Veterinária Caroline Keffer, na Rua Araguatins, com o letreiro e o céu aberto",
-      posicao: "50% 50%",
-      posicaoCelular: "30% 50%",
-    },
-    mensagemWhatsapp: "Olá! Moro na Jaqueira/Parnamirim, vim pelo site e queria marcar um horário para o meu pet.",
-  },
-  blocos: [
-    {
-      tipo: "rota",
-      titulo: "Da Jaqueira até a clínica.",
-      intro: "A Jaqueira faz divisa com a Torre, separada pelo Capibaribe. A pé, é o caminho mais curto de todos.",
-      origem: "Jaqueira, Recife - PE",
-      medidas: [
-        { rotulo: "Distância a pé", valor: "1,1 km" },
-        { rotulo: "A pé", valor: "cerca de 20 min" },
-        { rotulo: "De carro", valor: "2,7 km" },
-      ],
-      trajeto: [
-        { via: "Av. Conselheiro Rosa e Silva", nota: "Saindo da Rua Neto de Mendonça, perto do Parque da Jaqueira." },
-        { via: "Rua Padre Roma e Rua João Tude de Melo", nota: "Passa pelo Hospital Correia Picanço." },
-        { via: "Rua José Bonifácio, sobre o Capibaribe", nota: "A travessia do rio. Do outro lado já é a Torre." },
-        CHEGADA,
-      ],
-    },
-    {
-      tipo: "rota",
-      titulo: "Do Parnamirim até a clínica.",
-      intro: "O Parnamirim não faz divisa com a Torre, mas fica a uma travessia do Capibaribe.",
-      origem: "Parnamirim, Recife - PE",
-      medidas: [
-        { rotulo: "Distância a pé", valor: "1,1 km" },
-        { rotulo: "A pé", valor: "cerca de 15 min" },
-        { rotulo: "De carro", valor: "1,8 km" },
-      ],
-      trajeto: [
-        { via: "Av. Parnamirim", nota: "Saindo da Av. Dezessete de Agosto, perto da Praça do Parnamirim." },
-        { via: "Rua João Tude de Melo", nota: "Passa pelo Shopping Parnamirim." },
-        { via: "Rua José Bonifácio, sobre o Capibaribe", nota: "A travessia do rio. Do outro lado já é a Torre." },
-        CHEGADA,
-      ],
-    },
-    servicosPerto,
-  ],
-  faq: {
-    titulo: "Dúvidas de quem vem da Jaqueira e do Parnamirim.",
-    itens: [
-      {
-        pergunta: "Tem clínica veterinária perto da Jaqueira?",
-        resposta:
-          "A Clínica Caroline Keffer fica na Torre, do outro lado do Capibaribe: cerca de 1 km a pé da Jaqueira, uns 20 minutos, atravessando o rio pela Rua José Bonifácio.",
-      },
-      {
-        pergunta: "E do Parnamirim, quanto tempo leva?",
-        resposta:
-          "Uns 15 minutos a pé, cerca de 1 km, pela Rua João Tude de Melo e pela travessia do Capibaribe na José Bonifácio. De carro, são uns 2 km.",
-      },
-      perguntaEstacionamento,
-      perguntaUrgencia,
-    ],
-  },
-  relacionados: ["como-chegar", "gracas", "banho-e-tosa"],
-  revisao: PENDENTE,
-};
-
+/* GRAÇAS · busca dona: "clínica veterinária Graças Recife"            */
 /* ------------------------------------------------------------------ */
 
 export const gracas: Pagina = {
@@ -406,80 +142,482 @@ export const gracas: Pagina = {
   rotulo: "Graças",
   pais: paiComoChegar,
   seo: {
-    titulo: "Veterinário perto das Graças, Recife | Caroline Keffer",
+    titulo: "Clínica veterinária perto das Graças, Recife | Caroline Keffer",
     descricao:
-      "Clínica veterinária a 1,6 km das Graças, na Torre, pela Ponte da Torre: consulta, vacina, exames, cirurgia e urgência até 18h para cães e gatos.",
+      "Das Graças, é só atravessar a Ponte da Torre: 1,5 km a pé até a clínica, na Rua Araguatins. Consulta para cães e gatos com hora marcada pelo WhatsApp.",
   },
   topo: {
     sobretitulo: "Como chegar · Graças",
-    h1: "Clínica veterinária perto das Graças, na Torre.",
+    h1: "Clínica veterinária perto das Graças, depois da Ponte da Torre.",
     lead:
-      "A Clínica Pet Caroline Keffer fica na Torre, logo depois da Ponte da Torre: das Graças são cerca de 1,6 km de carro, ou uns 15 a 20 minutos a pé. Consulta, vacina, exames, cirurgia, urgência até as 18h e banho e tosa para cães e gatos.",
-    foto: {
-      src: "/images/clinica/fachada.webp",
-      alt: "Fachada da Clínica Veterinária Caroline Keffer, na Rua Araguatins, com o letreiro e o céu aberto",
-      posicao: "50% 50%",
-      posicaoCelular: "30% 50%",
-    },
-    mensagemWhatsapp: "Olá! Moro nas Graças, vim pelo site e queria marcar um horário para o meu pet.",
+      "Clínica veterinária perto das Graças, no Recife: a gente fica do outro lado da Ponte da Torre, na Rua Araguatins, a 1,5 km a pé do centro do bairro. De carro, o caminho tem 1,9 km.",
+    foto: FACHADA,
+    mensagemWhatsapp: "Olá! Moro nas Graças, vi a página do bairro no site e queria marcar uma consulta para o meu pet.",
   },
+  servico: { nome: "Clínica veterinária para cães e gatos", tipo: "Clínica veterinária", area: "Graças" },
   blocos: [
     {
       tipo: "rota",
-      titulo: "Das Graças até a clínica.",
-      intro: "As Graças fazem divisa com a Torre pelo Capibaribe. O caminho atravessa o rio pela Ponte da Torre.",
+      titulo: "Das Graças a pé, atravessando o Capibaribe.",
+      intro: "As Graças fazem divisa com a Torre pelo rio. A Ponte da Torre tem passagem para pedestre e faixa para bicicleta.",
       origem: "Graças, Recife - PE",
       medidas: [
-        { rotulo: "Distância", valor: "1,6 km" },
-        { rotulo: "De carro", valor: "5 a 10 min" },
-        { rotulo: "A pé", valor: "15 a 20 min" },
+        { rotulo: "A pé", valor: "1,5 km" },
+        { rotulo: "Andando", valor: "cerca de 20 min" },
+        { rotulo: "De bicicleta", valor: "cerca de 7 min" },
       ],
       trajeto: [
-        { via: "Rua Antônio Novais e Rua Alberto Paiva", nota: "Saindo da Rua Amélia, perto do Museu do Estado." },
-        { via: "Ponte da Torre", nota: "A travessia do Capibaribe, ao lado da Praça Beira Rio." },
-        { via: "Rua Conde de Irajá" },
-        CHEGADA,
+        { via: "Rua Amélia", nota: "Saindo do centro das Graças." },
+        { via: "Ponte da Torre", nota: "No mapa, Ponte Engenheiro Cândido Pinto de Melo. Do outro lado já é a Torre." },
+        { via: "Av. Beira Rio e Rua Benjamin Constant" },
+        { via: "Rua 24 de Fevereiro e Rua dos Operários" },
+        { via: "Rua José Bonifácio", nota: "Uns 300 m até a Rua Araguatins." },
       ],
     },
-    servicosPerto,
+    {
+      tipo: "cartoes",
+      titulo: "Outros jeitos de vir das Graças.",
+      colunas: 3,
+      itens: [
+        {
+          titulo: "De carro",
+          texto: "1,9 km pela Rua Alberto Paiva, Ponte da Torre e Rua Conde de Irajá. Vaga em frente à clínica.",
+          icone: "car",
+        },
+        {
+          titulo: "Do Parque das Graças",
+          texto: "Do trecho do parque ao lado da Ponte da Torre, são 1,1 km andando, uns 15 minutos.",
+          icone: "tree",
+        },
+        {
+          titulo: "Primeira consulta",
+          texto: "Com a Dra. Caroline Keffer ou a Dra. Isa Lopes. Traga a carteira de vacina e os exames que tiver.",
+          icone: "stethoscope",
+          href: "/consulta-veterinaria",
+          rotuloLink: "Ver a consulta",
+        },
+      ],
+    },
   ],
   faq: {
     titulo: "Dúvidas de quem vem das Graças.",
+    resposta:
+      "Das Graças, a clínica fica do outro lado do Capibaribe, na Torre: 1,5 km a pé pela Ponte da Torre, uns 20 minutos, ou 1,9 km de carro.",
     itens: [
       {
-        pergunta: "Tem clínica veterinária perto das Graças?",
+        pergunta: "A clínica fica nas Graças?",
         resposta:
-          "A Clínica Caroline Keffer fica na Torre, logo depois da Ponte da Torre: cerca de 1,6 km de carro, ou uns 15 a 20 minutos a pé.",
+          "Não. Fica na Rua Araguatins, 63, na Torre. Os dois bairros fazem divisa pelo rio, e a Ponte da Torre liga um ao outro.",
       },
       {
-        pergunta: "Qual o caminho das Graças até a clínica?",
+        pergunta: "Dá para atravessar a ponte a pé com o cachorro?",
         resposta:
-          "Pela Rua Alberto Paiva até a Ponte da Torre, atravessando o Capibaribe, e depois pela Rua Conde de Irajá até a Rua José Bonifácio. A clínica fica na Rua Araguatins.",
+          "Dá, a Ponte da Torre tem passagem para pedestre. Com o cachorro na guia, do centro das Graças são uns 20 minutos de caminhada.",
       },
-      perguntaEstacionamento,
-      perguntaUrgencia,
+      {
+        pergunta: "Qual o caminho de carro?",
+        resposta:
+          "Rua Alberto Paiva até a Ponte da Torre, depois Rua Conde de Irajá e Rua José Bonifácio. São 1,9 km, de 5 a 10 minutos conforme o trânsito.",
+      },
     ],
   },
-  relacionados: ["como-chegar", "madalena", "consulta"],
+  relacionados: ["jaqueira-e-parnamirim", "madalena", "consulta"],
   revisao: PENDENTE,
 };
 
 /* ------------------------------------------------------------------ */
+/* JAQUEIRA E PARNAMIRIM · busca dona: "clínica veterinária Parnamirim  */
+/* Recife" (a Jaqueira não tem sugestão de veterinário no autocomplete) */
+/* ------------------------------------------------------------------ */
+
+export const jaqueiraParnamirim: Pagina = {
+  caminho: "/como-chegar/jaqueira-e-parnamirim",
+  rotulo: "Jaqueira e Parnamirim",
+  pais: paiComoChegar,
+  seo: {
+    titulo: "Clínica veterinária a 1 km do Parnamirim, Recife | Caroline Keffer",
+    descricao:
+      "Do Parnamirim, 14 minutos a pé pela ponte da Rua José Bonifácio. Da Jaqueira e do ParCão da Souto Filho, uns 22 a 25 minutos. Banho e tosa na clínica.",
+  },
+  topo: {
+    sobretitulo: "Como chegar · Jaqueira e Parnamirim",
+    h1: "Clínica veterinária para o Parnamirim e a Jaqueira, no Recife.",
+    lead:
+      "Clínica veterinária a 1 km do Parnamirim, no Recife: a Clínica Pet Caroline Keffer fica na Torre, do outro lado do Capibaribe, a uns 14 minutos a pé da Av. Dezessete de Agosto. Da Jaqueira, o caminho a pé passa pelo Parnamirim e cruza o rio na mesma ponte.",
+    foto: FACHADA,
+    mensagemWhatsapp: "Olá! Moro no Parnamirim/Jaqueira, vi a página do bairro no site e queria marcar um horário para o meu pet.",
+  },
+  servico: { nome: "Clínica veterinária para cães e gatos", tipo: "Clínica veterinária", area: "Parnamirim e Jaqueira" },
+  blocos: [
+    {
+      tipo: "rota",
+      titulo: "Do Parnamirim, pela ponte da José Bonifácio.",
+      intro: "O Parnamirim não faz divisa com a Torre: o Capibaribe fica entre os dois. A ponte da Rua José Bonifácio, que o Grande Recife chama de Viaduto Cordeiro de Farias, faz a travessia.",
+      origem: "Parnamirim, Recife - PE",
+      medidas: [
+        { rotulo: "A pé", valor: "1,0 km" },
+        { rotulo: "Andando", valor: "cerca de 14 min" },
+        { rotulo: "De carro", valor: "1,9 km" },
+      ],
+      trajeto: [
+        { via: "Av. Dezessete de Agosto", nota: "Saindo do centro do Parnamirim, perto da Praça do Parnamirim." },
+        { via: "Rua Virgínia Loreto e Rua Doutor José de Góes" },
+        { via: "Rua José Bonifácio", nota: "Cruza o rio. Do outro lado já é a Torre." },
+        { via: "Rua Marcos André", nota: "A última esquina antes da clínica." },
+      ],
+    },
+    {
+      tipo: "texto",
+      titulo: "Da Jaqueira e do ParCão da Souto Filho.",
+      paragrafos: [
+        "A Jaqueira faz divisa com a Torre, mas o rio está no meio e a travessia a pé é pela ponte da José Bonifácio. Do centro da Jaqueira são 1,8 km, uns 25 minutos: Rua do Futuro, Praça Professor Fleming, Av. Parnamirim e Rua João Tude de Melo.",
+        "Do ParCão da Praça Souto Filho, o espaço para cães em frente ao Parque da Jaqueira, são 1,6 km a pé, uns 22 minutos. De carro, da Jaqueira, o caminho tem 2,2 km e cruza o rio pela Ponte da Torre.",
+      ],
+    },
+    {
+      tipo: "cartoes",
+      titulo: "Ônibus e banho, para quem vem do Parnamirim.",
+      colunas: 2,
+      itens: [
+        {
+          titulo: "Linha 2434",
+          texto: "A TI Getúlio Vargas/Tamarineira passa pela Praça de Parnamirim, pela Av. Parnamirim e pela Rua José Bonifácio. Confira o horário no app do Grande Recife.",
+          icone: "bus",
+        },
+        {
+          titulo: "Banho e tosa",
+          texto: "Dentro da clínica, com hora marcada. Se o Lucas notar algo na pele ou no ouvido, a veterinária vê no mesmo dia.",
+          icone: "bath",
+          href: "/banho-e-tosa",
+          rotuloLink: "Ver banho e tosa",
+        },
+      ],
+    },
+  ],
+  faq: {
+    titulo: "Dúvidas de quem mora no Parnamirim ou na Jaqueira.",
+    resposta:
+      "Do Parnamirim, a clínica fica a 1 km a pé, cruzando o Capibaribe pela Rua José Bonifácio. Da Jaqueira, são 1,8 km a pé ou 2,2 km de carro.",
+    itens: [
+      {
+        pergunta: "Vocês ficam em Parnamirim, no Rio Grande do Norte?",
+        resposta:
+          "Não. A gente fica no Recife, na Torre, perto do bairro do Parnamirim. Parnamirim (RN) é outra cidade, perto de Natal.",
+      },
+      {
+        pergunta: "Tem ônibus do Parnamirim até a clínica?",
+        resposta:
+          "A linha 2434 passa pela Praça de Parnamirim e pela Rua José Bonifácio, a uma esquina da clínica, pelo itinerário que o Grande Recife divulgou em março de 2025. Confira antes de sair.",
+      },
+      {
+        pergunta: "Do ParCão dá para vir andando?",
+        resposta:
+          "Dá. Da Praça Souto Filho são uns 22 minutos, pela Av. Parnamirim e pela ponte da José Bonifácio. Marque o horário antes pelo WhatsApp.",
+      },
+    ],
+  },
+  relacionados: ["gracas", "cordeiro", "banho-e-tosa"],
+  revisao: PENDENTE,
+};
+
+/* ------------------------------------------------------------------ */
+/* ZUMBI · busca dona: "veterinário Zumbi"                             */
+/* ------------------------------------------------------------------ */
+
+export const zumbi: Pagina = {
+  caminho: "/como-chegar/zumbi",
+  rotulo: "Zumbi",
+  pais: paiComoChegar,
+  seo: {
+    titulo: "Veterinário perto do Zumbi, Recife | Clínica Caroline Keffer",
+    descricao:
+      "Da Praça das Acácias, ao lado da Estação Zumbi, são 2,2 km de carro pela Caxangá até a clínica, na Torre, ou 26 minutos a pé pela Praça da Torre.",
+  },
+  topo: {
+    sobretitulo: "Como chegar · Zumbi",
+    h1: "Veterinário perto do Zumbi: 2,2 km pela Caxangá, na Torre.",
+    lead:
+      "Veterinário perto do Zumbi, no Recife: a Clínica Pet Caroline Keffer atende na Rua Araguatins, na Torre, bairro vizinho do Zumbi, a 2,2 km de carro da Praça das Acácias. A pé, o caminho passa pela Praça da Torre e leva uns 26 minutos.",
+    foto: FACHADA,
+    mensagemWhatsapp: "Olá! Moro no Zumbi, vi a página do bairro no site e queria marcar um horário para o meu pet.",
+  },
+  servico: { nome: "Clínica veterinária para cães e gatos", tipo: "Clínica veterinária", area: "Zumbi" },
+  blocos: [
+    {
+      tipo: "passos",
+      titulo: "A pé, da Praça das Acácias até a porta.",
+      intro: "A praça fica ao lado da Estação Zumbi do BRT, na Av. Caxangá. Até a clínica são 2,0 km, cerca de 26 minutos andando.",
+      itens: [
+        { titulo: "Rua Conselheiro Teodoro", texto: "Saia da Caxangá por ela. É a rua que liga o Zumbi à Torre." },
+        { titulo: "Praça da Torre", texto: "No mapa, Praça Professor Barreto Campelo. Atravesse e pegue a Rua José de Holanda." },
+        { titulo: "Rua Pio IX e Rua Visconde de Itaparica", texto: "Duas quadras até a Rua Real da Torre." },
+        { titulo: "Rua Marcos André", texto: "Ela leva à Rua Araguatins. A clínica é o número 63." },
+      ],
+    },
+    {
+      tipo: "rota",
+      titulo: "De carro, saindo pela Caxangá.",
+      intro: "O Zumbi e a Torre fazem divisa. De carro, a saída é pela Av. Caxangá e o resto é rua de bairro.",
+      origem: "Praça das Acácias, Zumbi, Recife - PE",
+      medidas: [
+        { rotulo: "Distância", valor: "2,2 km" },
+        { rotulo: "De carro", valor: "5 a 10 min" },
+        { rotulo: "Saída", valor: "Praça das Acácias" },
+      ],
+      trajeto: [
+        { via: "Av. Caxangá" },
+        { via: "Rua Conselheiro Teodoro" },
+        { via: "Rua Dom Manoel da Costa e Rua Padre Anchieta" },
+        { via: "Rua José Bonifácio", nota: "Tem vaga em frente à clínica." },
+      ],
+    },
+    {
+      tipo: "chamada",
+      titulo: "Vacina atrasada?",
+      texto:
+        "Traga a carteira de vacinação na consulta. A veterinária confere o que falta, da polivalente à antirrábica, e monta o calendário do seu pet.",
+      icone: "syringe",
+      rotuloBotao: "Marcar a vacina",
+      mensagem: "Olá! Moro no Zumbi e queria colocar a vacina do meu pet em dia.",
+    },
+  ],
+  faq: {
+    titulo: "Perguntas de quem vem do Zumbi.",
+    resposta:
+      "Do Zumbi até a clínica, na Torre, são 2,2 km de carro pela Caxangá ou 2,0 km a pé pela Praça da Torre, saindo da Praça das Acácias.",
+    itens: [
+      {
+        pergunta: "O Zumbi é vizinho da Torre?",
+        resposta:
+          "É. No limite oficial dos bairros (OpenStreetMap), os dois fazem divisa, e a Rua Conselheiro Teodoro liga um ao outro.",
+      },
+      {
+        pergunta: "E saindo do meio do Zumbi, a distância muda?",
+        resposta:
+          "Um pouco. Do centro do bairro, a pé são 2,4 km, uns 32 minutos. De carro dá 3,4 km, porque o caminho contorna pela Madalena.",
+      },
+      {
+        pergunta: "Atendem gato também?",
+        resposta:
+          "Sim, cão e gato. Para o gato, venha com ele na caixa de transporte: de carro, do Zumbi, são uns 10 minutos.",
+      },
+    ],
+  },
+  relacionados: ["madalena", "cordeiro", "vacinacao"],
+  revisao: PENDENTE,
+};
+
+/* ------------------------------------------------------------------ */
+/* CORDEIRO · busca dona: "veterinário Cordeiro Recife"                */
+/* ------------------------------------------------------------------ */
+
+export const cordeiro: Pagina = {
+  caminho: "/como-chegar/cordeiro",
+  rotulo: "Cordeiro",
+  pais: paiComoChegar,
+  seo: {
+    titulo: "Veterinário para quem mora no Cordeiro, Recife | Caroline Keffer",
+    descricao:
+      "Do Cordeiro à clínica, na Torre: 4,2 km de carro pela Av. do Forte, ou a linha 2434 do TI Getúlio Vargas até a Rua José Bonifácio. Castração de dia.",
+  },
+  topo: {
+    sobretitulo: "Como chegar · Cordeiro",
+    h1: "Veterinário para quem mora no Cordeiro, no Recife.",
+    lead:
+      "Veterinário para o Cordeiro, no Recife: a gente atende na Torre, bairro vizinho do Cordeiro, a 4,2 km de carro saindo pela Av. do Forte. Do Terminal Integrado Getúlio Vargas, na Caxangá, são 3,3 km.",
+    foto: FACHADA,
+    mensagemWhatsapp: "Olá! Moro no Cordeiro, vi a página do bairro no site e queria marcar um horário para o meu pet.",
+  },
+  servico: { nome: "Clínica veterinária para cães e gatos", tipo: "Clínica veterinária", area: "Cordeiro" },
+  blocos: [
+    {
+      tipo: "rota",
+      titulo: "Do Cordeiro até a clínica, pela Av. do Forte.",
+      intro: "Saindo do meio do bairro, perto da Rua Eurico de Souza Leão. O tempo varia com o trânsito.",
+      origem: "Cordeiro, Recife - PE",
+      medidas: [
+        { rotulo: "Distância", valor: "4,2 km" },
+        { rotulo: "De carro", valor: "10 a 20 min" },
+        { rotulo: "De bicicleta", valor: "cerca de 16 min" },
+      ],
+      trajeto: [
+        { via: "Av. do Forte" },
+        { via: "Rua Gomes Taborda e Rua Gregório Júnior", nota: "Juntas, quase 1,5 km." },
+        { via: "Rua Souza Bandeira e Rua Tomaz Gonzaga" },
+        { via: "Rua Dom Manoel da Costa e Rua Padre Anchieta", nota: "Já na Torre, depois da Praça da Torre." },
+        { via: "Rua José Bonifácio" },
+      ],
+    },
+    {
+      tipo: "texto",
+      titulo: "De ônibus, saindo do TI Getúlio Vargas.",
+      paragrafos: [
+        "A linha 2434, TI Getúlio Vargas/Tamarineira, sai do terminal da Av. Caxangá e cruza o Cordeiro pela Rua Gregório Júnior e pela Rua Souza Bandeira. Depois passa pela Praça da Torre e desce a Rua José Bonifácio, a uma esquina da clínica.",
+        "Esse é o itinerário que o Grande Recife divulgou quando a linha começou, em março de 2025. Na hora de ir, confira no app do Grande Recife se continua igual.",
+      ],
+    },
+    {
+      tipo: "cartoes",
+      titulo: "Vindo de carro do Cordeiro.",
+      colunas: 2,
+      itens: [
+        {
+          titulo: "Onde parar",
+          texto: "Na frente da clínica, na Rua Araguatins. Sem vaga, o estacionamento do Carrefour da José Bonifácio fica a uns 200 m.",
+          icone: "car",
+        },
+        {
+          titulo: "Castração no mesmo dia",
+          texto: "Exames antes, cirurgia e recuperação na clínica durante o dia. À noite, ele já está em casa.",
+          icone: "firstAid",
+          href: "/castracao-de-caes-e-gatos",
+          rotuloLink: "Ver castração",
+        },
+      ],
+    },
+  ],
+  faq: {
+    titulo: "Dúvidas de quem mora no Cordeiro.",
+    resposta:
+      "Do Cordeiro até a clínica, na Torre, são 4,2 km de carro pela Av. do Forte, de 10 a 20 minutos, ou 3,3 km saindo do Terminal Integrado Getúlio Vargas.",
+    itens: [
+      {
+        pergunta: "O Cordeiro faz divisa com a Torre?",
+        resposta:
+          "Faz, pelo limite oficial dos bairros (OpenStreetMap). Mesmo assim, do meio do Cordeiro até a clínica são uns 4 km de carro.",
+      },
+      {
+        pergunta: "E do Parque de Exposições do Cordeiro?",
+        resposta:
+          "São 3,2 km de carro, pela Rua Doutor João Lacerda, Rua Dez de Novembro e Rua Tomaz Gonzaga. A pé, uns 36 minutos.",
+      },
+      {
+        pergunta: "Moro no Cordeiro. Preciso ir e voltar duas vezes no dia da castração?",
+        resposta:
+          "Não. Você deixa o pet e busca no mesmo dia. A equipe combina com você, pelo WhatsApp, a hora de buscar, conforme a recuperação dele.",
+      },
+    ],
+  },
+  relacionados: ["zumbi", "iputinga", "castracao"],
+  revisao: PENDENTE,
+};
+
+/* ------------------------------------------------------------------ */
+/* IPUTINGA · busca dona: "veterinário Iputinga"                       */
+/* ------------------------------------------------------------------ */
+
+export const iputinga: Pagina = {
+  caminho: "/como-chegar/iputinga",
+  rotulo: "Iputinga",
+  pais: paiComoChegar,
+  seo: {
+    titulo: "Veterinário para quem vem da Iputinga, Recife | Caroline Keffer",
+    descricao:
+      "Da Iputinga à Torre são 4,7 km de carro, atravessando o Cordeiro pela Av. Maurício de Nassau. A clínica aceita PetHealth, CARE, Petlove, Pet Top e Plamev.",
+  },
+  topo: {
+    sobretitulo: "Como chegar · Iputinga",
+    h1: "Veterinário para quem vem da Iputinga: 4,7 km até a Torre.",
+    lead:
+      "Veterinário para quem vem da Iputinga, no Recife: a Clínica Pet Caroline Keffer fica na Torre, a 4,7 km de carro, passando pelo Cordeiro. Do Parque do Caiara, na Av. Maurício de Nassau, são 3,9 km.",
+    foto: FACHADA,
+    mensagemWhatsapp: "Olá! Moro na Iputinga, vi a página do bairro no site e queria marcar um horário para o meu pet.",
+  },
+  servico: { nome: "Clínica veterinária para cães e gatos", tipo: "Clínica veterinária", area: "Iputinga" },
+  blocos: [
+    {
+      tipo: "rota",
+      titulo: "Da Iputinga, pela Av. Maurício de Nassau.",
+      intro: "A Iputinga não faz divisa com a Torre. O caminho de carro atravessa o Cordeiro de ponta a ponta.",
+      origem: "Iputinga, Recife - PE",
+      medidas: [
+        { rotulo: "Distância", valor: "4,7 km" },
+        { rotulo: "De carro", valor: "15 a 25 min" },
+        { rotulo: "De bicicleta", valor: "cerca de 17 min" },
+      ],
+      trajeto: [
+        { via: "Rua São Mateus", nota: "Saindo do meio da Iputinga." },
+        { via: "Av. Maurício de Nassau e Rua Monsenhor Fabrício", nota: "Passa pelo Parque do Caiara." },
+        { via: "Rua Odete Monteiro, Rua Doutor João Lacerda e Rua Dez de Novembro", nota: "Esse trecho já é no Cordeiro." },
+        { via: "Tomaz Gonzaga, Conselheiro Teodoro e Padre Anchieta" },
+        { via: "Rua José Bonifácio" },
+      ],
+    },
+    {
+      tipo: "cartoes",
+      titulo: "Antes de sair da Iputinga.",
+      colunas: 3,
+      itens: [
+        {
+          titulo: "Marque antes",
+          texto: "Pelo WhatsApp, com dia e hora. Assim você não atravessa o Cordeiro para esperar na recepção.",
+          icone: "clock",
+        },
+        {
+          titulo: "Use o plano",
+          texto: "A clínica aceita PetHealth, CARE, Petlove Saúde, Pet Top e Plamev Pet. Confira a cobertura antes de vir.",
+          icone: "shield",
+          href: "/planos-de-saude-pet",
+          rotuloLink: "Ver os planos",
+        },
+        {
+          titulo: "De bicicleta",
+          texto: "3,8 km, uns 17 minutos, medidos no mapa. Para o pet, só com cestinha ou caixa presa.",
+          icone: "path",
+        },
+      ],
+    },
+  ],
+  faq: {
+    titulo: "Perguntas de quem mora na Iputinga.",
+    resposta:
+      "A clínica não fica na Iputinga: fica na Torre, a 4,7 km de carro do meio do bairro, de 15 a 25 minutos, atravessando o Cordeiro.",
+    itens: [
+      {
+        pergunta: "A Iputinga é perto da Torre?",
+        resposta:
+          "Não faz divisa: entre os dois bairros fica o Cordeiro. De carro, conte de 15 a 25 minutos, conforme o trânsito.",
+      },
+      {
+        pergunta: "Saindo do Parque do Caiara, quanto dá?",
+        resposta: "São 3,9 km de carro pela Av. Maurício de Nassau, ou uns 39 minutos a pé.",
+      },
+      {
+        pergunta: "O plano de saúde pet cobre a consulta aí?",
+        resposta:
+          "Depende do seu plano. A clínica é credenciada em cinco, e a página de planos mostra como usar cada um. Na dúvida, mande a carteirinha pelo WhatsApp.",
+      },
+      {
+        pergunta: "Lotou a frente da clínica. E agora?",
+        resposta: "Use o estacionamento do Carrefour, na Rua José Bonifácio, a uns 200 m da porta.",
+      },
+    ],
+  },
+  relacionados: ["cordeiro", "zumbi", "planos"],
+  revisao: PENDENTE,
+};
+
+/* ------------------------------------------------------------------ */
+/* HUB                                                                  */
+/* ------------------------------------------------------------------ */
+
+/** O último trecho é o mesmo para todo mundo. */
+const CHEGADA = {
+  via: "Rua José Bonifácio",
+  nota: "O Carrefour fica nessa rua, a uns 200 m da clínica. Vire na Rua Araguatins.",
+} as const;
+
+const perguntaEstacionamento: Pergunta = {
+  pergunta: "Tem onde estacionar?",
+  resposta:
+    "Sim, em frente à clínica. Se estiver cheio, o estacionamento do Carrefour da Rua José Bonifácio fica a uns 200 m.",
+};
 
 /*
-  29/10/2026 (JM, régua seo-mxc 1.83/1.84 e portão 3): as seis páginas de
-  bairro viraram SEÇÕES deste hub. O texto delas era 76-81% igual entre si e
-  cada uma tinha uma prova local só (o trajeto medido). O trajeto de cada
-  bairro continua aqui, com âncora própria (/como-chegar/#madalena etc.), e as
-  URLs antigas fazem 301 para a âncora (public/_redirects). Os objetos dos
-  bairros ficam acima só como fonte dos trajetos: não geram mais página.
+  07/12/2026: o hub volta a ter só um resumo por bairro (uma frase e a
+  distância), com link para a página do bairro. O caminho rua a rua mora na
+  página de cada um, para o hub não repetir o texto delas.
 */
-function trajetos(bairro: Pagina, id: string) {
-  return bairro.blocos
-    .filter((b): b is Extract<Bloco, { tipo: "rota" }> => b.tipo === "rota")
-    .map((b, i) => ({ ...b, id: i === 0 ? id : `${id}-${i + 1}` }));
-}
-
 export const comoChegar: Pagina = {
   caminho: "/como-chegar",
   rotulo: "Como chegar",
@@ -511,7 +649,7 @@ export const comoChegar: Pagina = {
         { rotulo: "Endereço", valor: "Rua Araguatins, 63" },
         { rotulo: "Bairro", valor: "Torre" },
         // Hífen que não quebra (U+2011): o CEP nunca parte em duas linhas.
-        { rotulo: "CEP", valor: "50710\u2011060" },
+        { rotulo: "CEP", valor: "50710‑060" },
       ],
       trajeto: [CHEGADA],
     },
@@ -540,23 +678,17 @@ export const comoChegar: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Saindo dos bairros vizinhos.",
-      intro: "Dos bairros vizinhos até a clínica, na Torre, são de 1,6 km a 5 km de carro, medidos no mapa. O tempo depende do trânsito.",
+      intro: "Distâncias medidas no OpenStreetMap em 07/12/2026. Cada bairro tem uma página com o caminho rua a rua.",
       colunas: 3,
       itens: [
-        { titulo: "Graças", texto: "1,6 km pela Ponte da Torre. 5 a 10 min de carro.", icone: "bridge", href: "/como-chegar/#gracas", rotuloLink: "Ver o caminho" },
-        { titulo: "Madalena", texto: "2,0 km pela Rua Real da Torre. 5 a 10 min de carro.", icone: "path", href: "/como-chegar/#madalena", rotuloLink: "Ver o caminho" },
-        { titulo: "Jaqueira e Parnamirim", texto: "A partir de 1,1 km a pé, cruzando o Capibaribe.", icone: "tree", href: "/como-chegar/#jaqueira-e-parnamirim", rotuloLink: "Ver o caminho" },
-        { titulo: "Zumbi", texto: "2,5 km saindo da Av. Caxangá. 5 a 15 min de carro.", icone: "bus", href: "/como-chegar/#zumbi", rotuloLink: "Ver o caminho" },
-        { titulo: "Cordeiro", texto: "4,2 km pela Av. do Forte. 10 a 20 min de carro.", icone: "path", href: "/como-chegar/#cordeiro", rotuloLink: "Ver o caminho" },
-        { titulo: "Iputinga", texto: "5,0 km pela Av. Maurício de Nassau. 15 a 25 min de carro.", icone: "car", href: "/como-chegar/#iputinga", rotuloLink: "Ver o caminho" },
+        { titulo: "Graças", texto: "1,5 km a pé, atravessando a Ponte da Torre.", icone: "bridge", href: "/como-chegar/gracas", rotuloLink: "Página das Graças" },
+        { titulo: "Madalena", texto: "Faz divisa com a Torre: 1,9 km de carro pela Rua Real da Torre.", icone: "path", href: "/como-chegar/madalena", rotuloLink: "Página da Madalena" },
+        { titulo: "Jaqueira e Parnamirim", texto: "Do Parnamirim, 1 km a pé pela ponte da José Bonifácio. Da Jaqueira, 1,8 km.", icone: "tree", href: "/como-chegar/jaqueira-e-parnamirim", rotuloLink: "Página da Jaqueira e do Parnamirim" },
+        { titulo: "Zumbi", texto: "2,2 km de carro da Praça das Acácias, saindo pela Caxangá.", icone: "bus", href: "/como-chegar/zumbi", rotuloLink: "Página do Zumbi" },
+        { titulo: "Cordeiro", texto: "4,2 km de carro pela Av. do Forte, ou de ônibus a partir do TI Getúlio Vargas.", icone: "path", href: "/como-chegar/cordeiro", rotuloLink: "Página do Cordeiro" },
+        { titulo: "Iputinga", texto: "4,7 km de carro, cruzando o Cordeiro pela Av. Maurício de Nassau.", icone: "car", href: "/como-chegar/iputinga", rotuloLink: "Página da Iputinga" },
       ],
     },
-    ...trajetos(gracas, "gracas"),
-    ...trajetos(madalena, "madalena"),
-    ...trajetos(jaqueiraParnamirim, "jaqueira-e-parnamirim"),
-    ...trajetos(zumbi, "zumbi"),
-    ...trajetos(cordeiro, "cordeiro"),
-    ...trajetos(iputinga, "iputinga"),
   ],
   faq: {
     titulo: "Dúvidas sobre como chegar.",
@@ -577,11 +709,10 @@ export const comoChegar: Pagina = {
       {
         pergunta: "Quais bairros ficam mais perto?",
         resposta:
-          "Graças, Madalena, Jaqueira, Zumbi e Cordeiro fazem divisa com a Torre. Das Graças e da Madalena, são uns 2 km de carro.",
+          "Graças, Madalena, Jaqueira, Zumbi e Cordeiro fazem divisa com a Torre. O Parnamirim não faz, mas fica a 1 km a pé, do outro lado do Capibaribe.",
       },
     ],
   },
   relacionados: ["consulta", "urgencia", "planos"],
   revisao: PENDENTE,
 };
-

@@ -1,0 +1,966 @@
+{
+ "Jaqueira": {
+  "carro": {
+   "km": 2.21,
+   "min": 3.4,
+   "ruas": [
+    [
+     "Avenida Rui Barbosa",
+     954
+    ],
+    [
+     "Rua Alberto Paiva",
+     195
+    ],
+    [
+     "Ponte da Torre",
+     178
+    ],
+    [
+     "Rua Conde de Irajá",
+     301
+    ],
+    [
+     "Rua José Bonifácio",
+     541
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  },
+  "pe": {
+   "km": 1.26,
+   "min": 20.9,
+   "ruas": [
+    [
+     "Rua Deputado Pedro Pires Ferreira",
+     185
+    ],
+    [
+     "Avenida Rui Barbosa",
+     21
+    ],
+    [
+     "Jaqueira - Torre",
+     61
+    ],
+    [
+     "Rua Frei Jaboatão",
+     322
+    ],
+    [
+     "Rua dos Artistas",
+     128
+    ],
+    [
+     "Rua Marcos André",
+     33
+    ],
+    [
+     "Rua Araguatins",
+     8
+    ]
+   ]
+  },
+  "bike": {
+   "km": 1.96,
+   "min": 11.3,
+   "ruas": [
+    [
+     "Rua do Futuro",
+     324
+    ],
+    [
+     "Rua Padre Roma",
+     146
+    ],
+    [
+     "Rua Sebastião Malta Arcoverde",
+     252
+    ],
+    [
+     "Rua João Tude de Melo",
+     298
+    ],
+    [
+     "Rua José Bonifácio",
+     548
+    ],
+    [
+     "Rua Marcos André",
+     10
+    ],
+    [
+     "Rua José Bonifácio",
+     23
+    ],
+    [
+     "Rua Marcos André",
+     8
+    ],
+    [
+     "Rua Araguatins",
+     8
+    ]
+   ]
+  }
+ },
+ "Graças": {
+  "carro": {
+   "km": 1.87,
+   "min": 2.7,
+   "ruas": [
+    [
+     "Rua Alberto Camargo",
+     24
+    ],
+    [
+     "Rua Amélia",
+     82
+    ],
+    [
+     "Rua Esmeraldino Bandeira",
+     134
+    ],
+    [
+     "Rua Alberto Paiva",
+     573
+    ],
+    [
+     "Ponte da Torre",
+     178
+    ],
+    [
+     "Rua Conde de Irajá",
+     301
+    ],
+    [
+     "Rua José Bonifácio",
+     541
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  },
+  "pe": {
+   "km": 1.46,
+   "min": 19.6,
+   "ruas": [
+    [
+     "Rua Alberto Camargo",
+     24
+    ],
+    [
+     "Rua Amélia",
+     258
+    ],
+    [
+     "Ponte da Torre",
+     174
+    ],
+    [
+     "Avenida Beira Rio",
+     67
+    ],
+    [
+     "Rua Benjamin Constant",
+     131
+    ],
+    [
+     "Rua 24 de Fevereiro",
+     116
+    ],
+    [
+     "Rua dos Operários",
+     190
+    ],
+    [
+     "Rua José Bonifácio",
+     326
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  },
+  "bike": {
+   "km": 1.66,
+   "min": 7.2,
+   "ruas": [
+    [
+     "Rua Alberto Camargo",
+     24
+    ],
+    [
+     "Rua Amélia",
+     73
+    ],
+    [
+     "Rua Antônio Novais",
+     124
+    ],
+    [
+     "Rua Alberto Paiva",
+     393
+    ],
+    [
+     "Ponte da Torre",
+     195
+    ],
+    [
+     "Avenida Beira Rio",
+     189
+    ],
+    [
+     "Rua Domingos de Barros Melo",
+     112
+    ],
+    [
+     "Rua dos Operários",
+     190
+    ],
+    [
+     "Rua José Bonifácio",
+     326
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  }
+ },
+ "Cordeiro": {
+  "carro": {
+   "km": 4.2,
+   "min": 5.5,
+   "ruas": [
+    [
+     "Rua Eurico de Souza Leão",
+     98
+    ],
+    [
+     "Avenida do Forte",
+     292
+    ],
+    [
+     "Rua Gomes Taborda",
+     883
+    ],
+    [
+     "Rua Gregório Júnior",
+     556
+    ],
+    [
+     "Rua Souza Bandeira",
+     338
+    ],
+    [
+     "Rua Tomaz Gonzaga",
+     290
+    ],
+    [
+     "Rua Conselheiro Teodoro",
+     96
+    ],
+    [
+     "Rua Dom Manoel da Costa",
+     655
+    ],
+    [
+     "Rua Padre Anchieta",
+     276
+    ],
+    [
+     "Rua José Bonifácio",
+     681
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  },
+  "pe": {
+   "km": 3.16,
+   "min": 42.2,
+   "ruas": [
+    [
+     "Rua Eurico de Souza Leão",
+     201
+    ],
+    [
+     "Rua Dom José Pereira Alves",
+     421
+    ],
+    [
+     "Avenida Caxangá",
+     161
+    ],
+    [
+     "Rua Doutor João Lacerda",
+     438
+    ],
+    [
+     "Rua Eneida Ferreira de Lima",
+     50
+    ],
+    [
+     "Avenida Professor Estevão Francisco da Costa",
+     96
+    ],
+    [
+     "Rua Folião Mário Orlando",
+     68
+    ],
+    [
+     "Rua Cantora Clara Nunes",
+     92
+    ],
+    [
+     "Rua Fernando Fink Filho",
+     181
+    ],
+    [
+     "Rua Cantora Clara Nunes",
+     380
+    ],
+    [
+     "Rua Lagoa do Rancho",
+     319
+    ],
+    [
+     "Rua Real da Torre",
+     120
+    ],
+    [
+     "Rua Marcos André",
+     317
+    ],
+    [
+     "Rua Araguatins",
+     8
+    ]
+   ]
+  },
+  "bike": {
+   "km": 3.43,
+   "min": 16.2,
+   "ruas": [
+    [
+     "Rua Eurico de Souza Leão",
+     98
+    ],
+    [
+     "Avenida do Forte",
+     419
+    ],
+    [
+     "Avenida Caxangá",
+     867
+    ],
+    [
+     "Rua Souza Bandeira",
+     807
+    ],
+    [
+     "Rua Cantora Clara Nunes",
+     380
+    ],
+    [
+     "Rua Lagoa do Rancho",
+     242
+    ],
+    [
+     "Rua Visconde de Itaparica",
+     340
+    ],
+    [
+     "Rua Professor Trajano de Mendonça",
+     42
+    ],
+    [
+     "Rua José Bonifácio",
+     150
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  }
+ },
+ "Madalena": {
+  "carro": {
+   "km": 1.91,
+   "min": 2.6,
+   "ruas": [
+    [
+     "Rua Bartolomeu de Gusmão",
+     33
+    ],
+    [
+     "Rua Real da Torre",
+     81
+    ],
+    [
+     "Rua Lopes de Carvalho",
+     225
+    ],
+    [
+     "Avenida Visconde de Albuquerque",
+     611
+    ],
+    [
+     "Rua José Bonifácio",
+     921
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  },
+  "pe": {
+   "km": 2.05,
+   "min": 27.4,
+   "ruas": [
+    [
+     "Rua Bartolomeu de Gusmão",
+     33
+    ],
+    [
+     "Rua Real da Torre",
+     85
+    ],
+    [
+     "Rua José Osório",
+     32
+    ],
+    [
+     "Rua Real da Torre",
+     226
+    ],
+    [
+     "Rua Menezes Drumond",
+     161
+    ],
+    [
+     "Rua José Higino",
+     67
+    ],
+    [
+     "Rua Galvão Raposo",
+     65
+    ],
+    [
+     "Rua Ernani Braga",
+     186
+    ],
+    [
+     "Rua Antônio Vieira",
+     22
+    ],
+    [
+     "Rua Pio IX",
+     654
+    ],
+    [
+     "Rua Visconde de Itaparica",
+     77
+    ],
+    [
+     "Rua Real da Torre",
+     120
+    ],
+    [
+     "Rua Marcos André",
+     317
+    ],
+    [
+     "Rua Araguatins",
+     8
+    ]
+   ]
+  },
+  "bike": {
+   "km": 1.91,
+   "min": 8.4,
+   "ruas": [
+    [
+     "Rua Bartolomeu de Gusmão",
+     33
+    ],
+    [
+     "Rua Real da Torre",
+     81
+    ],
+    [
+     "Rua Lopes de Carvalho",
+     225
+    ],
+    [
+     "Avenida Visconde de Albuquerque",
+     611
+    ],
+    [
+     "Rua José Bonifácio",
+     921
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  }
+ },
+ "Zumbi": {
+  "carro": {
+   "km": 3.38,
+   "min": 3.8,
+   "ruas": [
+    [
+     "Rua Frei Teófilo de Virgoletta",
+     35
+    ],
+    [
+     "Avenida Caxangá",
+     1031
+    ],
+    [
+     "Rua Benfica",
+     269
+    ],
+    [
+     "Estrada dos Remédios",
+     105
+    ],
+    [
+     "Avenida Visconde de Albuquerque",
+     982
+    ],
+    [
+     "Rua José Bonifácio",
+     921
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  },
+  "pe": {
+   "km": 2.38,
+   "min": 31.8,
+   "ruas": [
+    [
+     "Rua Frei Teófilo de Virgoletta",
+     41
+    ],
+    [
+     "Rua Coronel Tomaz Gonçalves",
+     82
+    ],
+    [
+     "Rua Rosa Cândida",
+     142
+    ],
+    [
+     "Rua Caratinga",
+     74
+    ],
+    [
+     "Avenida Caxangá",
+     11
+    ],
+    [
+     "Rua Visconde do Uruguai",
+     318
+    ],
+    [
+     "Rua Paraguassu",
+     70
+    ],
+    [
+     "Rua Conselheiro Teodoro",
+     161
+    ],
+    [
+     "Praça Professor Campelo Barreto",
+     352
+    ],
+    [
+     "Rua José de Holanda",
+     296
+    ],
+    [
+     "Rua Pio IX",
+     287
+    ],
+    [
+     "Rua Visconde de Itaparica",
+     77
+    ],
+    [
+     "Rua Real da Torre",
+     120
+    ],
+    [
+     "Rua Marcos André",
+     317
+    ],
+    [
+     "Rua Araguatins",
+     8
+    ]
+   ]
+  },
+  "bike": {
+   "km": 2.44,
+   "min": 11.5,
+   "ruas": [
+    [
+     "Rua Frei Teófilo de Virgoletta",
+     35
+    ],
+    [
+     "Avenida Caxangá",
+     233
+    ],
+    [
+     "Rua Visconde do Uruguai",
+     598
+    ],
+    [
+     "Rua Dom Manoel da Costa",
+     555
+    ],
+    [
+     "Rua Padre Anchieta",
+     276
+    ],
+    [
+     "Rua José Bonifácio",
+     681
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  }
+ },
+ "Iputinga": {
+  "carro": {
+   "km": 4.73,
+   "min": 6.1,
+   "ruas": [
+    [
+     "Rua Luzitania",
+     60
+    ],
+    [
+     "Rua São Mateus",
+     80
+    ],
+    [
+     "Avenida Maurício de Nassau",
+     445
+    ],
+    [
+     "Rua Monsenhor Fabrício",
+     476
+    ],
+    [
+     "Avenida Maurício de Nassau",
+     692
+    ],
+    [
+     "Rua Odete Monteiro",
+     231
+    ],
+    [
+     "Rua Doutor João Lacerda",
+     151
+    ],
+    [
+     "Rua Dez de Novembro",
+     416
+    ],
+    [
+     "Rua Tomaz Gonzaga",
+     433
+    ],
+    [
+     "Rua Conselheiro Teodoro",
+     96
+    ],
+    [
+     "Rua Dom Manoel da Costa",
+     655
+    ],
+    [
+     "Rua Padre Anchieta",
+     276
+    ],
+    [
+     "Rua José Bonifácio",
+     681
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  },
+  "pe": {
+   "km": 3.71,
+   "min": 49.5,
+   "ruas": [
+    [
+     "Rua Luzitania",
+     263
+    ],
+    [
+     "Rua Odilon Araújo",
+     22
+    ],
+    [
+     "Rua Doutor Aluísio Baltar",
+     161
+    ],
+    [
+     "Rua Pereira Coutinho Filho",
+     60
+    ],
+    [
+     "Avenida Maurício de Nassau",
+     87
+    ],
+    [
+     "Rua Monsenhor Fabrício",
+     476
+    ],
+    [
+     "Avenida Maurício de Nassau",
+     674
+    ],
+    [
+     "Praça Mauricio de Nassau",
+     106
+    ],
+    [
+     "Avenida Professor Estevão Francisco da Costa",
+     223
+    ],
+    [
+     "Rua Cantora Clara Nunes",
+     310
+    ],
+    [
+     "Rua Fernando Fink Filho",
+     181
+    ],
+    [
+     "Rua Cantora Clara Nunes",
+     380
+    ],
+    [
+     "Rua Lagoa do Rancho",
+     319
+    ],
+    [
+     "Rua Real da Torre",
+     120
+    ],
+    [
+     "Rua Marcos André",
+     317
+    ],
+    [
+     "Rua Araguatins",
+     8
+    ]
+   ]
+  },
+  "bike": {
+   "km": 3.8,
+   "min": 16.7,
+   "ruas": [
+    [
+     "Rua Luzitania",
+     60
+    ],
+    [
+     "Rua São Mateus",
+     80
+    ],
+    [
+     "Avenida Maurício de Nassau",
+     445
+    ],
+    [
+     "Rua Monsenhor Fabrício",
+     476
+    ],
+    [
+     "Avenida Maurício de Nassau",
+     674
+    ],
+    [
+     "Praça Mauricio de Nassau",
+     108
+    ],
+    [
+     "Avenida Professor Estevão Francisco da Costa",
+     223
+    ],
+    [
+     "Rua Cantora Clara Nunes",
+     310
+    ],
+    [
+     "Rua Fernando Fink Filho",
+     181
+    ],
+    [
+     "Rua Cantora Clara Nunes",
+     380
+    ],
+    [
+     "Rua Lagoa do Rancho",
+     242
+    ],
+    [
+     "Rua Visconde de Itaparica",
+     340
+    ],
+    [
+     "Rua Professor Trajano de Mendonça",
+     42
+    ],
+    [
+     "Rua José Bonifácio",
+     150
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  }
+ },
+ "Parnamirim": {
+  "carro": {
+   "km": 1.94,
+   "min": 2.5,
+   "ruas": [
+    [
+     "Avenida Dezessete de Agosto",
+     99
+    ],
+    [
+     "Avenida Parnamirim",
+     240
+    ],
+    [
+     "Rua João Tude de Melo",
+     298
+    ],
+    [
+     "Rua José Bonifácio",
+     670
+    ],
+    [
+     "Rua Professor Trajano de Mendonça",
+     198
+    ],
+    [
+     "Rua Vitoriano Palhares",
+     143
+    ],
+    [
+     "Rua José Bonifácio",
+     252
+    ],
+    [
+     "Rua Araguatins",
+     40
+    ]
+   ]
+  },
+  "pe": {
+   "km": 1.01,
+   "min": 13.6,
+   "ruas": [
+    [
+     "Avenida Dezessete de Agosto",
+     103
+    ],
+    [
+     "Rua Virgínia Loreto",
+     160
+    ],
+    [
+     "Rua Doutor José de Góes",
+     117
+    ],
+    [
+     "Rua José Bonifácio",
+     579
+    ],
+    [
+     "Rua Marcos André",
+     48
+    ],
+    [
+     "Rua Araguatins",
+     8
+    ]
+   ]
+  },
+  "bike": {
+   "km": 1.1,
+   "min": 5.7,
+   "ruas": [
+    [
+     "Avenida Dezessete de Agosto",
+     103
+    ],
+    [
+     "Rua Virgínia Loreto",
+     247
+    ],
+    [
+     "Rua João Tude de Melo",
+     101
+    ],
+    [
+     "Rua José Bonifácio",
+     548
+    ],
+    [
+     "Rua Marcos André",
+     10
+    ],
+    [
+     "Rua José Bonifácio",
+     23
+    ],
+    [
+     "Rua Marcos André",
+     8
+    ],
+    [
+     "Rua Araguatins",
+     8
+    ]
+   ]
+  }
+ }
+}
