@@ -10,7 +10,8 @@
 
 Oi, Dra. Carol! Passando para atualizar: o site da clínica está todo em dia. Hoje revisamos as
 páginas dos planos de saúde, colocamos as fontes das informações, criamos uma página para cada
-bairro vizinho e reforçamos a segurança do endereço do site. Daqui para frente, o que mais faz a
+bairro vizinho, reforçamos a segurança do endereço do site e deixamos a primeira tela mais leve no
+celular (a foto da fachada aparece mais rápido). Daqui para frente, o que mais faz a
 clínica aparecer no Google e no Maps depende de algumas coisas que só vocês conseguem fazer. Vou
 mandar em partes curtas, e a mais importante é a primeira.
 
