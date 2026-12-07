@@ -109,6 +109,20 @@ export function PaginaSeo({ pagina }: { pagina: Pagina }) {
         {/* A chamada é um cartão só: centralizada na faixa entre as ondas. */}
         <Casca tom={tom} className={bloco.tipo === "chamada" ? "casca-chamada" : ""}>
           <MioloBloco bloco={bloco} />
+          {/* Fonte visível do fato que não é da clínica (ficha 1.78, 07/12/2026). */}
+          {"fontes" in bloco && bloco.fontes?.length ? (
+            <p className="mt-8 text-sm text-text-3">
+              {bloco.fontes.map((f, j) => (
+                <span key={f.url}>
+                  {j > 0 ? " · " : null}
+                  <a href={f.url} target="_blank" rel="noopener" className="underline underline-offset-2">
+                    Fonte: {f.rotulo}
+                  </a>
+                  , lida em {f.lida}
+                </span>
+              ))}
+            </p>
+          ) : null}
         </Casca>
       </div>
     );

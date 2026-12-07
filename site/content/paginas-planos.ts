@@ -71,7 +71,10 @@ export const pethealth: Pagina = {
     {
       tipo: "passos",
       titulo: "Como usar o PetHealth aqui.",
-      // Fonte: planopethealth.com.br e app "Plano Pet Health" (Google Play), lidos em 01/10/2026.
+      // Fonte: planopethealth.com.br e app "Plano Pet Health", relidos em 07/12/2026.
+      fontes: [
+        { rotulo: "app Plano Pet Health na App Store", url: "https://apps.apple.com/br/app/plano-pet-health/id6757392006", lida: "07/12/2026" },
+      ],
       itens: [
         { titulo: "Confirme pelo WhatsApp", texto: "Nome do plano e número da carteirinha: a gente diz o que está coberto." },
         { titulo: "Carteirinha no app", texto: "No dia, apresente a carteirinha digital do app Plano Pet Health." },
@@ -85,21 +88,18 @@ export const pethealth: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Os planos PetHealth em Recife.",
-      intro: "O PetHealth tem quatro planos em Recife: Pet Max, Pet Cat, Pet Family e Pet Basic, e cada um cobre uma coisa. Na dúvida, mande o nome do seu que a gente confere.",
+      /* 07/12/2026: a PetHealth tirou o Pet Max e o Pet Basic de Recife. A lista
+         muda: a página não lista todos, aponta os dois que se reconhecem pelo nome
+         e manda conferir pelo WhatsApp. */
+      intro: "O PetHealth vende vários planos em Recife, e a lista muda: em dezembro de 2026 eram Pet Puppy, Pet Comfort, Pet Exclusive, Pet Cat, Pet Family, Pet Business e Pet Style. Na dúvida, mande o nome do seu que a gente confere.",
       colunas: 2,
+      fontes: [
+        { rotulo: "planos do PetHealth (busca por Recife)", url: "https://planopethealth.com.br/planos", lida: "07/12/2026" },
+        { rotulo: "plano Pet Cat em Recife", url: "https://planopethealth.com.br/recife-pernambuco/plano/plano-pet-cat", lida: "07/12/2026" },
+      ],
       itens: [
-        {
-          titulo: "Pet Max",
-          texto: "Ambulatorial, cirurgias e internamento, na rede credenciada.",
-          icone: "shield",
-        },
-        { titulo: "Pet Cat", texto: "Plano exclusivo para gatos.", icone: "cat" },
-        { titulo: "Pet Family", texto: "Um plano só para três a cinco pets da mesma família.", icone: "paw" },
-        {
-          titulo: "Pet Basic",
-          texto: "Plano por reembolso: o tutor paga o atendimento e pede o reembolso, dentro do limite do plano.",
-          icone: "wallet",
-        },
+        { titulo: "Pet Cat", texto: "Plano criado só para gatos.", icone: "cat" },
+        { titulo: "Pet Family", texto: "Um plano só para vários pets da mesma família.", icone: "paw" },
       ],
     },
     chamadaSemPlano,
@@ -156,7 +156,10 @@ export const care: Pagina = {
     {
       tipo: "passos",
       titulo: "Como usar o CARE aqui.",
-      // Fonte: caresaudeanimal.com.br e app "Care Plano de Saude Animal" (Google Play), lidos em 01/10/2026.
+      // Fonte: caresaudeanimal.com.br e app CARE, relidos em 07/12/2026.
+      fontes: [
+        { rotulo: "app CARE na App Store", url: "https://apps.apple.com/br/app/id6746734717", lida: "07/12/2026" },
+      ],
       itens: [
         { titulo: "Confirme pelo WhatsApp", texto: "Nome do plano e número do cartão: a gente diz o que está coberto." },
         { titulo: "Cartão virtual no app", texto: "No dia, apresente o cartão virtual do app CARE." },
@@ -170,6 +173,7 @@ export const care: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Os níveis do plano CARE.",
+      fontes: [{ rotulo: "níveis no site da CARE", url: "https://caresaudeanimal.com.br/", lida: "07/12/2026" }],
       intro: "Cada nível inclui tudo do anterior. Na dúvida, mande o nome do seu que a gente confere.",
       colunas: 3,
       itens: [
@@ -221,7 +225,7 @@ export const petloveSaude: Pagina = {
     sobretitulo: "Planos de saúde pet · Petlove Saúde",
     h1: "Clínica credenciada Petlove Saúde na Torre, em Recife.",
     lead:
-      "Sim, a clínica atende pelo plano Petlove Saúde e aparece na rede credenciada da Petlove em Recife. No app Petlove você vê a carteirinha, as carências e o que o seu plano cobre, e a gente confirma a cobertura antes do atendimento.",
+      "Sim, a clínica atende pelo plano Petlove Saúde e aparece na rede credenciada da Petlove em Recife. No app Petlove você vê as carências e os limites do seu plano, e a gente confirma a cobertura antes do atendimento.",
     foto: {
       src: "/images/clinica/consultorio-mesa.webp",
       alt: "Consultório da clínica com a mesa de atendimento e o selo da Dra. Caroline Keffer",
@@ -235,16 +239,20 @@ export const petloveSaude: Pagina = {
     {
       tipo: "passos",
       titulo: "Como usar a Petlove Saúde aqui.",
-      // Fonte: regulamento publicado pela Petlove (tabela de procedimentos, PDF) e página da rede, lidos em 01/10/2026.
+      // Fonte: central de ajuda e página de Recife da Petlove, relidas em 07/12/2026.
+      fontes: [
+        { rotulo: "carências no app (ajuda da Petlove)", url: "https://petlovesaude.zendesk.com/hc/pt-br/articles/29735799896987", lida: "07/12/2026" },
+        { rotulo: "plano em Recife e microchip", url: "https://saude.petlove.com.br/plano-de-saude-pet/coberturas/pe/recife/petlove-leve", lida: "07/12/2026" },
+      ],
       itens: [
         { titulo: "Confirme pelo WhatsApp", texto: "Nome do plano e número da carteirinha: a gente diz o que está coberto." },
         {
           titulo: "Tudo no app Petlove",
-          texto: "Carteirinha, carências, limites e coparticipação do seu plano ficam no app.",
+          texto: "Carências, limites e coparticipação do seu plano ficam no app. Na clínica, o pet é identificado pelo microchip ou pelo CPF do tutor.",
         },
         {
           titulo: "Microchip primeiro",
-          texto: "Nos planos da Petlove, a carência começa a contar a partir da microchipagem do pet.",
+          texto: "Nos planos da Petlove, o uso só é liberado depois da microchipagem, que é obrigatória.",
         },
         { titulo: "Sem surpresa no caixa", texto: "O que não estiver coberto é avisado antes, com o valor." },
       ],
@@ -252,14 +260,15 @@ export const petloveSaude: Pagina = {
     {
       tipo: "texto",
       titulo: "Plano com coparticipação: o que muda no dia.",
+      fontes: [{ rotulo: "coparticipação (ajuda da Petlove)", url: "https://petlovesaude.zendesk.com/hc/pt-br/articles/7511643321115", lida: "07/12/2026" }],
       paragrafos: [
-        "Em plano com coparticipação, uma parte de cada procedimento é paga pelo tutor. Na Petlove, parte é paga direto na clínica e parte é cobrada pela própria Petlove depois.",
+        "Em plano com coparticipação, uma parte de cada procedimento é paga pelo tutor. Na Petlove, a parte de consultas e cirurgias é paga aqui na clínica, e a de exames e anestesias é paga pelo app da Petlove.",
         "Como isso muda de plano para plano, a gente confirma com você, antes de marcar, o que é coberto e se existe valor a pagar.",
       ],
       lista: [
         "Antes: a gente confirma o que é coberto",
-        "No dia: a parte do tutor, paga aqui",
-        "Depois: o restante, cobrado pela Petlove",
+        "Na clínica: a parte de consultas e cirurgias",
+        "No app da Petlove: a parte de exames e anestesias",
       ],
     },
     chamadaSemPlano,
@@ -267,7 +276,7 @@ export const petloveSaude: Pagina = {
   faq: {
     titulo: "Dúvidas sobre a Petlove Saúde.",
     resposta:
-      "A clínica é credenciada Petlove Saúde, na Torre, e a carência da Petlove começa a contar a partir da microchipagem do pet.",
+      "A clínica é credenciada Petlove Saúde, na Torre, e o plano da Petlove só libera o uso depois da microchipagem do pet.",
     itens: [
       {
         pergunta: "A Clínica Caroline Keffer aceita Petlove?",
@@ -275,9 +284,9 @@ export const petloveSaude: Pagina = {
           "Sim, a clínica é credenciada Petlove Saúde e aparece na rede da Petlove em Recife, na Torre.",
       },
       {
-        pergunta: "Quando a carência da Petlove começa a contar?",
+        pergunta: "Precisa de microchip para usar a Petlove?",
         resposta:
-          "Nos planos da Petlove, a partir da microchipagem do pet. Os prazos de cada procedimento aparecem no app.",
+          "Sim. Nos planos da Petlove, o uso só é liberado depois da microchipagem, que é obrigatória. Os prazos de carência de cada procedimento aparecem no app.",
       },
       perguntaCarencia("Petlove Saúde"),
       perguntaCobertura("Petlove Saúde"),
@@ -318,7 +327,8 @@ export const petTop: Pagina = {
     {
       tipo: "passos",
       titulo: "Como usar o Pet Top aqui.",
-      // Fonte: pettopsaude.com.br (planos e página da clínica na rede), lido em 01/10/2026.
+      // Fonte: pettopsaude.com.br, relido em 07/12/2026.
+      fontes: [{ rotulo: "área do cliente e planos no site do Pet Top", url: "https://pettopsaude.com.br/", lida: "07/12/2026" }],
       itens: [
         { titulo: "Confirme pelo WhatsApp", texto: "Nome do plano e número da carteirinha: a gente diz o que está coberto." },
         { titulo: "Carteirinha digital", texto: "Fica na área do cliente do Pet Top, junto com as carências e a rede." },
@@ -394,11 +404,15 @@ export const plamevPet: Pagina = {
     {
       tipo: "passos",
       titulo: "Como usar o Plamev aqui.",
-      // Fonte: páginas oficiais da Plamev e FAQ oficial, lidos em 01/10/2026.
+      // Fonte: plamev.com.br (dúvidas e planos), relido em 07/12/2026.
+      fontes: [
+        { rotulo: "ID Pet (dúvidas da Plamev)", url: "https://www.plamev.com.br/duvidas-sugestoes", lida: "07/12/2026" },
+        { rotulo: "ativação e carência", url: "https://lp.plamev.com.br/ativacardadvance/", lida: "07/12/2026" },
+      ],
       itens: [
         {
           titulo: "Ative o ID Pet antes",
-          texto: "No app Plamev Appet, com o CPF do titular. A validação pode levar até 72 horas: não deixe para o dia.",
+          texto: "No app Plamev Appet, com o CPF do titular. A carência só começa a contar depois que o ID Pet é ativado: não deixe para o dia.",
         },
         { titulo: "Confirme pelo WhatsApp", texto: "Nome do plano e número do ID: a gente diz o que está coberto." },
         { titulo: "Apresente o ID Pet", texto: "No dia, o ID digital no app identifica o seu pet." },
@@ -408,7 +422,8 @@ export const plamevPet: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Os planos Plamev.",
-      intro: "Cada plano inclui tudo do anterior. Na dúvida, mande o nome do seu que a gente confere.",
+      fontes: [{ rotulo: "planos no site da Plamev", url: "https://www.plamev.com.br/nossos-planos", lida: "07/12/2026" }],
+      intro: "Do Slim ao Platinum, a cobertura vai aumentando. Tem também o Platinum Cat Comfort, só para gatos. Na dúvida, mande o nome do seu que a gente confere.",
       colunas: 3,
       itens: [
         { titulo: "Slim", texto: "Emergência, vacinas e exames de laboratório.", icone: "syringe" },
@@ -421,7 +436,7 @@ export const plamevPet: Pagina = {
   faq: {
     titulo: "Dúvidas sobre o Plamev.",
     resposta:
-      "A clínica é credenciada Plamev Pet, na Torre, os planos Plamev não têm coparticipação e o ID Pet é ativado no app antes da consulta.",
+      "A clínica é credenciada Plamev Pet, na Torre, e o ID Pet é ativado no app Plamev Appet antes da consulta: a carência só conta depois disso.",
     itens: [
       {
         pergunta: "A Clínica Caroline Keffer aceita Plamev?",
@@ -430,11 +445,11 @@ export const plamevPet: Pagina = {
       {
         pergunta: "O que é o ID Pet do Plamev?",
         resposta:
-          "É a identificação digital do seu pet no app Plamev Appet. Ative no primeiro acesso, com o CPF do titular, alguns dias antes da consulta: a validação pode levar até 72 horas.",
+          "É a identificação digital do seu pet no app Plamev Appet. Ative no primeiro acesso, com o CPF do titular, logo que contratar: a carência só começa a contar depois da ativação.",
       },
       {
         pergunta: "O Plamev tem coparticipação?",
-        resposta: "Não. Os planos Plamev são sem coparticipação. O que o seu cobre, a gente confirma antes.",
+        resposta: "Depende do plano: a Plamev tem planos sem coparticipação. Mande o nome do seu que a gente confirma, antes da consulta, o que é coberto e se há valor a pagar.",
       },
       perguntaCarencia("Plamev"),
       perguntaCobertura("Plamev"),

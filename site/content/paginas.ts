@@ -72,9 +72,16 @@ export type Cartao = {
 
 export type Passo = { titulo: string; texto: string };
 
+/**
+ * Fonte visível de um fato que não é da clínica (ficha 1.78, 07/12/2026): sai
+ * como "Fonte: <rotulo>, lida em <lida>" embaixo do bloco, com link. Regra de
+ * operadora de plano muda: reler a página na data de revisão.
+ */
+export type Fonte = { rotulo: string; url: string; lida: string };
+
 export type Bloco =
-  | { tipo: "cartoes"; titulo: string; intro?: string; itens: readonly Cartao[]; colunas?: 2 | 3 }
-  | { tipo: "passos"; titulo: string; intro?: string; itens: readonly Passo[] }
+  | { tipo: "cartoes"; titulo: string; intro?: string; itens: readonly Cartao[]; colunas?: 2 | 3; fontes?: readonly Fonte[] }
+  | { tipo: "passos"; titulo: string; intro?: string; itens: readonly Passo[]; fontes?: readonly Fonte[] }
   | {
       tipo: "texto";
       titulo: string;
@@ -83,6 +90,7 @@ export type Bloco =
       /** Lista em destaque: cartões com ícone, nome e uma linha de explicação. */
       causas?: readonly { titulo: string; detalhe: string; icone: string; selo?: string }[];
       foto?: Foto;
+      fontes?: readonly Fonte[];
     }
   /** Quem tem mais risco: fichas com foto, a condição em etiqueta e as raças em chips. */
   | {
@@ -915,7 +923,14 @@ const cirurgia: Pagina = {
       titulo: "Por que a limpeza de tártaro precisa de anestesia.",
       paragrafos: [
         "A limpeza de tártaro precisa de anestesia porque a doença fica embaixo da gengiva, e não no branco do dente. Raspar e polir ali só dá com o pet anestesiado: sem dor e sem risco de engolir o tártaro.",
-        "Sem anestesia, sai só o que aparece. E 7 em cada 10 cães e gatos já têm doença dentária aos 3 anos: por isso a boca é avaliada em toda consulta.",
+        "Sem anestesia, sai só o que aparece. E a maioria dos cães e gatos já tem algum grau de doença periodontal aos 3 anos, segundo as diretrizes de odontologia da AAHA: por isso a boca é avaliada em toda consulta.",
+      ],
+      fontes: [
+        {
+          rotulo: "diretrizes de odontologia da AAHA (2019)",
+          url: "https://www.aaha.org/aaha-dental-guidelines-press-release/",
+          lida: "07/12/2026",
+        },
       ],
       /* Foto genérica de exame (06/10/2026, JM) até chegar uma da limpeza de
          tártaro na clínica. Antes era a internação, que não tinha relação. */
