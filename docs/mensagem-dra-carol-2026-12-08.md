@@ -168,6 +168,8 @@ seu login. A gente acompanha pela ligação, é rapidinho:
 
 - Feito em 08/12 (madrugada): as 39 páginas do mapa (com as 6 de bairro) reenviadas ao Bing e aos outros
   buscadores pelo IndexNow (aceito, 200); Google Trends do estudo de demanda (0.21, `ESTUDO-DE-DEMANDA.md` §12.1).
+  Correções enviadas com o dado conferido: BenditoGuia e TutorCanino; pedido ao Google para tirar da busca a
+  página do Diário Cidade (fora do ar). Conferir os três ~15/12.
   Conferido: o que é de SEO técnico (velocidade, dados estruturados, mapa do site, robôs, IA, segurança) está todo
   fechado na ficha; o que segue aberto é da clínica, do JM ou tem data.
 
@@ -184,9 +186,9 @@ seu login. A gente acompanha pela ligação, é rapidinho:
   7.22), perguntas às IAs de 60-90 dias (7.03), rotina mensal (7.04, 7.06, 7.08, 7.23, 7.25).
 - Do JM (1 minuto cada, no celular):
   🆕 entrar no Bing Webmaster (a conta joaomcclima pede a chave de acesso) e ver mapa do site, páginas e Site Scan
-  (3.04); decidir se cria a conta do Google Ads só para o Planejador de palavras (0.21); OK pra mandar os
-  formulários de correção do BenditoGuia e do Pet Shop Perto de Mim e o pedido de remoção do Diário Cidade
-  (fora do ar) no Google (4.10, 4.17); abrir o Perfil deslogado e tocar no botão de conversa (4.25);
+  (3.04); decidir se cria a conta do Google Ads só para o Planejador de palavras (0.21); Solutudo: na página da clínica, "Reportar erro nos dados" → "O telefone está errado", marcar
+  "não sou um robô" e escrever "Telefone (81) 3082-0083, WhatsApp (81) 99303-7584, nome Clínica Veterinária
+  Caroline Keffer, categoria clínica veterinária, site https://clinicacarolinekeffer.com.br/" (4.10); abrir o Perfil deslogado e tocar no botão de conversa (4.25);
   mandar o link do site no WhatsApp e ver a imagem (3.24); conferir a verificação em duas etapas da
   conta Cloudflare Contato (2.15); OK pra denunciar o concorrente com palavra no nome (4.31); OK pra
   criar contas nos guias (BenditoGuia, Solutudo, TutorCanino, Apple Business) (4.06, 4.17, 4.36).
