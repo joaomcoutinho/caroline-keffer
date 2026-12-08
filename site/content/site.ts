@@ -73,7 +73,7 @@ export const CTA_PRIMARIO = "Agendar pelo WhatsApp";
 export const meta = {
   /* 28/10/2026 (seo-mxc 1.75): serviço + bairro na frente e a marca no fim. A
      marca continua no `siteName`, de onde o Google tira o nome do site. */
-  titulo: "Veterinária na Torre, Recife | Clínica Pet Caroline Keffer",
+  titulo: "Veterinária na Torre, Recife | Clínica Veterinária Caroline Keffer",
   descricao:
     "Clínica para cães e gatos há mais de 20 anos: consulta, vacina, cirurgia, especialistas, exames e banho e tosa. Agende pelo WhatsApp.",
   /*
@@ -99,7 +99,7 @@ export const ogImagem = {
   width: 1200,
   height: 630,
   type: "image/jpeg",
-  alt: "Clínica Pet Caroline Keffer: a fachada na Torre e a equipe com os pets, montadas na pata do logo, ao lado da chamada do site",
+  alt: "Clínica Veterinária Caroline Keffer: a fachada na Torre e a equipe com os pets, montadas na pata do logo, ao lado da chamada do site",
 } as const;
 
 /*
@@ -838,7 +838,7 @@ export const faq = {
     {
       pergunta: "Tem estacionamento?",
       resposta:
-        "Tem, na frente da clínica, reservado para clientes. Dá para encostar e descer com ele sem procurar vaga na rua.",
+        "Tem, na calçada em frente à clínica. Dá para encostar e descer com ele sem procurar vaga na rua.",
     },
     {
       pergunta: "Quais planos de saúde pet vocês aceitam?",
@@ -1091,7 +1091,7 @@ export const ctaFinal = {
 } as const;
 
 export const rodape = {
-  legal: `© ${new Date().getFullYear()} Clínica Pet Caroline Keffer. Todos os direitos reservados.`,
+  legal: `© ${new Date().getFullYear()} Clínica Veterinária Caroline Keffer. Todos os direitos reservados.`,
   credito: "Feito por ",
   agencia: "MXC Digital",
   /* UTM fixo da MXC (skill /rodape-rastreavel). Só o utm_source muda por

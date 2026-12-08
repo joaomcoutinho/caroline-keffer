@@ -62,10 +62,12 @@ export function DadosEstruturados() {
     /* Âncora da entidade: as páginas internas apontam para este @id em vez de
        repetir o objeto inteiro (ver components/paginas/DadosPagina.tsx). */
     "@id": `${meta.url}/#clinica`,
-    name: "Clínica Pet Caroline Keffer",
-    /* O Perfil da Empresa e o letreiro dizem "Clínica Veterinária" (28/10/2026):
-       o nome alternativo liga as duas formas à mesma entidade. */
-    alternateName: contato.nomePerfilGoogle,
+    name: "Clínica Veterinária Caroline Keffer",
+    /* O letreiro e o Perfil dizem "Clínica Veterinária Caroline Keffer" (nome
+       oficial confirmado pelo JM em 08/12/2026). "Clínica Pet Caroline Keffer"
+       era o nome antigo do site e é o do Instagram (@clinicapet_carolinekeffer):
+       fica como alternativo, pra ligar as formas à mesma entidade. */
+    alternateName: ["Caroline Keffer", "Clínica Pet Caroline Keffer"],
     description: meta.descricao,
     url: meta.url,
     /* O WhatsApp é o telefone principal (JM, 27/09/2026) — é o mesmo número que
@@ -86,15 +88,15 @@ export function DadosEstruturados() {
     image: {
       "@type": "ImageObject",
       url: `${meta.url}/images/fachada_hero.webp`,
-      creator: { "@type": "Organization", name: "Clínica Pet Caroline Keffer" },
-      copyrightNotice: "© Clínica Pet Caroline Keffer",
+      creator: { "@type": "Organization", name: "Clínica Veterinária Caroline Keffer" },
+      copyrightNotice: "© Clínica Veterinária Caroline Keffer",
       license: `${meta.url}/termos-de-uso/`,
     },
     /* Banho e tosa e loja no mesmo endereço (seo-mxc 1.90): a natureza
        principal é veterinária. */
     department: [
       { "@type": "LocalBusiness", name: "Banho e tosa Caroline Keffer", url: `${meta.url}/banho-e-tosa/` },
-      { "@type": "PetStore", name: "Loja da Clínica Pet Caroline Keffer" },
+      { "@type": "PetStore", name: "Loja da Clínica Veterinária Caroline Keffer" },
     ].map((d) => ({
       ...d,
       /* Mesmo endereço, telefone e horário da clínica: é tudo no mesmo balcão. */
@@ -141,8 +143,8 @@ export function DadosEstruturados() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": `${meta.url}/#site`,
-    name: "Clínica Pet Caroline Keffer",
-    alternateName: [contato.nomePerfilGoogle, "clinicacarolinekeffer.com.br"],
+    name: "Clínica Veterinária Caroline Keffer",
+    alternateName: ["Caroline Keffer", "clinicacarolinekeffer.com.br"],
     url: `${meta.url}/`,
     publisher: { "@id": `${meta.url}/#clinica` },
   } satisfies Record<string, unknown>;

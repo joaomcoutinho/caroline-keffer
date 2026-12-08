@@ -39,12 +39,12 @@ export function Cabecalho() {
         {/* Link para a home, e não mais "#topo": o header também serve às páginas internas. */}
         <Link
           href="/"
-          aria-label="Clínica Pet Caroline Keffer, página inicial"
+          aria-label="Clínica Veterinária Caroline Keffer, página inicial"
           className="shrink-0 transition-transform duration-200 ease-[var(--ease-soft)] hover:scale-[1.04]"
         >
           <Image
             src={caminhoPublico("/images/logo-caroline-keffer.jpg")}
-            alt="Clínica Pet Caroline Keffer"
+            alt="Clínica Veterinária Caroline Keffer"
             width={48}
             height={48}
             // Sem `priority` (19/11, seo-mxc 1.20): o selo de 48 px não é o maior

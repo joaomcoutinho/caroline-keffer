@@ -1261,7 +1261,7 @@ const planos: Pagina = {
     {
       tipo: "cartoes",
       titulo: "Credenciada aos cinco, na Torre.",
-      intro: "A Clínica Pet Caroline Keffer é credenciada a cinco planos de saúde pet, na Torre. Toque no seu para ver como ele funciona aqui.",
+      intro: "A Clínica Veterinária Caroline Keffer é credenciada a cinco planos de saúde pet, na Torre. Toque no seu para ver como ele funciona aqui.",
       colunas: 3,
       itens: [
         {
@@ -1445,7 +1445,7 @@ const banhoTosa: Pagina = {
   caminho: "/banho-e-tosa",
   rotulo: "Banho e tosa",
   seo: {
-    titulo: "Banho e tosa na Torre, Recife | Clínica Pet Caroline Keffer",
+    titulo: "Banho e tosa na Torre, Recife | Clínica Veterinária Caroline Keffer",
     descricao:
       "Banho e tosa para cães e gatos dentro da clínica veterinária, na Torre, Recife. Se algo aparecer na pele ou no ouvido, a veterinária vê na hora.",
   },

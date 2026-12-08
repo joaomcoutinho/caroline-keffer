@@ -34,7 +34,7 @@ export function Comparativo() {
       <Revelar atraso={0.12} className="mt-12">
         <table className="w-full border-collapse text-left">
           <caption className="sr-only">
-            Comparação entre a Clínica Pet Caroline Keffer e um hospital
+            Comparação entre a Clínica Veterinária Caroline Keffer e um hospital
             veterinário 24 horas
           </caption>
           <thead className="hidden lg:table-header-group">

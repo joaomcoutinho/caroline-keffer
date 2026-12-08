@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: meta.titulo,
     description: meta.descricao,
     url: meta.url,
-    siteName: "Clínica Pet Caroline Keffer",
+    siteName: "Clínica Veterinária Caroline Keffer",
     locale: "pt_BR",
     type: "website",
     images: [ogImagem],

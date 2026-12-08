@@ -241,7 +241,7 @@ export function ExploradorServicos({ itens, rotulo }: Props) {
             >
               <Midia
                 src={item.src || undefined}
-                alt={item.alt || `${item.nome} na Clínica Pet Caroline Keffer`}
+                alt={item.alt || `${item.nome} na Clínica Veterinária Caroline Keffer`}
                 briefing={item.briefing}
                 posicao={item.posicao || undefined}
                 moldura

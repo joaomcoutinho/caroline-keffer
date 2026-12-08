@@ -22,7 +22,7 @@ export function metadadosDe(pagina: Pagina): Metadata {
       title: pagina.seo.titulo,
       description: pagina.seo.descricao,
       url,
-      siteName: "Clínica Pet Caroline Keffer",
+      siteName: "Clínica Veterinária Caroline Keffer",
       locale: "pt_BR",
       type: "website",
       images: [imagem],

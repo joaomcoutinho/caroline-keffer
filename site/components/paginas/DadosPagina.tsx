@@ -23,7 +23,7 @@ export function DadosPagina({ pagina }: { pagina: Pagina }) {
   const clinica = {
     "@type": ["VeterinaryCare", "LocalBusiness"],
     "@id": idClinica,
-    name: "Clínica Pet Caroline Keffer",
+    name: "Clínica Veterinária Caroline Keffer",
     url: `${meta.url}/`,
     telephone: "+5581993037584",
     address: {

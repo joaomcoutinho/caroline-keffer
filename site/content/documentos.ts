@@ -39,7 +39,7 @@ export type Documento = {
 };
 
 const identificacao = [
-  empresa.razaoSocial ? `Clínica Pet Caroline Keffer (${empresa.razaoSocial})` : "Clínica Pet Caroline Keffer",
+  empresa.razaoSocial ? `Clínica Veterinária Caroline Keffer (${empresa.razaoSocial})` : "Clínica Veterinária Caroline Keffer",
   empresa.cnpj ? `CNPJ ${empresa.cnpj}` : null,
   `${contato.endereco}, ${contato.bairro}, CEP ${contato.cep}`,
 ]
@@ -51,9 +51,9 @@ export const politica: Documento = {
   sobretitulo: "Institucional",
   titulo: "Política de privacidade",
   seo: {
-    titulo: "Política de privacidade | Clínica Pet Caroline Keffer",
+    titulo: "Política de privacidade | Clínica Veterinária Caroline Keffer",
     descricao:
-      "Como a Clínica Pet Caroline Keffer trata os dados de quem visita o site e fala com a clínica pelo WhatsApp: cookies de análise só com o seu aceite, conforme a LGPD.",
+      "Como a Clínica Veterinária Caroline Keffer trata os dados de quem visita o site e fala com a clínica pelo WhatsApp: cookies de análise só com o seu aceite, conforme a LGPD.",
   },
   atualizadaEm: "2026-11-20",
   intro:
@@ -154,9 +154,9 @@ export const termos: Documento = {
   sobretitulo: "Institucional",
   titulo: "Termos de uso",
   seo: {
-    titulo: "Termos de uso | Clínica Pet Caroline Keffer",
+    titulo: "Termos de uso | Clínica Veterinária Caroline Keffer",
     descricao:
-      "As regras de uso do site da Clínica Pet Caroline Keffer: conteúdo informativo, agendamento, valores, planos de saúde pet e emergência.",
+      "As regras de uso do site da Clínica Veterinária Caroline Keffer: conteúdo informativo, agendamento, valores, planos de saúde pet e emergência.",
   },
   atualizadaEm: "2026-10-28",
   intro:
@@ -190,7 +190,7 @@ export const termos: Documento = {
     {
       titulo: "Fotos, textos e marca",
       paragrafos: [
-        "As fotos, os textos, o nome e o logo da Clínica Pet Caroline Keffer pertencem à clínica. Não podem ser copiados ou usados em outro lugar sem autorização. As marcas dos planos de saúde pet pertencem às respectivas empresas.",
+        "As fotos, os textos, o nome e o logo da Clínica Veterinária Caroline Keffer pertencem à clínica. Não podem ser copiados ou usados em outro lugar sem autorização. As marcas dos planos de saúde pet pertencem às respectivas empresas.",
       ],
     },
     {

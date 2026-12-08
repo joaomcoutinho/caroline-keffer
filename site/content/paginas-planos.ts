@@ -56,7 +56,7 @@ export const pethealth: Pagina = {
   seo: {
     titulo: "Clínica credenciada PetHealth na Torre, Recife | Caroline Keffer",
     descricao:
-      "A Clínica Caroline Keffer é credenciada Plano Pet Health na Torre, Recife. Veja como usar a carteirinha e o token do app e confirme a cobertura pelo WhatsApp.",
+      "A Clínica Veterinária Caroline Keffer é credenciada Plano Pet Health na Torre, Recife. Veja como usar a carteirinha e o token do app e confirme a cobertura pelo WhatsApp.",
   },
   topo: {
     sobretitulo: "Planos de saúde pet · PetHealth",
@@ -116,7 +116,7 @@ export const pethealth: Pagina = {
       "A clínica é credenciada Plano Pet Health, na Torre, e no dia do atendimento você leva o app com a carteirinha digital e o token.",
     itens: [
       {
-        pergunta: "A Clínica Caroline Keffer aceita PetHealth?",
+        pergunta: "A Clínica Veterinária Caroline Keffer aceita PetHealth?",
         resposta:
           "Sim. A clínica é credenciada Plano Pet Health e aparece na rede de Recife, na Rua Araguatins, 63, na Torre.",
       },
@@ -142,7 +142,7 @@ export const care: Pagina = {
   seo: {
     titulo: "Clínica credenciada CARE Saúde Animal na Torre, Recife | Caroline Keffer", // 19/11: = H1 (1.03, 6.03)
     descricao:
-      "A Clínica Caroline Keffer é credenciada CARE Saúde Animal na Torre, Recife. Veja como usar o cartão virtual do app e confirme a cobertura pelo WhatsApp.",
+      "A Clínica Veterinária Caroline Keffer é credenciada CARE Saúde Animal na Torre, Recife. Veja como usar o cartão virtual do app e confirme a cobertura pelo WhatsApp.",
   },
   topo: {
     sobretitulo: "Planos de saúde pet · CARE",
@@ -198,7 +198,7 @@ export const care: Pagina = {
       "A clínica é credenciada CARE Saúde Animal, na Torre, e os planos CARE não têm coparticipação.",
     itens: [
       {
-        pergunta: "A Clínica Caroline Keffer aceita o plano CARE?",
+        pergunta: "A Clínica Veterinária Caroline Keffer aceita o plano CARE?",
         resposta: "Sim, a clínica é credenciada CARE Saúde Animal, na Torre.",
       },
       {
@@ -225,7 +225,7 @@ export const petloveSaude: Pagina = {
     // 12 aparições, posição 8,4, nenhum clique de 08/10 a 19/11).
     titulo: "Clínica credenciada Petlove Saúde na Torre, Recife | Caroline Keffer",
     descricao:
-      "A Clínica Caroline Keffer é credenciada Petlove Saúde na Torre, Recife. Veja como usar o plano na clínica e confirme a cobertura pelo WhatsApp.",
+      "A Clínica Veterinária Caroline Keffer é credenciada Petlove Saúde na Torre, Recife. Veja como usar o plano na clínica e confirme a cobertura pelo WhatsApp.",
   },
   topo: {
     sobretitulo: "Planos de saúde pet · Petlove Saúde",
@@ -285,7 +285,7 @@ export const petloveSaude: Pagina = {
       "A clínica é credenciada Petlove Saúde, na Torre, e o plano da Petlove só libera o uso depois da microchipagem do pet.",
     itens: [
       {
-        pergunta: "A Clínica Caroline Keffer aceita Petlove?",
+        pergunta: "A Clínica Veterinária Caroline Keffer aceita Petlove?",
         resposta:
           "Sim, a clínica é credenciada Petlove Saúde e aparece na rede da Petlove em Recife, na Torre.",
       },
@@ -313,7 +313,7 @@ export const petTop: Pagina = {
     // credenciada recife" o Google trocava o título pelo H1 no resultado.
     titulo: "Clínica credenciada Pet Top Saúde na Torre, Recife | Caroline Keffer",
     descricao:
-      "A Clínica Caroline Keffer, na Torre, faz parte da rede credenciada Pet Top Saúde em Recife. Veja como usar a carteirinha digital e confirme a cobertura pelo WhatsApp.",
+      "A Clínica Veterinária Caroline Keffer, na Torre, faz parte da rede credenciada Pet Top Saúde em Recife. Veja como usar a carteirinha digital e confirme a cobertura pelo WhatsApp.",
   },
   topo: {
     sobretitulo: "Planos de saúde pet · Pet Top",
@@ -364,7 +364,7 @@ export const petTop: Pagina = {
       "A clínica está na rede credenciada do Pet Top Saúde em Pernambuco, nos planos Prata, Ouro, Diamante e Premium.",
     itens: [
       {
-        pergunta: "A Clínica Caroline Keffer aceita Pet Top?",
+        pergunta: "A Clínica Veterinária Caroline Keffer aceita Pet Top?",
         resposta:
           "Sim. A clínica está na rede credenciada do Pet Top Saúde em Pernambuco, nos quatro planos: Prata, Ouro, Diamante e Premium.",
       },
@@ -394,7 +394,7 @@ export const plamevPet: Pagina = {
   seo: {
     titulo: "Clínica credenciada Plamev Pet na Torre, Recife | Caroline Keffer", // 19/11: = H1 (1.03, 6.03)
     descricao:
-      "A Clínica Caroline Keffer é credenciada Plamev Pet na Torre, Recife. Veja como ativar o ID Pet no app e confirme a cobertura pelo WhatsApp.",
+      "A Clínica Veterinária Caroline Keffer é credenciada Plamev Pet na Torre, Recife. Veja como ativar o ID Pet no app e confirme a cobertura pelo WhatsApp.",
   },
   topo: {
     sobretitulo: "Planos de saúde pet · Plamev Pet",
@@ -449,7 +449,7 @@ export const plamevPet: Pagina = {
       "A clínica é credenciada Plamev Pet, na Torre, e o ID Pet é ativado no app Plamev Appet antes da consulta: a carência só conta depois disso.",
     itens: [
       {
-        pergunta: "A Clínica Caroline Keffer aceita Plamev?",
+        pergunta: "A Clínica Veterinária Caroline Keffer aceita Plamev?",
         resposta: "Sim, a clínica é credenciada Plamev Pet, na Torre.",
       },
       {

@@ -66,7 +66,7 @@ export const madalena: Pagina = {
     sobretitulo: "Como chegar · Madalena",
     h1: "Clínica veterinária vizinha da Madalena, no Recife.",
     lead:
-      "Quem mora na Madalena tem clínica veterinária vizinha, no Recife: a Clínica Pet Caroline Keffer, na Torre, a 1,9 km de carro do centro do bairro, pela Av. Visconde de Albuquerque e pela Rua José Bonifácio. Da Praça Eça de Queiroz, dá para vir a pé em uns 17 minutos.",
+      "Quem mora na Madalena tem clínica veterinária vizinha, no Recife: a Clínica Veterinária Caroline Keffer, na Torre, a 1,9 km de carro do centro do bairro, pela Av. Visconde de Albuquerque e pela Rua José Bonifácio. Da Praça Eça de Queiroz, dá para vir a pé em uns 17 minutos.",
     foto: FACHADA,
     mensagemWhatsapp: "Olá! Moro na Madalena, vi a página do bairro no site e queria marcar um horário para o meu pet.",
   },
@@ -244,7 +244,7 @@ export const jaqueiraParnamirim: Pagina = {
     sobretitulo: "Como chegar · Jaqueira e Parnamirim",
     h1: "Clínica veterinária para o Parnamirim e a Jaqueira, no Recife.",
     lead:
-      "Clínica veterinária a 1 km do Parnamirim, no Recife: a Clínica Pet Caroline Keffer fica na Torre, do outro lado do Capibaribe, a uns 14 minutos a pé da Av. Dezessete de Agosto. Da Jaqueira, o caminho a pé passa pelo Parnamirim e cruza o rio na mesma ponte.",
+      "Clínica veterinária a 1 km do Parnamirim, no Recife: a Clínica Veterinária Caroline Keffer fica na Torre, do outro lado do Capibaribe, a uns 14 minutos a pé da Av. Dezessete de Agosto. Da Jaqueira, o caminho a pé passa pelo Parnamirim e cruza o rio na mesma ponte.",
     foto: FACHADA,
     mensagemWhatsapp: "Olá! Moro no Parnamirim/Jaqueira, vi a página do bairro no site e queria marcar um horário para o meu pet.",
   },
@@ -330,7 +330,7 @@ export const zumbi: Pagina = {
   rotulo: "Zumbi",
   pais: paiComoChegar,
   seo: {
-    titulo: "Veterinário perto do Zumbi, Recife | Clínica Caroline Keffer",
+    titulo: "Veterinário perto do Zumbi, Recife | Caroline Keffer",
     descricao:
       "Da Praça das Acácias, ao lado da Estação Zumbi, são 2,2 km de carro saindo pela Caxangá até a clínica, na Torre, ou 26 minutos a pé pela Praça da Torre.",
   },
@@ -338,7 +338,7 @@ export const zumbi: Pagina = {
     sobretitulo: "Como chegar · Zumbi",
     h1: "Veterinário perto do Zumbi: 2,2 km saindo pela Caxangá, na Torre.",
     lead:
-      "Veterinário perto do Zumbi, no Recife: a Clínica Pet Caroline Keffer atende na Rua Araguatins, na Torre, bairro vizinho do Zumbi, a 2,2 km de carro da Praça das Acácias. A pé, o caminho passa pela Praça da Torre e leva uns 26 minutos.",
+      "Veterinário perto do Zumbi, no Recife: a Clínica Veterinária Caroline Keffer atende na Rua Araguatins, na Torre, bairro vizinho do Zumbi, a 2,2 km de carro da Praça das Acácias. A pé, o caminho passa pela Praça da Torre e leva uns 26 minutos.",
     foto: FACHADA,
     mensagemWhatsapp: "Olá! Moro no Zumbi, vi a página do bairro no site e queria marcar um horário para o meu pet.",
   },
@@ -464,7 +464,7 @@ export const cordeiro: Pagina = {
       itens: [
         {
           titulo: "Onde parar",
-          texto: "Na frente da clínica, na Rua Araguatins. Sem vaga, o estacionamento do Carrefour da José Bonifácio fica a uns 300 m a pé.",
+          texto: "Na calçada em frente à clínica, na Rua Araguatins. Sem vaga, o estacionamento do Carrefour da José Bonifácio fica a uns 300 m a pé.",
           icone: "car",
         },
         {
@@ -520,7 +520,7 @@ export const iputinga: Pagina = {
     sobretitulo: "Como chegar · Iputinga",
     h1: "Veterinário para quem vem da Iputinga: 4,7 km até a Torre.",
     lead:
-      "Veterinário para quem vem da Iputinga, no Recife: a Clínica Pet Caroline Keffer fica na Torre, a 4,7 km de carro, passando pelo Cordeiro. Do Parque do Caiara, na Av. Maurício de Nassau, são 3,9 km.",
+      "Veterinário para quem vem da Iputinga, no Recife: a Clínica Veterinária Caroline Keffer fica na Torre, a 4,7 km de carro, passando pelo Cordeiro. Do Parque do Caiara, na Av. Maurício de Nassau, são 3,9 km.",
     foto: FACHADA,
     mensagemWhatsapp: "Olá! Moro na Iputinga, vi a página do bairro no site e queria marcar um horário para o meu pet.",
   },
@@ -611,7 +611,7 @@ const CHEGADA = {
 const perguntaEstacionamento: Pergunta = {
   pergunta: "Tem onde estacionar?",
   resposta:
-    "Sim, em frente à clínica. Se estiver cheio, o estacionamento do Carrefour da Rua José Bonifácio fica a uns 300 m a pé.",
+    "Sim, na calçada em frente à clínica. Se estiver cheio, o estacionamento do Carrefour da Rua José Bonifácio fica a uns 300 m a pé.",
 };
 
 /*
@@ -661,7 +661,7 @@ export const comoChegar: Pagina = {
       itens: [
         {
           titulo: "Estacionamento",
-          texto: "Em frente à clínica. Se estiver cheio, o do Carrefour da José Bonifácio fica a uns 300 m a pé.",
+          texto: "Na calçada em frente à clínica. Se estiver cheio, o do Carrefour da José Bonifácio fica a uns 300 m a pé.",
           icone: "car",
         },
         {
@@ -697,7 +697,7 @@ export const comoChegar: Pagina = {
       "A clínica fica na Rua Araguatins, 63, na Torre, em Recife, e abre de segunda a sexta das 9h às 19h e no sábado das 8h às 16h.",
     itens: [
       {
-        pergunta: "Onde fica a Clínica Caroline Keffer?",
+        pergunta: "Onde fica a Clínica Veterinária Caroline Keffer?",
         resposta:
           "Na Rua Araguatins, 63, na Torre, em Recife (CEP 50710-060), perto da Praça Batista da Silva e da Rua José Bonifácio.",
       },

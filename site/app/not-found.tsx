@@ -12,7 +12,7 @@ import { CTA_PRIMARIO, linkWhatsapp, ogImagem } from "@/content/site";
    metas. E sem canônica (checklist-final, bloco 2): herdada do layout, ela
    apontava a 404 para a home. */
 export const metadata: Metadata = {
-  title: "Página não encontrada | Clínica Pet Caroline Keffer",
+  title: "Página não encontrada | Clínica Veterinária Caroline Keffer",
   alternates: { canonical: null },
   /* Zera o robots herdado do layout (o "index, max-image-preview" de 29/10):
      sem isto a 404 saía com duas metas robots, uma dizendo index. O Next já
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   /* openGraph próprio, sem `url`: herdado do layout, ele dava à 404 o endereço
      da home (seo-mxc 1.98). */
   openGraph: {
-    title: "Página não encontrada | Clínica Pet Caroline Keffer",
-    siteName: "Clínica Pet Caroline Keffer",
+    title: "Página não encontrada | Clínica Veterinária Caroline Keffer",
+    siteName: "Clínica Veterinária Caroline Keffer",
     locale: "pt_BR",
     type: "website",
     images: [ogImagem],
