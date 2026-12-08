@@ -345,3 +345,21 @@ fechar; o bloco de mapa pesa quem está aberto e muda com a hora, então ele foi
 
 **O que ainda falta do 0.21:** Planejador do Google Ads (faixa de volume; precisa de uma conta do Google Ads, e criar
 conta é com o JM) e Trends (a API bloqueou em 29/10; pela página, só com o navegador livre).
+
+### 12.1 · Google Trends · 08/12/2026 (0.21)
+
+Logado na conta joaomcclima (sem login o Trends deu 429 em 07/12; a página "Explorar" nova só abre logada), Pernambuco,
+último ano, Pesquisa na Web, todas as categorias. Número é interesse relativo (0 a 100 dentro da comparação), não volume.
+
+| Comparação | Interesse médio no ano | Leitura |
+|---|---|---|
+| veterinário × clínica veterinária × pet shop | **68 × 10 × 30** | o povo busca "veterinário", quase 7 vezes mais que "clínica veterinária"; "pet shop" fica no meio |
+| veterinário 24 horas × banho e tosa × plano de saúde pet × veterinário perto de mim | 1 × **20** × 0 × 0 | só "banho e tosa" tem volume medido no estado; as outras três ficam abaixo do mínimo do Trends (só aparecem nas últimas semanas) |
+
+- **Sazonalidade:** "veterinário" fica estável o ano todo (55 a 80), com pico no fim de outubro (100) e volta a ~65 em
+  novembro/dezembro. Não há mês fraco que justifique mudar o calendário de conteúdo.
+- **Nome que o povo usa:** "veterinário" é o termo de maior interesse. A home tem title "Veterinária na Torre, Recife"
+  (conferido no ar em 08/12) e as páginas de serviço "Consulta veterinária na Torre, Recife": o Google trata as
+  variações juntas e o site já aparece em "veterinario torre" (posição 5,8, §12), então o title não muda por isso.
+  Nos textos novos (bairro, exóticos), escrever "veterinário" por extenso pelo menos uma vez.
+- **Falta no 0.21:** só o Planejador do Google Ads (precisa de conta do Ads, criação com o JM).
