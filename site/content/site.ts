@@ -192,6 +192,18 @@ export const hero = {
  * Lema da clínica, escrito na parede do consultório (foto enviada pelo JM em
  * 17/09/2026). Frase real, reproduzida como está na parede.
  */
+/**
+ * História da clínica. A Dra. Carol confirmou em 09/12/2026: abriu em 2003, do
+ * outro lado da rua (no posto de gasolina), com outro nome e outro CNPJ, por
+ * causa de um sócio. O nome antigo era "Late e Mia" (CNPJ 07.163.631/0001-70,
+ * "LATE E MIA PET SHOP", início na Receita em 30/12/2004, baixado em 2016); o
+ * CNPJ atual é de 2012. Por isso o site NÃO diz "sempre na Rua Araguatins":
+ * diz "na Torre desde 2003".
+ */
+export const historia = {
+  anoInicio: 2003,
+} as const;
+
 export const lema = {
   rotulo: "Nosso jeito de cuidar",
   frase: "Cuidamos com o coração, tratamos com afeto",
@@ -223,11 +235,13 @@ export const prova = {
       estrelas: 4.8,
     },
     {
-      alvo: 20,
+      /* Gerado do ano de abertura (seo-mxc 1.92), arredondado pra baixo em
+         dezenas de 5: 20+ até 2027, 25+ a partir de 2028. */
+      alvo: Math.floor((new Date().getFullYear() - historia.anoInicio) / 5) * 5,
       casas: 0,
       sufixo: "+",
       rotulo: "anos cuidando dos pets da Torre",
-      nota: "sempre na Rua Araguatins, na Torre",
+      nota: `na Torre desde ${historia.anoInicio}`,
       foto: "/images/fachada_hero.webp",
       fotoPosicao: "42% 54%",
       fotoAlt: "Fachada da clínica vista de frente, com a entrada e as plantas",
@@ -875,13 +889,14 @@ export const expediente = {
    * Dias em que a clínica fecha (seo-mxc 1.101 e 7.10). A clínica fecha em todo
    * feriado nacional (confirmado em 28/10/2026); os mesmos estão no Perfil da
    * Empresa como horário especial. Os municipais do Recife também (o JM
-   * confirmou em 25/11/2026 que ela fecha neles). Iguais ao Perfil em 07/12/2026;
-   * Carnaval, 06/03 e Corpus Christi esperam a clínica dizer se abre.
+   * confirmou em 25/11/2026 que ela fecha neles). Carnaval (08 e 09/02/2027),
+   * Data Magna de PE (06/03/2027) e Corpus Christi (27/05/2027): a Dra. Carol
+   * confirmou em 09/12/2026 que fecha ("se é feriado, pode botar como feriado").
    * Formato AAAA-MM-DD, no fuso de Recife.
    */
   feriados: [
     "2026-11-02", "2026-11-15", "2026-11-20", "2026-12-08", "2026-12-25", "2027-01-01",
-    "2027-03-26", "2027-04-21", "2027-05-01", "2027-06-24", "2027-07-16", "2027-09-07",
+    "2027-02-08", "2027-02-09", "2027-03-06", "2027-03-26", "2027-04-21", "2027-05-27", "2027-05-01", "2027-06-24", "2027-07-16", "2027-09-07",
     "2027-10-12", "2027-11-02", "2027-11-15", "2027-11-20", "2027-12-08", "2027-12-25",
   ],
   nomes: [

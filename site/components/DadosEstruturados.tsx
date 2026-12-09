@@ -1,4 +1,4 @@
-import { contato, empresa, meta, faq, expediente } from "@/content/site";
+import { contato, empresa, meta, faq, expediente, historia } from "@/content/site";
 
 /**
  * JSON-LD VeterinaryCare — é o que faz a clínica aparecer no mapa e ser citada
@@ -74,6 +74,9 @@ export function DadosEstruturados() {
        vai como principal no Perfil da Empresa no Google. */
     telephone: "+5581993037584",
     email: contato.email,
+    /* Ano em que a clínica começou a atender na Torre (Dra. Carol, 09/12/2026),
+       antes do CNPJ atual (2012). */
+    foundingDate: String(historia.anoInicio),
     legalName: empresa.razaoSocial ?? undefined,
     taxID: empresa.cnpj ?? undefined,
     address: endereco,
