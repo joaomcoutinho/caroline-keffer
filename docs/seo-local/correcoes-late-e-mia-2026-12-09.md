@@ -1,6 +1,6 @@
 # Correções do nome antigo "Late e Mia" (09/12/2026)
 
-Os dois formulários pedem nome, e-mail e telefone de quem envia: esperando o JM dizer qual contato usar.
+ENVIADOS em 09/12 com os dados da clínica (nome, clinicacarolinekeffer@gmail.com, (81) 3082-0083), por decisão do JM. Conferir ~16/12.
 
 ## maisnobairro.com.br — Fale conosco (https://www.maisnobairro.com.br/fale-conosco.html)
 Interesse: "Quero atualizar informações da empresa"
