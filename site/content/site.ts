@@ -872,17 +872,17 @@ export const faq = {
  * O fuso é fixo em Recife: quem acessa de outro estado precisa ver o horário
  * DA CLÍNICA, não o do próprio relógio.
  *
- * Horário confirmado pela clínica em 01/10/2026: seg a sex 9h–19h, sáb 8h–16h.
+ * Horário novo (escala 5x2, aviso da clínica em 16/12/2026): seg a sex 8h–18h, sáb 8h–16h. Antes era seg a sex 9h–19h.
  */
 export const expediente = {
   fuso: "America/Recife",
   semana: [
     null,
-    { abre: "09:00", fecha: "19:00" },
-    { abre: "09:00", fecha: "19:00" },
-    { abre: "09:00", fecha: "19:00" },
-    { abre: "09:00", fecha: "19:00" },
-    { abre: "09:00", fecha: "19:00" },
+    { abre: "08:00", fecha: "18:00" },
+    { abre: "08:00", fecha: "18:00" },
+    { abre: "08:00", fecha: "18:00" },
+    { abre: "08:00", fecha: "18:00" },
+    { abre: "08:00", fecha: "18:00" },
     { abre: "08:00", fecha: "16:00" },
   ],
   /**
@@ -1066,9 +1066,9 @@ export const preventivo = {
 
 export const ondeFicamos = {
   headline: "Estamos na Araguatins, na Torre.",
-  // Confirmado pela clínica em 01/10/2026.
+  // Horário novo pela escala 5x2 (aviso da clínica, 16/12/2026).
   horarios: [
-    { dia: "Segunda a sexta", hora: "9h às 19h" },
+    { dia: "Segunda a sexta", hora: "8h às 18h" },
     { dia: "Sábado", hora: "8h às 16h" },
     { dia: "Domingo", hora: "Fechado" },
   ],

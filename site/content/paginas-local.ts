@@ -121,7 +121,7 @@ export const madalena: Pagina = {
       {
         pergunta: "Vocês são hospital 24h, como o VITA24h da Madalena?",
         resposta:
-          "Não. A gente é clínica: abre de segunda a sexta das 9h às 19h e no sábado das 8h às 16h. Se o pet precisar passar a noite internado, a equipe encaminha para um hospital 24h.",
+          "Não. A gente é clínica: abre de segunda a sexta das 8h às 18h e no sábado das 8h às 16h. Se o pet precisar passar a noite internado, a equipe encaminha para um hospital 24h.",
       },
       {
         pergunta: "Tem banho e tosa para quem vem da Madalena?",
@@ -671,7 +671,7 @@ export const comoChegar: Pagina = {
         },
         {
           titulo: "Horário",
-          texto: "Segunda a sexta, das 9h às 19h. Sábado, das 8h às 16h. Domingo, fechado.",
+          texto: "Segunda a sexta, das 8h às 18h. Sábado, das 8h às 16h. Domingo, fechado.",
           icone: "clock",
         },
       ],
@@ -694,7 +694,7 @@ export const comoChegar: Pagina = {
   faq: {
     titulo: "Dúvidas sobre como chegar.",
     resposta:
-      "A clínica fica na Rua Araguatins, 63, na Torre, em Recife, e abre de segunda a sexta das 9h às 19h e no sábado das 8h às 16h.",
+      "A clínica fica na Rua Araguatins, 63, na Torre, em Recife, e abre de segunda a sexta das 8h às 18h e no sábado das 8h às 16h.",
     itens: [
       {
         pergunta: "Onde fica a Clínica Veterinária Caroline Keffer?",
@@ -705,7 +705,7 @@ export const comoChegar: Pagina = {
       {
         pergunta: "Abre no domingo?",
         resposta:
-          "Não. A clínica abre de segunda a sexta, das 9h às 19h, e no sábado, das 8h às 16h. Em urgência com a clínica fechada, procure um plantão veterinário 24h.",
+          "Não. A clínica abre de segunda a sexta, das 8h às 18h, e no sábado, das 8h às 16h. Em urgência com a clínica fechada, procure um plantão veterinário 24h.",
       },
       {
         pergunta: "Quais bairros ficam mais perto?",

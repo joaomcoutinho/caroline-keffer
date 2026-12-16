@@ -487,7 +487,7 @@ export const consulta: Pagina = {
   faq: {
     titulo: "Dúvidas sobre a consulta.",
     resposta:
-      "A consulta é com hora marcada pelo WhatsApp, de segunda a sexta das 9h às 19h e no sábado das 8h às 16h.",
+      "A consulta é com hora marcada pelo WhatsApp, de segunda a sexta das 8h às 18h e no sábado das 8h às 16h.",
     itens: [
       {
         pergunta: "Precisa marcar horário?",
@@ -496,7 +496,7 @@ export const consulta: Pagina = {
       },
       {
         pergunta: "Qual o horário de atendimento?",
-        resposta: "De segunda a sexta, das 9h às 19h, e no sábado, das 8h às 16h. Domingo a clínica fecha.",
+        resposta: "De segunda a sexta, das 8h às 18h, e no sábado, das 8h às 16h. Domingo a clínica fecha.",
       },
       {
         pergunta: "Quanto custa a consulta?",
