@@ -25,7 +25,7 @@ frase sobre o atendimento daquele bichinho, nunca com texto padrão. [4.05]
 
 ## Mensagem 1 (urgente)
 
-Oi, Dra. Carol! Tudo bem? Uma coisa importante no Google da clínica: no domingo (6/12) entrou uma avaliação
+Oi, Dra. Carol! Tudo bem? Uma coisa importante no Google da clínica: ontem entrou uma avaliação
 de 5 estrelas feita pela sua conta pessoal (Dra. Caroline KOS). O Google não aceita que o dono
 avalie a própria empresa, e isso pode até bloquear o perfil da clínica. A senhora consegue
 apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua foto, ir em
@@ -34,8 +34,8 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
 ## Mensagem 2 (respostas rápidas, pode ser por áudio)
 
 1. Feriados de 2027: já deixamos a clínica fechada no Google em todos os feriados nacionais e
-   nos do Recife. Faltam 3 datas em que cada clínica decide: Carnaval (8 e 9 de fevereiro),
-   6 de março (Data Magna, feriado só de Pernambuco) e Corpus Christi (27 de maio). A clínica abre nesses
+   nos do Recife. Faltam 3 datas que não são feriado oficial: Carnaval (8 e 9 de fevereiro),
+   6 de março (data magna de Pernambuco) e Corpus Christi (27 de maio). A clínica abre nesses
    dias? [7.10]
 2. Em que ano a clínica abriu? O site fala em "mais de 20 anos", mas o CNPJ atual é de 2012. Se
    a clínica (ou a senhora no endereço) já atendia antes, de quando é? Precisamos da data para
@@ -97,9 +97,8 @@ apagar essa avaliação? É só abrir o Google Maps na sua conta, tocar na sua f
    sem nome nem telefone). Elas viram as perguntas do site. [0.18, 1.48]
 5. O que mais sai na clínica hoje, o que a senhora quer vender mais e o que não quer
    divulgar. [0.17]
-6. Instagram: trocar o link da bio por este, que é o do site e mostra quem veio do Instagram:
-   https://clinicacarolinekeffer.com.br/?utm_source=instagram&utm_medium=social&utm_campaign=bio
-   Facebook: deixar a página com o mesmo nome, endereço, telefone e site do
+6. Instagram: trocar o link da bio pelo link do site que a gente manda (ele mede quem veio do
+   Instagram). Facebook: deixar a página com o mesmo nome, endereço, telefone e site do
    Instagram. WhatsApp Business: colocar site, endereço, horário e mensagem de ausência.
    [4.12, 4.08, 4.11, 4.13]
 7. Reclame Aqui: tem uma reclamação de 2025 contra a Petlove dizendo que a clínica não aceitou
@@ -159,8 +158,7 @@ seu login. A gente acompanha pela ligação, é rapidinho:
 2. Instagram (@clinicapet_carolinekeffer): em Configurações → Privacidade da conta, deixar ligada a opção que permite
    as fotos e vídeos aparecerem em buscadores. Assim a gente liga o Instagram ao painel do Google e mede o que vem de
    lá. [3.17]
-3. Perfil da clínica no ChatGPT (conferido em 08/12: a clínica JÁ aparece lá, vinda do mapa, mas sem dono; passo a passo em
-   `docs/ChatGPT - perfil da clínica - 08-12 - mensagens pra Dra. Carol.md`): o ChatGPT abriu um cadastro de empresas parecido com o Perfil do Google, onde a empresa confirma nome, endereço,
+3. Perfil da clínica no ChatGPT: o ChatGPT abriu um "Perfil do Google" dele, onde a empresa confirma nome, endereço,
    serviços e site. Para reivindicar, o dono confirma a identidade com documento e uma selfie (é só da senhora, pelo
    celular); a parte técnica do site a gente faz na hora. [4.44]
 
