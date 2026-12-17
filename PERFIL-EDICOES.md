@@ -31,7 +31,7 @@ Nada de vermelha enquanto a avaliação da própria dona estiver no Perfil.
 | 02/11/2026 | 🟢 | vínculo GA4 ↔ Perfil (pelo GA4, não muda o Perfil) | MXC | — | ativo | 02/11 (ficha 4.43) |
 | 07/12/2026 | 🟢 | horário especial "Fechado" em 11 feriados de 2027 (26/03, 21/04, 01/05, 24/06, 16/07, 07/09, 12/10, 02/11, 15/11, 20/11, 08/12), numa edição só | MXC | calendário oficial | pendente ("normalmente 10 minutos") | conferir na próxima rodada |
 | 07/12/2026 | 🟢 | chat do Perfil: só WhatsApp (wa.me/5581993037584), SMS vazio | MXC | — | publicado | falta abrir no celular deslogado (4.25) |
-| 16/12/2026 | 🟢 | horário normal: seg a sex 09:00–19:00 → 08:00–18:00 (escala 5x2); sáb 08:00–16:00 e domingo fechado mantidos; feriados intactos. Pela clinicacarolinekeffer@ (Gerente), com OK do JM | MXC | aviso da clínica (imagem "novo horário") e site publicado b4662745 | pendente ("normalmente 10 minutos") | conferir na próxima rodada |
+| 16/12/2026 | 🟢 | horário normal: seg a sex 09:00–19:00 → 08:00–18:00 (escala 5x2); sáb 08:00–16:00 e domingo fechado mantidos; feriados intactos. Pela clinicacarolinekeffer@ (Gerente), com OK do JM | MXC | aviso da clínica (imagem "novo horário") e site publicado b4662745 | publicado | 17/12, no editor sem aviso de pendente |
 
 ## Pasta de provas (`perfil-provas/`)
 
